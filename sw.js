@@ -1,6 +1,6 @@
 /* باسل بن — service worker: بيفتح من غير نت */
-var C='basel-pen-v4';
-var SHELL=['./','./index.html','./manifest.webmanifest','./icon.svg'];
+var C='basel-pen-v5';
+var SHELL=['./','./index.html','./app.js','./manifest.webmanifest','./icon.svg'];
 self.addEventListener('install',function(e){
   e.waitUntil(caches.open(C).then(function(c){return c.addAll(SHELL).catch(function(){})}).then(function(){return self.skipWaiting()}));
 });
