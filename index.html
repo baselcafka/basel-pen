@@ -1,0 +1,2227 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>باسل بن — مكتبة الكتابة الإبداعية وأدواتها</title>
+<meta name="description" content="مرجع عربي عملي للكتابة الإبداعية: بنية القصة، كتابة السكريبت، الإعلانات، الخطافات، العناوين، وأدوات جاهزة تعمل على الموبايل بدون تسجيل.">
+<meta name="theme-color" content="#07080a">
+<meta property="og:title" content="باسل بن — مكتبة الكتابة الإبداعية">
+<meta property="og:description" content="كل تقنيات الكتابة وأدواتها في مكان واحد: قصص، سكريبت، إعلانات، خطافات، عناوين.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307080a'/%3E%3Cpath d='M20 46c14 2 22-6 24-20 1-5-1-8-5-7-12 3-17 13-19 27z' fill='%23d8b45e'/%3E%3Cpath d='M20 46l16-16' stroke='%2307080a' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#07080a;
+  --bg-2:#0b0d11;
+  --panel:#101318;
+  --panel-2:#151a20;
+  --gold:#d8b45e;
+  --gold-hi:#f4e0a8;
+  --gold-soft:rgba(216,180,94,.14);
+  --line:rgba(216,180,94,.18);
+  --line-2:rgba(255,255,255,.07);
+  --text:#efece4;
+  --muted:#a29e94;
+  --good:#7fc98a;
+  --bad:#e08a7a;
+  --r:16px;
+  --maxw:1120px;
+}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:"Tajawal","Segoe UI",Tahoma,"Noto Naskh Arabic",sans-serif;
+  font-size:16px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+body::before{
+  content:"";
+  position:fixed;inset:0;z-index:-2;
+  background:
+    radial-gradient(900px 520px at 78% -8%, rgba(216,180,94,.13), transparent 62%),
+    radial-gradient(700px 420px at 8% 8%, rgba(216,180,94,.06), transparent 60%),
+    linear-gradient(180deg,#07080a 0%,#080a0d 45%,#060709 100%);
+}
+body::after{
+  content:"";
+  position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px);
+  background-size:100% 3px;
+}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;letter-spacing:-.2px}
+p{margin:0}
+::selection{background:rgba(216,180,94,.28);color:#fff}
+
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.gold{color:var(--gold-hi)}
+.mono{font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
+
+/* ---------- top bar ---------- */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  backdrop-filter:blur(14px);
+  background:rgba(7,8,10,.72);
+  border-bottom:1px solid var(--line-2);
+}
+.topbar .wrap{display:flex;align-items:center;gap:14px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:0}
+.brand .mark{width:30px;height:30px;flex:0 0 auto}
+.brand b{color:var(--gold-hi);font-weight:800}
+.nav{display:flex;gap:6px;margin-inline-start:auto}
+.nav a{
+  font-size:14.5px;color:var(--muted);padding:8px 12px;border-radius:10px;
+  transition:.18s;
+}
+.nav a:hover,.nav a.on{color:var(--gold-hi);background:var(--gold-soft)}
+.nav .hide-s{display:none}
+@media(min-width:640px){.nav .hide-s{display:inline-block}}
+
+/* ---------- hero ---------- */
+.hero{padding:64px 0 30px;position:relative}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;letter-spacing:.14em;color:var(--gold);
+  border:1px solid var(--line);border-radius:999px;padding:6px 14px;
+  background:rgba(216,180,94,.05);
+}
+.hero h1{
+  font-size:clamp(30px,7.2vw,58px);
+  line-height:1.18;margin:22px 0 0;font-weight:800;letter-spacing:-1px;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(180deg,#f7e7b6,#d8b45e 60%,#b98f34);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{color:var(--muted);font-size:clamp(15px,3.6vw,17.5px);max-width:56ch;margin-top:16px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border-radius:12px;padding:12px 20px;font-size:15px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:.18s;white-space:nowrap;
+}
+.btn.gold{background:linear-gradient(180deg,#f0d68f,#d3a94b);color:#1a1405;box-shadow:0 8px 24px -12px rgba(216,180,94,.9)}
+.btn.gold:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.btn.ghost{border-color:var(--line);color:var(--gold-hi);background:rgba(216,180,94,.04)}
+.btn.ghost:hover{background:var(--gold-soft)}
+.stats{display:flex;gap:26px;margin-top:34px;flex-wrap:wrap}
+.stat b{display:block;font-size:24px;color:var(--gold-hi);line-height:1.2}
+.stat span{font-size:12.5px;color:var(--muted)}
+
+/* ---------- search ---------- */
+.searchbox{position:relative;margin-top:30px;max-width:620px}
+.searchbox svg{position:absolute;inset-inline-start:16px;top:50%;transform:translateY(-50%);opacity:.6}
+.searchbox input{
+  width:100%;background:var(--panel);border:1px solid var(--line-2);color:var(--text);
+  border-radius:14px;padding:15px 46px 15px 16px;font-size:15.5px;font-family:inherit;
+  outline:none;transition:.18s;
+}
+.searchbox input:focus{border-color:var(--line);box-shadow:0 0 0 4px rgba(216,180,94,.08)}
+.searchbox input::placeholder{color:#6f6b63}
+
+/* ---------- section ---------- */
+section{padding:46px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:22px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(22px,5vw,30px);letter-spacing:-.6px}
+.sec-head p{color:var(--muted);font-size:14.5px;margin-top:6px;max-width:62ch}
+.kicker{font-size:12px;letter-spacing:.16em;color:var(--gold);margin-bottom:8px;display:block}
+
+/* ---------- chips ---------- */
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{
+  flex:0 0 auto;border:1px solid var(--line-2);background:var(--panel);
+  color:var(--muted);border-radius:999px;padding:8px 15px;font-size:13.5px;
+  cursor:pointer;transition:.18s;white-space:nowrap;
+}
+.chip:hover{border-color:var(--line);color:var(--gold-hi)}
+.chip.on{background:var(--gold-soft);border-color:var(--line);color:var(--gold-hi);font-weight:700}
+
+/* ---------- cards ---------- */
+.grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{
+  position:relative;text-align:start;width:100%;
+  background:linear-gradient(180deg,var(--panel),#0d1014);
+  border:1px solid var(--line-2);border-radius:var(--r);
+  padding:18px 18px 16px;cursor:pointer;transition:.2s;overflow:hidden;
+  display:flex;flex-direction:column;gap:8px;color:inherit;font-family:inherit;
+}
+.card::before{
+  content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:2px;
+  background:linear-gradient(180deg,transparent,var(--gold),transparent);
+  opacity:0;transition:.2s;
+}
+.card:hover{border-color:var(--line);transform:translateY(-2px);background:linear-gradient(180deg,#12161b,#0e1115)}
+.card:hover::before{opacity:.9}
+.card .num{font-size:11.5px;color:#6d6a62;letter-spacing:.1em}
+.card .cat{font-size:11.5px;color:var(--gold);letter-spacing:.06em}
+.card h3{font-size:17.5px;font-weight:700;margin-top:2px}
+.card p{font-size:13.8px;color:var(--muted);line-height:1.7;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .open{margin-top:auto;font-size:12.5px;color:var(--gold);opacity:.75}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+
+/* ---------- tools ---------- */
+.tooltabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:12px;scrollbar-width:none}
+.tooltabs::-webkit-scrollbar{display:none}
+.tab{
+  flex:0 0 auto;border:1px solid var(--line-2);background:var(--panel);color:var(--muted);
+  border-radius:12px;padding:9px 14px;font-size:13.5px;cursor:pointer;transition:.18s;white-space:nowrap;
+}
+.tab:hover{color:var(--gold-hi);border-color:var(--line)}
+.tab.on{background:var(--gold-soft);border-color:var(--line);color:var(--gold-hi);font-weight:700}
+.panel{
+  background:linear-gradient(180deg,#0e1116,#0b0e12);
+  border:1px solid var(--line-2);border-radius:20px;padding:22px;
+}
+.panel h3{font-size:19px;margin-bottom:4px}
+.panel .hint{font-size:13.5px;color:var(--muted);margin-bottom:18px}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+.field input,.field select,.field textarea{
+  width:100%;background:#0a0c0f;border:1px solid var(--line-2);border-radius:11px;
+  color:var(--text);padding:12px 13px;font-size:14.5px;font-family:inherit;outline:none;transition:.18s;
+}
+.field textarea{min-height:88px;resize:vertical;line-height:1.7}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--line);box-shadow:0 0 0 3px rgba(216,180,94,.08)}
+.field-row{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.field-row{grid-template-columns:1fr 1fr;gap:0 14px}}
+.panel .btn{margin-top:6px}
+.out{
+  margin-top:20px;border-top:1px dashed var(--line);padding-top:18px;
+}
+.out:empty{display:none}
+.out .outhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.out .outhead span{font-size:12.5px;letter-spacing:.1em;color:var(--gold)}
+.copybtn{
+  background:transparent;border:1px solid var(--line-2);color:var(--muted);border-radius:9px;
+  padding:6px 12px;font-size:12.5px;cursor:pointer;transition:.18s;
+}
+.copybtn:hover{color:var(--gold-hi);border-color:var(--line)}
+.result{
+  background:#0a0c0f;border:1px solid var(--line-2);border-radius:13px;padding:14px 16px;
+  margin-bottom:10px;font-size:14.8px;line-height:1.85;white-space:pre-wrap;word-wrap:break-word;
+}
+.result .rtag{display:inline-block;font-size:11.5px;color:var(--gold);border:1px solid var(--line);
+  border-radius:6px;padding:1px 8px;margin-inline-end:8px;vertical-align:middle;letter-spacing:.04em}
+.result.head{font-weight:700;color:var(--gold-hi);border-color:var(--line);background:rgba(216,180,94,.05)}
+.small{font-size:12.5px;color:var(--muted)}
+.score-wrap{display:flex;align-items:center;gap:18px;margin-bottom:14px;flex-wrap:wrap}
+.score-ring{
+  width:92px;height:92px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  background:conic-gradient(var(--gold) calc(var(--p)*1%), #1b1f26 0);
+  position:relative;
+}
+.score-ring::after{content:"";position:absolute;inset:7px;border-radius:50%;background:#0a0c0f}
+.score-ring b{position:relative;z-index:1;font-size:24px;color:var(--gold-hi)}
+.flags{display:flex;flex-direction:column;gap:8px}
+.flag{display:flex;gap:9px;font-size:13.8px;line-height:1.6;align-items:flex-start}
+.flag i{flex:0 0 auto;width:7px;height:7px;border-radius:50%;margin-top:9px}
+.flag.bad i{background:var(--bad)}
+.flag.ok i{background:var(--good)}
+.flag .fix{color:var(--muted);font-size:12.8px;display:block}
+
+/* ---------- drawer ---------- */
+.drawer{
+  position:fixed;inset:0;z-index:100;display:none;
+}
+.drawer.on{display:block}
+.drawer .scrim{position:absolute;inset:0;background:rgba(0,0,0,.66);backdrop-filter:blur(3px)}
+.sheet{
+  position:absolute;inset-inline-end:0;top:0;bottom:0;width:min(680px,100%);
+  background:#0a0c10;border-inline-start:1px solid var(--line);
+  overflow-y:auto;padding:24px 22px 60px;
+  animation:slide .26s ease;
+}
+@keyframes slide{from{transform:translateX(-24px);opacity:.6}to{transform:none;opacity:1}}
+@media(max-width:640px){
+  .sheet{inset-inline-end:0;inset-inline-start:0;top:auto;height:92%;border-radius:22px 22px 0 0;
+    border-inline-start:0;border-top:1px solid var(--line);animation:up .26s ease}
+  @keyframes up{from{transform:translateY(30px);opacity:.7}to{transform:none;opacity:1}}
+}
+.sheet .close{
+  position:sticky;top:0;float:inline-start;background:#12161b;border:1px solid var(--line-2);
+  color:var(--muted);width:36px;height:36px;border-radius:10px;cursor:pointer;font-size:18px;line-height:1;
+}
+.sheet .close:hover{color:var(--gold-hi);border-color:var(--line)}
+.sheet .scat{font-size:12px;color:var(--gold);letter-spacing:.08em}
+.sheet h2{font-size:clamp(22px,6vw,30px);margin:8px 0 18px;line-height:1.3}
+.block{margin-bottom:22px}
+.block h4{
+  font-size:12.5px;letter-spacing:.14em;color:var(--gold);margin-bottom:8px;font-weight:700;
+}
+.block p,.block li{font-size:15px;line-height:1.85;color:#ddd9d0}
+.block ol{margin:0;padding-inline-start:20px}
+.block ol li{margin-bottom:7px}
+.example{
+  background:rgba(216,180,94,.05);border:1px solid var(--line);border-radius:13px;
+  padding:14px 16px;font-size:15px;line-height:1.9;color:#f0e7d2;
+}
+.pitfall{
+  background:rgba(224,138,122,.06);border:1px solid rgba(224,138,122,.25);border-radius:13px;
+  padding:14px 16px;font-size:14.5px;line-height:1.85;color:#f0d9d3;
+}
+.tagrow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tagrow span{font-size:12px;color:var(--muted);border:1px solid var(--line-2);border-radius:999px;padding:3px 10px}
+
+/* ---------- about / footer ---------- */
+.about{border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2)}
+.about .grid2{display:grid;grid-template-columns:1fr;gap:18px}
+@media(min-width:820px){.about .grid2{grid-template-columns:1.3fr 1fr;gap:34px}}
+.about p{color:var(--muted);font-size:15px;line-height:1.9}
+.rules{display:flex;flex-direction:column;gap:10px}
+.rule{display:flex;gap:10px;font-size:14px;color:#ddd9d0}
+.rule b{color:var(--gold-hi);font-weight:700}
+footer{padding:34px 0 46px;color:#6f6b63;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
+footer .brand{font-size:15px;opacity:.9}
+
+/* toast */
+.toast{
+  position:fixed;inset-inline:0;bottom:26px;margin:0 auto;width:max-content;max-width:90%;
+  background:#141a20;border:1px solid var(--line);color:var(--gold-hi);
+  padding:10px 18px;border-radius:12px;font-size:13.5px;z-index:200;
+  opacity:0;transform:translateY(10px);transition:.22s;pointer-events:none;
+}
+.toast.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="باسل بن">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M18 47c15 2 24-7 26-22 1-5-2-8-6-7C25 21 19 32 18 47z" fill="#d8b45e"/>
+        <path d="M18 47l17-17" stroke="#07080a" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <span>باسل <b>بن</b></span>
+    </a>
+    <nav class="nav">
+      <a href="#library">المكتبة</a>
+      <a href="#tools">الأدوات</a>
+      <a href="#about" class="hide-s">عن الموقع</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">مكتبة الكتابة الإبداعية</span>
+      <h1>اكتب نص <em>الناس تقف عنده</em><br>مش تعدّيه</h1>
+      <p class="lead">بنية القصة، صيغة السكريبت، فريموركات الإعلان، الخطافات، العناوين، والنبرة. كل تقنية مشروحة بالخطوات ومعاها مثال بالعربي وفخّ تتجنبه، ومعاها أدوات تشتغل من الموبايل.</p>
+      <div class="hero-actions">
+        <a class="btn gold" href="#library">افتح المكتبة</a>
+        <a class="btn ghost" href="#tools">جرّب الأدوات</a>
+      </div>
+      <div class="searchbox">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d8b45e" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="دوّر على تقنية… مثلاً: خطاف، AIDA، مشهد، تشبيه" aria-label="ابحث في المكتبة">
+      </div>
+      <div class="stats">
+        <div class="stat"><b id="stat-techniques">0</b><span>تقنية مشروحة</span></div>
+        <div class="stat"><b id="stat-cats">0</b><span>قسم</span></div>
+        <div class="stat"><b>7</b><span>أدوات تشتغل فوراً</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">المكتبة</span>
+          <h2>التقنيات، واحدة واحدة</h2>
+          <p>اضغط على أي تقنية تفتح لك: يعني إيه، إمتى تستخدمها، الخطوات، مثال بالعربي، والفخ اللي بيوقع فيه المبتدئين.</p>
+        </div>
+      </div>
+      <div class="chips" id="chips"></div>
+      <div class="grid" id="cards"></div>
+      <div class="empty" id="empty" hidden>مفيش تقنية بالاسم ده. جرّب كلمة تانية.</div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">الأدوات</span>
+          <h2>سبع أدوات بتشتغل من غير تسجيل</h2>
+          <p>كلها بقواعد مكتوبة بالكود، مفيش ذكاء اصطناعي مدفوع ومفيش مفاتيح. اكتب المُدخلات واضغط الزر، وهتلاقي الناتج جاهز للنسخ.</p>
+        </div>
+      </div>
+      <div class="tooltabs" id="tooltabs"></div>
+      <div class="panel" id="toolpanel"></div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap">
+      <div class="grid2">
+        <div>
+          <span class="kicker">عن الموقع</span>
+          <h2 style="font-size:clamp(22px,5vw,28px)">مرجع، مش وحي</h2>
+          <p style="margin-top:12px">باسل بن مكتبة مكتوبة عشان تفتحها وقت الكتابة نفسها: بدل ما تدوّر على نصايح متفرقة، تلاقي التقنية وخطواتها ومثالها في نفس المكان. المحتوى مبني على قواعد الكتابة والإعلان المعروفة (البنية الثلاثية، رحلة البطل، AIDA، PAS، وغيرها) ومكتوب بأسلوب مصري مبسّط.</p>
+          <p style="margin-top:10px">الأدوات قواعد ثابتة مكتوبة بالجافاسكريبت: بتديك مسودة أولى ونقطة بداية، مش نص نهائي. عدّل عليها، جرّب، واقرأ بصوت عالي قبل ما تنشر.</p>
+        </div>
+        <div class="rules">
+          <div class="rule"><b>01</b><span>كل تقنية: يعني إيه، إمتى، الخطوات، مثال، فخ.</span></div>
+          <div class="rule"><b>02</b><span>الأدوات بتشتغل على الموبايل من غير حساب.</span></div>
+          <div class="rule"><b>03</b><span>مفيش حفظ لبياناتك: كل حاجة بتتم في المتصفح.</span></div>
+          <div class="rule"><b>04</b><span>النسخ بزرار واحد، والصفحة بتفتح على طول.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="brand">باسل <b style="color:#d8b45e">بن</b></div>
+    <div>مكتبة الكتابة الإبداعية — اكتب، عدّل، وانشر.</div>
+  </div>
+</footer>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="scrim" data-close="1"></div>
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="تفاصيل التقنية"></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>const CATS = [
+  {id:'all',   name:'الكل'},
+  {id:'story', name:'بنية القصة', desc:'الهيكل اللي بيخلي الحكاية تمشي وتقف'},
+  {id:'script',name:'السكريبت', desc:'صيغ الكتابة للفيديو والمسلسل والمشهد'},
+  {id:'ads',   name:'الإعلانات', desc:'فريموركات بتبيع وتقنع'},
+  {id:'hooks', name:'الخطافات', desc:'أول ثانية: تسحب أو تخسر'},
+  {id:'headlines',name:'العناوين', desc:'قوالب عنوان بتشد الضغط'},
+  {id:'cta',   name:'النداء للفعل', desc:'إزاي تخلّي القارئ يتحرك'},
+  {id:'voice', name:'النبرة والصوت', desc:'إزاي تختار صوتك وتلتزم بيه'},
+  {id:'language',name:'اللغة المجازية', desc:'تشبيه، استعارة، كناية، تجسيد'},
+  {id:'pacing',name:'الإيقاع', desc:'سرعة النص وقصره وتقطيعه'},
+  {id:'editing',name:'التحرير', desc:'قوايم مراجعة قبل النشر'},
+  {id:'mistakes',name:'أخطاء شائعة', desc:'الحاجات اللي بتوقع النص'},
+  {id:'examples',name:'نماذج كاملة', desc:'نصوص متبنية من أول سطر لآخره'}
+];
+
+const LIB = [
+
+/* ================= بنية القصة ================= */
+{id:'three-act',cat:'story',title:'البنية الثلاثية',
+tags:['أساس','قصة','سينما'],
+what:`تقسيم الحكاية لثلاث مراحل: تقديم وتهيئة، صراع وتصعيد، ثم حلّ وتحوّل. أقدم وأثبت هيكل في السرد، وكل الأفلام والمسلسلات تقريباً بتتنفس من خلاله حتى لو مخبّي.`,
+when:`معاك فكرة وبتحوّلها لحكاية كاملة: فيلم قصير، مشهد دراما، سكريبت تيك توك طويل، أو قصة مكتوبة. ومفيد لما تحس إن النص "تايه" ومش عارف يبدأ منين.`,
+steps:[
+`الفصل الأول (ربع الحكاية): عرّف بالشخصية في عالمها، وبيّن اللي ناقصها، وبعدها اكسر الحال بحدث بيفتح الصراع.`,
+`الفصل الثاني (نص الحكاية): الشخصية بتحاول وتفشل وتخسر أكتر. كل محاولة تزوّد الضغط وتقرّبها من حافة الانهيار.`,
+`نقطة التحول الكبرى في نص الفصل التاني: حاجة تخلّي الشخصية تختار طريق مختلف، أو تفقد الحاجة اللي كانت بتخاف تخسرها.`,
+`الفصل الثالث (ربع الحكاية): مواجهة أخيرة، ثم حلّ. النهاية تردّ على السؤال اللي الفصل الأول فتحه.`,
+`اختبر: لو حذفت مشهد ومفيش حاجة بتتكسر في القصة، فالمشهد زيادة.`
+],
+example:`شاب بيفتح عربية أكل من عربية أبوه المتوفّي (تقديم)، أول أسبوع بيخسر ويجيه إخطار بالإخلاء (كسر الحال)، بياخد فلوس حرام عشان يكمّل ويخسر ثقة أمه (تصعيد)، وبعدها يختار يرجع يبيع من عربية صغيرة جنب المطعم اللي كان عايز يبقى زيّه (تحوّل وحلّ).`,
+pitfall:`إنك تقعد في الفصل الأول كتير. الجمهور بيسامح تصعيد ضعيف، لكنه مش بيسامح مقدمة طويلة.`},
+
+{id:'hero-journey',cat:'story',title:'رحلة البطل',
+tags:['قصة','أسطورة','12 مرحلة'],
+what:`هيكل جوزيف كامبل اللي حوّله فوجلر لاثنتي عشر مرحلة، بيمشي من العالم العادي للنداء، ثم العبور لمغامرة، ثم العودة متغيّر. أساس معظم أفلام المغامرة والأنيمي.`,
+when:`لما الحكاية عن تحوّل شخصية كبيرة أو رحلة أو رغبة جريئة: فيلم قصير طموح، سلسلة محتوى بتحكي قصة حد، أو قصة براند بيحكي بدايته.`,
+steps:[
+`العالم العادي: بيّن حياة البطل قبل أي حاجة، وناقصه إيه.`,
+`النداء والممانعة: حاجة بتناديه يتغيّر، وهو بيرفض. الرفض بيعرّفنا بخوفه.`,
+`المرشد والعبور: حد أو حدث بيديله دفعة، وبعدها بيعدّي حد فاصل مفيش رجوع بعده.`,
+`الاختبارات والحلفاء والأعداء: ثلاث محاولات بتصعّد، وكل واحدة بتكشفله حاجة عن نفسه.`,
+`المواجهة والموت الرمزي: بيواجه خوفه أو يفقد حاجة عزيزة، وبيموت الجزء القديم منه.`,
+`العودة بالجوايز: بيرجع لبيته أو عالمه بقيمة جديدة، والناس بتشوف الفرق.`
+],
+example:`بنت في قرية بتخاف من الماية (عالم عادي)، بيروح بيتهم موسم جفاف (نداء)، جدتها بتحكيها عن بئر قديم (مرشد)، بتنزل البئر وبتغرق وبتطلع (موت رمزي)، وبترجع تنظّم أهل القرية على الماية (عودة بالجوايز).`,
+pitfall:`تستخدم كل المراحل في فيديو ٣٠ ثانية. في المحتوى القصير اختار ثلاث مراحل بس: النداء، الاختبار، العودة.`},
+
+{id:'save-the-cat',cat:'story',title:'بصمة القط — ١٥ نبضة',
+tags:['قصة','فيلم','نبضات'],
+what:`ورقة نبضات بليك سنايدر: ١٥ نقطة ثابتة بتقسم الفيلم وتضبط إيقاع التصعيد، من الصورة الافتتاحية لحد الخاتمة. بقت المعيار في هوليوود.`,
+when:`لكتابة فيلم قصير أو حلقة أو سكريبت طويل محتاج إحكام. كمان مفيدة كقايمة مراجعة لأي حكاية: هل كل نقطة موجودة؟`,
+steps:[
+`الصورة الافتتاحية: مشهد بيقولنا إحنا فين ومين الشخصية قبل أي كلام.`,
+`العنوان الثابت: لمحة عن العالم اللي هنعيش فيه.`,
+`الحياة الجديدة: الشخصية بتدخل عالم مختلف عن اللي كانت فيه.`,
+`مقدمة الفكرة: في مشهد واحد بنفهم كل حاجة محتاجينها.`,
+`الوعد بالحكاية: حدث بيفتح السؤال الأساسي، وبعدها لازم تتصعّد.`,
+`تقسيم الفيلم لنقطتين وسط: نقطة أولى بتقلب الاتجاه، ونقطة تانية بتزوّد الضغط لآخره.`,
+`الوصول للقاع: الشخصية بتخسر آخر أمل، وبعدها بتكتسب حاجة جديدة.`,
+`الخاتمة: النهاية بتثبت إن الشخصية اتغيّرت فعلاً.`
+],
+example:`تيك توك ٦٠ ثانية عن حد بيحاول يبطّل سهر: صورة افتتاحية (٣ فجراً والساعة بتلمع)، وعد (بيقول هنام بدري النهاردة)، تقسيم أول (صحابه بيقعدوه)، قاع (بينام في الشغل)، خاتمة (بيرمي الموبايل في درج وبيصحى فجراً).`,
+pitfall:`تفتكر إن النبضات لازم تكون مشاهد منفصلة. في المحتوى القصير نبضة واحدة ممكن تكون جملة واحدة.`},
+
+{id:'kishotenketsu',cat:'story',title:'كيشو-تين-كيتسو',
+tags:['قصة','ياباني','بدون صراع'],
+what:`بنية يابانية من أربع خطوات: تقديم (كي)، تطوير (شو)، تحوّل أو مفاجأة (تن)، ومصالحة أو خاتمة (كيتسو). الفرق إنها مش محتاجة صراع ولا عدو، بتعتمد على تغيير زاوية.`,
+when:`لما تحكي قصة هادية أو محتوى مفيد أو إعلان لطيف من غير شرير ولا مشكلة كبيرة. ممتازة للريلز التأملية ولمحتوى العلامات.`,
+steps:[
+`قدّم الوضع ببساطة: مين وفين وإيه اللي بيحصل.`,
+`طوّر الوضع: تفاصيل بتزوّد الصورة، من غير صراع.`,
+`اقلب الزاوية: معلومة أو حدث بيغيّر معنى اللي فات كله.`,
+`اربط: خلّي التغيير يفسّر التقديم، فيطلع معنى جديد.`
+],
+example:`(تقديم) راجل بيروي زرعة بسيطة كل يوم الصبح. (تطوير) بيقيس طولها، بيسقيها، بيكلّمها. (تحوّل) بنكتشف إنه بيرويها على قبر ابنه. (مصالحة) الصبح بقى مش روتين، بقى زيارة.`,
+pitfall:`تخترع صراع مفتعل عشان تحس إن القصة "بتتحرك". في البنية دي الحركة في المعنى مش في الأحداث.`},
+
+{id:'seven-point',cat:'story',title:'البنية السباعية',
+tags:['قصة','تخطيط'],
+what:`سبع نقاط بتبدأ من النهاية: حالة ساكنة، حدث محفّز، ضغط متزايد، وأخيراً حلّ. بتحوّلك من "أكتب وأشوف" لخطة واضحة.`,
+when:`عندك سلسلة حلقات أو قصة طويلة، أو بتكتب أول مرة ومحتاج تحدد النهاية قبل ما تبدأ.`,
+steps:[
+`اكتب النهاية الأول: الشخصية هتوصل لإيه؟`,
+`اكتب البداية: هي بتبدأ منين؟`,
+`حدّد الحالة الساكنة والحدث المحفّز اللي بيكسرها.`,
+`حط ثلاث نقاط ضغط بين البداية والنهاية، كل واحدة بتزوّد السعر اللي الشخصية بتدفعه.`,
+`اختبر الاتجاه: كل نقطة لازم تكون أقرب للنهاية أو أبعد بشكل مدروس.`
+],
+example:`النهاية: مدير بيسيب الشغل ويفتح مشروع صغير. البداية: موظف مقهور. الضغط الأول: عرض ترقية بشرط سفر. التاني: أمه بتتعب. التالت: المشروع الصغير بيجيب أول عميل. الحل: بيسيب الترقية.`,
+pitfall:`تحسب النقاط السبع مشاهد. هي محطات قرار، والمشاهد بتبنيها.`},
+
+{id:'in-medias-res',cat:'story',title:'البداية من قلب الحدث',
+tags:['افتتاحية','قصة'],
+what:`تبدأ الحكاية في نص موقف مشغول، وبعدين ترجع تشرح إزاي وصلنا هنا. أسرع طريقة تكسب انتباه في أول ٣ ثواني.`,
+when:`المحتوى القصير، الإعلانات، وأي نص بتنافس فيه على ثانية واحدة. كمان في المقالات اللي عايزة تشد القارئ من السطر الأول.`,
+steps:[
+`اختار أعلى لحظة توتر في الحكاية.`,
+`ابدأ منها بجملة فيها فعل وحركة، مش وصف.`,
+`ارجع بالخط الزمني بعد ما تكسب الانتباه، وبسرعة.`,
+`متشرحش كل حاجة في البداية: سيبه يسأل.`
+],
+example:`"الراجل ده دفع ٥٠ ألف جنيه عشان كوباية شاي، وأنا السبب." بعدها ترجع تحكي إزاي.`,
+pitfall:`تبدأ من النص وبعدها متكمّلش الشرح. لو مش هرجع أعرف القصة، الافتتاحية بتبقى خدعة.`},
+
+{id:'snowflake',cat:'story',title:'طريقة ندفة الثلج',
+tags:['تخطيط','رواية'],
+what:`توسيع الفكرة على مراحل: جملة واحدة، ثم فقرة، ثم شخصيات، ثم ملخص صفحة، وهكذا لحد ما يبقى عندك هيكل كامل.`,
+when:`فكرة كبيرة (رواية، سلسلة، مشروع محتوى) ومش عارف تبدأ منين، أو بتتوه في التفاصيل بدري.`,
+steps:[
+`اكتب فكرتك في جملة واحدة من غير أي تفاصيل.`,
+`وسّعها لفقرة من خمس جمل: بداية، ثلاث تعقيدات، نهاية.`,
+`اكتب فقرة لكل شخصية رئيسية: عايز إيه، بيخاف من إيه، إيه اللي بيمنعه.`,
+`وسّع كل جملة من الفقرة لمشهد.`,
+`متوسّعش حاجة قبل ما تكون راضي عن المستوى اللي قبلها.`
+],
+example:`جملة: "بنت بتكتشف إن حياة أبوها كلها كذبة." فقرة: بتلاقي صندوق، بتفتحه، بتقابل حد، بتفهم الحقيقة، بتختار تسكت أو تحكي.`,
+pitfall:`تقفز للتفاصيل من غير ما تسأل: هل الفكرة نفسها قوية؟`},
+
+{id:'short-arc',cat:'story',title:'قوس القصة في ٣٠–٦٠ ثانية',
+tags:['ريلز','تيك توك','قصير'],
+what:`ضغط البنية الثلاثية في نص قصير: خطاف، مشكلة، محاولة، تحوّل، نقطة نهاية. كل جزء ثانية أو ثانيتين.`,
+when:`ريلز، تيك توك، ستوري، إعلان قصير. أي حاجة أقل من دقيقة.`,
+steps:[
+`٠–٢ ثانية: خطاف بصري أو جملة كسر توقّع.`,
+`٢–٨ ثانية: المشكلة بكلام بسيط، من غير مقدمة.`,
+`٨–٢٠ ثانية: محاولة فاشلة أو تصعيد سريع.`,
+`٢٠–٤٥ ثانية: التحوّل أو المعلومة اللي كانت مستخبية.`,
+`٤٥–٦٠: نقطة نهاية واحدة، ونداء فعل واحد بس.`
+],
+example:`"أول مرة أحاول أنام قبل ١٢… فشلت ٣ مرات." (خطاف) — "كنت بشتغل الصبح وبسهر لـ٤." (مشكلة) — "جربت المنبّه، جربت القهوة، جربت أرغي مع نفسي." (محاولة) — "الحل كان إني أطفّي النت الساعة ٩، مش الموبايل." (تحوّل) — "جرّبه بكرة ورد عليّا." (نهاية).`,
+pitfall:`تحط أكتر من فكرة في فيديو واحد. فيديو واحد = فكرة واحدة.`},
+
+/* ================= السكريبت ================= */
+{id:'scene-heading',cat:'script',title:'ترويسة المشهد',
+tags:['صيغة','سينما'],
+what:`السطر اللي بيفتح كل مشهد: داخلي/خارجي، المكان، الوقت. بيعرّف المصوّر والمخرج والمونتير إنهم في نفس المكان.`,
+when:`أي سكريبت مشاهد: فيلم قصير، إعلان، مسلسل، فيديو تمثيلي.`,
+steps:[
+`اكتب: داخلي أو خارجي (د/خ).`,
+`المكان بشكل محدد: "أوضة سيد — ليل".`,
+`الوقت: صبح، نهار، ليل، أو مستمر لو نفس المشهد.`,
+`سطر واحد لكل مشهد، من غير وصف طويل جواه.`
+],
+example:`د/خ — أوضة سيد — ليل
+سيد قاعد على السرير، الموبايل بينور في وشه.`,
+pitfall:`تكتب "مكان جميل وقت الغروب" بدل مكان محدد. الترويسة للمكان، والوصف بيتكتب بعدها.`},
+
+{id:'action-lines',cat:'script',title:'سطر الحركة',
+tags:['صيغة','وصف'],
+what:`الوصف اللي بيحكي اللي بنشوفه بس، بصيغة المضارع، وبأفعال واضحة. مش بندخل جوه دماغ الشخصية.`,
+when:`بين الحوار، وفي كل مشهد محتاج وصف بصري.`,
+steps:[
+`اكتب بصيغة المضارع: "بيفتح الباب"، مش "فتح الباب".`,
+`اكتب اللي الكاميرا بتشوفه، مش اللي الشخصية حاساه.`,
+`قصّر: سطرين كتير على أي وصف.`,
+`كل فقرة = لقطة واحدة أو حركة واحدة.`
+],
+example:`بيفتح التلاجة. مفيش حاجة جواها غير لمونة. يقفلها بهدوء ويسند ضهره عليها.`,
+pitfall:`تحوّل السطر لرواية: "كان حاسس إن الدنيا بتقفل عليه". دي حاجة الكاميرا مش بتشوفها.`},
+
+{id:'dialogue-format',cat:'script',title:'صيغة الحوار',
+tags:['صيغة','حوار'],
+what:`قواعد كتابة اسم المتكلم في نص السطر، والكلام تحته، والتوجيه بين قوسين لو لازم. الوضوح أهم من الزخرفة.`,
+when:`كل مشهد فيه كلام.`,
+steps:[
+`اسم المتكلم بحروف كبيرة أو مميز، في سطر لوحده.`,
+`الكلام في السطر اللي بعده، من غير علامات تنصيص.`,
+`التوجيه بين قوسين صغيرين وبس لما الكلام يتفهم غلط من غيره.`,
+`كل بلوك حوار قصير: ٢–٣ جمل كتير.`
+],
+example:`سيد
+(بهدوء)
+مش هسيب البيت.
+
+منى
+إنت مش بتسيب، إنت بتهرب.`,
+pitfall:`تكتب توجيهات في كل سطر ("بغضب")، فالممثل بيبقى ماشي على ريموت كنترول.`},
+
+{id:'beat-sheet',cat:'script',title:'ورقة النبضات',
+tags:['صيغة','تخطيط'],
+what:`جدول من عمودين أو تلاتة: النبضة، الهدف منها، وإيه اللي بيحصل فيها. قبل أي سكريبت، دي الخريطة.`,
+when:`قبل كتابة أي نص طويل، ولما تحس إن السكريبت "بيمشي بس مش بيحكي".`,
+steps:[
+`عمود أول: رقم النبضة واسمها.`,
+`عمود تاني: وظيفتها في الحكاية (كشف، تصعيد، تحوّل).`,
+`عمود تالت: سطر واحد عن اللي بيحصل.`,
+`راجع: هل فيه نبضتين بنفس الوظيفة؟ احذف واحدة.`
+],
+example:`٣ | تصعيد | العميل بيرفض العرض التاني
+٤ | كشف | بنعرف إن الشريك هو اللي بلّغ`,
+pitfall:`تكتب النبضات كأنها مشاهد نهائية، فالنص بيطلع جاف. النبضة سطر، والمشهد بيكتب بحرية.`},
+
+{id:'shot-list',cat:'script',title:'قائمة اللقطات',
+tags:['إنتاج','تصوير'],
+what:`لكل مشهد: اللقطة، حجمها (قريب/متوسط/واسع)، حركة الكاميرا، وإيه المطلوب يبان فيها. بتوفّر وقت تصوير كبير.`,
+when:`قبل التصوير، وخصوصاً لو بتصوّر لوحدك بالموبايل.`,
+steps:[
+`قسّم المشهد لأسطر السكريبت.`,
+`لكل سطر: إيه أهم حاجة لازم تبان؟ دي لقطة.`,
+`حدّد الحجم: قريب للانفعال، متوسط للحوار، واسع للمكان.`,
+`زوّد لقطة تفاصيل (إيد، عين، حاجة على الترابيزة) لكل مشهد.`
+],
+example:`لقطة ١: واسع — الشارع فاضي.
+لقطة ٢: متوسط — سيد واقف قدام الباب.
+لقطة ٣: قريب — إيده بترتعش وهو بيدق.`,
+pitfall:`تصوّر مشهد كامل بلقطة واحدة، فالمونتاج يبقى مقصوص من غير بدائل.`},
+
+{id:'tiktok-script',cat:'script',title:'سكريبت تيك توك ٣٠ ثانية',
+tags:['تيك توك','قصير'],
+what:`نص قصير مبني على: خطاف، وعد، محتوى، إثبات، وطلب واحد. مكتوب بجمل قصيرة تنفع تتحكي بسرعة.`,
+when:`أي فيديو رأسي قصير: تيك توك، ريلز، شورتس، ستوري.`,
+steps:[
+`السطر الأول: خطاف في ٧ كلمات أو أقل.`,
+`السطر التاني: وعد واضح ("هقولك إزاي…").`,
+`٣–٥ نقط: كل نقطة جملة واحدة، من غير مقدمات.`,
+`سطر إثبات: رقم، تجربة، أو مثال.`,
+`سطر أخير: طلب واحد (تعليق، متابعة، أو لينك).`
+],
+example:`"٣ كلمات خلت العميل يوافق على السعر." (خطاف) — "وأنا هقولك إزاي تستخدمها في أي عرض." (وعد) — "الأولى: قول السعر وبعدها اسكت." — "التانية: اربطه بنتيجة مش بمنتج." — "التالتة: سيبله قرار واحد بس." — "جربتها ٦ مرات، نجحت ٥." (إثبات) — "اكتب 'سعر' وأنا أبعتلك القايمة." (طلب).`,
+pitfall:`تحاول تحط محتوى لمدة دقيقة في ٣٠ ثانية، فالفيديو بيبقى سريع ومفيش حد بيفهم.`},
+
+{id:'youtube-structure',cat:'script',title:'هيكل فيديو يوتيوب طويل',
+tags:['يوتيوب','طويل'],
+what:`ترتيب بيحافظ على المشاهد في فيديو ٨–١٥ دقيقة: خطاف، وعد، خريطة، فصول، نقاط إثبات، وخاتمة بتقفل الدايرة.`,
+when:`فيديو يوتيوب أو محاضرة أو كورس قصير.`,
+steps:[
+`٠–١٥ ثانية: خطاف + وعد بالفايدة، من غير مقدمة ترحيب.`,
+`١٥–٤٥: خريطة الفيديو: إيه اللي جاي، وليه يهمه.`,
+`قسّم لـ٣–٥ فصول، كل فصل فيه مثال أو قصة.`,
+`كل ٩٠ ثانية: تغيير (لقطة، رسم، سؤال) عشان الانتباه.`,
+`الخاتمة: لخّص في ٣ جمل، ونداء فعل واحد.`
+],
+example:`"لو بتكتب إعلانات ومش بتبيع، المشكلة مش في المنتج — في أول ٧ كلمات." (خطاف) — "النهاردة: ٣ أخطاء، وإزاي تصلحهم في ٥ دقايق." (خريطة) — الفصول — "لو عايز القالب، اللينك تحت." (خاتمة).`,
+pitfall:`تبدأ بـ"أهلاً بيكم في قناتي" وتقعد دقيقة تعريف بنفسك. المشاهد بيمشي.`},
+
+{id:'short-drama',cat:'script',title:'دراما قصيرة — مسلسل رأسي',
+tags:['دراما','مسلسلات'],
+what:`حلقة قصيرة (١–٣ دقايق) بتبني على: موقف بسيط، سر، مواجهة، وقطع في لحظة توتر عشان الحلقة اللي بعدها.`,
+when:`مسلسل رأسي، سلسلة حلقات، أو محتوى قصصي بيتابع.`,
+steps:[
+`افتح بموقف عادي في ٥ ثواني، وبعده فوراً حاجة غلط.`,
+`عرّف الصراع في جملة واحدة: مين عايز إيه ومين واقف في طريقه.`,
+`حوار قصير، كل سطر بيكشف حاجة أو بيزوّد الضغط.`,
+`قبل النهاية، كشف صغير بيقلب فهمنا.`,
+`اقطع على سؤال أو قرار، مش على إجابة.`
+],
+example:`(موقف) أختين بيفطروا. (غلط) موبايل واحدة بيرن وبيبان اسم المتوفّي. (صراع) التانية عايزة تعرف مين بيرن. (كشف) المتصل بيقول "أنا عارف إنك سمعتي". (قطع) الباب بيخبط.`,
+pitfall:`تشرح ماضي الشخصيات في الحلقة الأولى كلها. الحلقة الأولى تشد، والسر يتفتح على ٥ حلقات.`},
+
+{id:'voiceover',cat:'script',title:'سكريبت التعليق الصوتي',
+tags:['فيديو','صوت'],
+what:`نص مكتوب للأذن مش للعين: جمل قصيرة، فواصل تنفّس، وكلمات سهلة النطق.`,
+when:`فيديو وثائقي، إعلان بصوت، فيديو شرح بدون ظهور حد.`,
+steps:[
+`اكتب جملة واحدة لكل فكرة.`,
+`حط فواصل (/) مكان التنفّس.`,
+`اقرأ بصوت عالي وأنت بتكتب، وامسح أي كلمة تلخبط لسانك.`,
+`حدّد سرعة: ٢.٥ كلمة في الثانية تقريباً للشرح المريح.`,
+`اسمع التسجيل وعدّل الجمل الطويلة.`
+],
+example:`"فيه قرار واحد بياخده كل يوم / من غير ما يحس / وهو بيحدد حياته كلها. / القرار ده هو / إيه أول حاجة بيعملها الصبح."`,
+pitfall:`تكتب فقرات أدبية جميلة وصعبة النطق. الجملة اللي بتتلخبط في بقك مش هتتسمع حلو.`},
+
+{id:'script-format-tools',cat:'script',title:'أدوات وقواعد التنسيق',
+tags:['تنسيق','أدوات'],
+what:`قواعد شكل السكريبت اللي بتخليه مقروء للمنتج: خط واحد ثابت، هوامش، سطر فاضي بين المشاهد، وترقيم الصفحات.`,
+when:`قبل ما تبعت سكريبت لحد، أو قبل ما تطبعه.`,
+steps:[
+`استخدم خط واضح بمقاس ١٢، وهوامش متساوية.`,
+`سطر فاضي بين كل مشهد والتاني.`,
+`أسماء الشخصيات في سطر لوحدها، والحوار تحتها.`,
+`رقّم الصفحات، واكتب العنوان في أول صفحة.`,
+`حوّل لـ PDF قبل الإرسال.`
+],
+example:`العنوان: "بابا" — فيلم قصير — نسخة ٢
+الصفحة ١ / ٦
+د/خ — مطبخ صغير — صبح`,
+pitfall:`تبعت ملف Word بيتفتح بشكل مختلف على جهاز التاني. PDF بيحل ده.`},
+
+{id:'ad-script-30',cat:'script',title:'سكريبت إعلان ٣٠ ثانية',
+tags:['إعلان','فيديو'],
+what:`إعلان قصير بأربع نبضات: خطاف بصري، مشكلة، حل، ودليل + طلب. كل ثانية محسوبة.`,
+when:`إعلان فيديو على فيسبوك، إنستجرام، تيك توك، أو يوتيوب.`,
+steps:[
+`٠–٣: خطاف بصري (حاجة غريبة بتحصل).`,
+`٣–٨: المشكلة بلغة الجمهور نفسه.`,
+`٨–١٨: المنتج وهو بيحل المشكلة (مش وصف، فعل).`,
+`١٨–٢٥: دليل: نتيجة، رقم، أو رأي عميل.`,
+`٢٥–٣٠: طلب واضح + إزاي يشتري.`
+],
+example:`(بصري) إيد بتفتح درج مليان كريمات. (مشكلة) "كل كريم جربتيه وعدّى أسبوعين وملاحظتيش فرق؟" (حل) "الكريم ده فيه ١٠٪ يوريا…" (دليل) "٤٧ بنت جربوه و٩٠٪ قالوا الفرق في ٥ أيام." (طلب) "اطلبه من اللينك، والدفع عند الاستلام."`,
+pitfall:`تتكلم عن مكونات المنتج أكتر من نتيجة العميل. الناس بتشتري النتيجة.`}
+];
+
+LIB.push(
+/* ================= الإعلانات ================= */
+{id:'aida',cat:'ads',title:'AIDA — انتباه، اهتمام، رغبة، فعل',
+tags:['إعلان','كلاسيكي'],
+what:`أشهر فريمورك إعلاني: تلفت الانتباه، تخلّي القارئ يهتم، تولّد رغبة، وتقفله بفعل. ترتيب بيحاكي قرار الشراء.`,
+when:`إعلان مكتوب، صفحة منتج، إيميل تسويقي، أو سكريبت إعلان فيديو.`,
+steps:[
+`Attention: أول سطر لازم يوقف التمرير. سؤال، رقم، أو جملة مضادة للتوقّع.`,
+`Interest: اربط الموضوع بحياة القارئ، وبيّن إنك فاهم مشكلته.`,
+`Desire: بيّن النتيجة بعد استخدام المنتج، وقوّيها بدليل أو مقارنة.`,
+`Action: طلب واحد، واضح، وسهل: اطلب، اكتب، دوس.`
+],
+example:`انتباه: "بقالك سنة بتكتب إعلانات ومفيش مبيعات؟"
+اهتمام: "المشكلة مش في المنتج، في أول ٧ كلمات."
+رغبة: "القالب ده بيخلي أول سطر يوقف التمرير، و٨ من ١٠ بيوصلوا للنهاية."
+فعل: "حمّل القالب مجاناً من اللينك."`,
+pitfall:`تستنى لآخر سطر عشان تقول الفايدة. الرغبة لازم تبدأ من السطر التاني.`},
+
+{id:'pas',cat:'ads',title:'PAS — مشكلة، تهييج، حل',
+tags:['إعلان','مباشر'],
+what:`أسرع فريمورك إعلاني: تسمّي المشكلة، تزوّد الإحساس بيها، وتقدّم الحل. قوي جداً في الإعلانات المباشرة.`,
+when:`الجمهور عارف إن عنده مشكلة بس مؤجّل الحل، أو منتج بيحل وجع واضح.`,
+steps:[
+`Problem: اكتب المشكلة بلغة العميل نفسه، في جملة واحدة.`,
+`Agitate: وضّح تكلفة استمرارها: وقت، فلوس، إحراج. من غير مبالغة.`,
+`Solve: اعرض الحل، وقول بالظبط إزاي بيقطع المشكلة.`,
+`زوّد طلب واحد في الآخر.`
+],
+example:`"بتقعد ساعتين تكتب كابشن ومفيش تفاعل." (مشكلة)
+"وكل يوم بيعدّي، المحتوى بيقل، والمنافس بيكبر وأنت واقف." (تهييج)
+"٥ قوالب جاهزة بتكتب بيها كابشن في ٣ دقايق، ومعاها أمثلة." (حل)
+"خدهم من اللينك." (طلب)`,
+pitfall:`تزوّد التهييج لحد ما تحس إنك بتخوّف العميل. الضغط الزيادة بيولّد مقاومة مش شراء.`},
+
+{id:'bab',cat:'ads',title:'BAB — قبل، بعد، جسر',
+tags:['إعلان','تحوّل'],
+what:`توري الوضع الحالي، وبعده الوضع بعد الحل، وبعدين الجسر اللي بينقل العميل من الأول للتاني.`,
+when:`المنتج بيحل حالة مستمرة (تعب، مظهر، تنظيم وقت)، أو لما تكون النتيجة بصرية.`,
+steps:[
+`Before: صوّر الحالة الحالية بتفاصيل محسوسة.`,
+`After: صوّر الحالة بعد الحل، بنفس التفاصيل.`,
+`Bridge: المنتج/الخطوة اللي بتنقل من قبل لبعد، في جملة.`,
+`دليل + طلب.`
+],
+example:`قبل: "بتبدأ يومك بتلاتين دقيقة تدوير على اللينكات."
+بعد: "بتفتح ملف واحد وكل حاجة قدامك."
+الجسر: "الملف ده منظّم بستة أقسام بتنسخ منها على طول."`,
+pitfall:`تكتب "بعد" بشكل مبالغ فيه (حياة مثالية). خليها واقعية عشان تصدّق.`},
+
+{id:'four-ps',cat:'ads',title:'4Ps — وعد، صورة، إثبات، دفع',
+tags:['إعلان','سوشيال'],
+what:`أربع خطوات: وعد كبير، صورة حسّية للنتيجة، إثبات إنه بيشتغل، ودعوة للتحرك.`,
+when:`إعلان سوشيال، بوست ممول، أو كابشن بيبيع.`,
+steps:[
+`Promise: وعد محدد بزمن ونتيجة.`,
+`Picture: خلّي القارئ يتخيّل اللحظة بعد النتيجة.`,
+`Proof: رقم، تجربة، شهادة، أو مقارنة.`,
+`Push: طلب مباشر مع سبب فوري.`
+],
+example:`"في ٧ أيام هتبقى بتنام قبل ١٢." — "هتصحى من غير منبّه، وفنجان واحد هيكفيك." — "٨ من ١٠ جربوه قالوا إنهم ناموا أسرع في تالت يوم." — "ابدأ الليلة، العرض لحد الخميس."`,
+pitfall:`الوعد الكبير من غير إثبات بيبقى كلام. لو مش عندك دليل، صغّر الوعد.`},
+
+{id:'fab',cat:'ads',title:'FAB — خصيصة، ميزة، فايدة',
+tags:['إعلان','منتج'],
+what:`تحويل مواصفات المنتج لمعنى في حياة العميل: الخصيصة إيه هي، الميزة إيه اللي بتعملها، الفايدة إيه اللي بيحس بيها.`,
+when:`صفحة منتج، كتالوج، أو إعلان منتج فيه مواصفات كتير.`,
+steps:[
+`اكتب الخصيصة (Feature): وزن، مكوّن، مقاس، مدة.`,
+`حوّلها لميزة (Advantage): بتعمل إيه بشكل عملي.`,
+`حوّلها لفايدة (Benefit): بتغيّر إيه في يومه.`,
+`قدّم الفايدة الأول، والخصيصة كدليل.`
+],
+example:`خصيصة: صابون ١٠٠ جرام بزيت جوز الهند.
+ميزة: بيرغي كفاية لشهر.
+فايدة: مش هتحتاج تشتري كل أسبوعين، وهتوفر فلوسك.`,
+pitfall:`تقول الخصايص وتقف. العميل مش بيدفع في "١٠٠ جرام"، بيدفع في اللي هيكسبه.`},
+
+{id:'before-after-bridge',cat:'ads',title:'Before–After–Bridge بالصور',
+tags:['إعلان','بصري'],
+what:`نسخة بصرية من BAB: لقطة قبل، لقطة بعد، وجسر بيوضّح المنتج. بتشتغل حلو في فيديو ١٥ ثانية.`,
+when:`إعلان فيديو قصير، أو كاروسيل صور.`,
+steps:[
+`لقطة قبل: الفوضى أو الوجع، بكادر ثابت.`,
+`لقطة بعد: نفس الكادر بعد الحل.`,
+`لقطة الجسر: المنتج أو الخطوة في النص.`,
+`سطر واحد فوق كل لقطة، وطلب في الآخر.`
+],
+example:`(قبل) مكتب مليان ورق / "قبل: بتدوّر على عقد ربع ساعة." (جسر) الملف مفتوح على الشاشة / "الملف بيرتّب كل عقد باسمه." (بعد) المكتب فاضي / "بعد: ٣ ثواني وتلاقيه."`,
+pitfall:`تخلي لقطة "بعد" مختلفة في المكان والإضاءة، فيبان إنها مش نفس الحالة.`},
+
+{id:'objections',cat:'ads',title:'معالجة الاعتراضات',
+tags:['إعلان','بيع'],
+what:`قبل ما العميل يشتري، عنده ٣–٥ اعتراضات (غالي، مش هيشتغل معايا، مش محتاجه دلوقتي، مش واثق). الرد عليها في النص بيقفل الصفقة.`,
+when:`إعلان لمنتج مدفوع، صفحة بيع، أو رد واتساب على عميل متردد.`,
+steps:[
+`اكتب الاعتراضات بكلام العميل الحقيقي، من التعليقات والرسايل.`,
+`رتّبها من الأقوى للأضعف.`,
+`رد على كل واحد بدليل أو ضمان، مش بكلام إنشائي.`,
+`حط الردود في مكانها الطبيعي في النص، مش في آخر فقرة.`
+],
+example:`"غالي؟ السعر ده مرة واحدة، والبديل بتشتريه كل شهرين."
+"مش هيشتغل معايا؟ فيه ضمان استرجاع ١٤ يوم."
+"مش محتاجه دلوقتي؟ خده على جنب، بس العرض بيخلص الخميس."`,
+pitfall:`تكتب ردود عامة ("جودة عالية، سعر مناسب") من غير رقم أو ضمان.`},
+
+{id:'ugc-script',cat:'ads',title:'إعلان UGC — بلسان العميل',
+tags:['إعلان','تيك توك'],
+what:`إعلان شكله مش إعلان: حد عادي بيحكي تجربته بكلامه، والكاميرا بتلقطه وهو بيعمل حاجة.`,
+when:`تيك توك وريلز، أو لما الإعلانات المصقولة بتفشل.`,
+steps:[
+`ابدأ بجملة اعتراض: "كنت فاكر ده كلام فاضي."`,
+`احكي التجربة بترتيب: المشكلة، أول محاولة، الفرق.`,
+`ورّي المنتج في الاستخدام، مش في العلبة.`,
+`قول نتيجة واحدة محددة، مش "غيّر حياتي".`,
+`اقفل بطلب بسيط أو سؤال.`
+],
+example:`"كنت فاكر كريمات الشعر كلها زي بعض. جربت ده لأن صحبتي جابته. أول أسبوع مفيش حاجة. تاني أسبوع شعري بقى بيتسرّح من غير وجع. مش معجزة، بس فرق."`,
+pitfall:`تخلي حد يقرأ سكريبت مكتوب بلغة إعلانية، فبيطلع مصطنع. سيب مساحة للكلام الطبيعي.`},
+
+{id:'whatsapp-ad',cat:'ads',title:'إعلان واتساب للطلب المباشر',
+tags:['واتساب','مصر','بيع'],
+what:`رسالة قصيرة بتوصل للعميل في واتساب: صورة + سطر فايدة + سعر + طريقة الطلب في سطرين.`,
+when:`البيع المباشر في مصر، أو متابعة عميل سأل ومشتراش.`,
+steps:[
+`أول سطر: اسم المنتج + الفايدة في ٧ كلمات.`,
+`سطر تاني: السعر، ومقاس/لون لو محتاج.`,
+`سطر تالت: عرض محدود أو هدية، لو موجود.`,
+`سطر رابع: طريقة الطلب ("ابعت عنوانك وأنا أحجزه").`,
+`متكتبش فقرات: ٤ أسطر كتير.`
+],
+example:`"صابونة اللافندر — نضارة وريحة بتقعد اليوم كله.
+٥٠ جرام بـ٧٥ جنيه، والـ٣ بـ٢٠٠.
+التوصيل ٣ أيام لكل المحافظات، والدفع عند الاستلام.
+ابعت عنوانك وأنا أحجزهولك."`,
+pitfall:`تبعت رسالة طويلة فيها كل التفاصيل مرة واحدة. أول رسالة وظيفتها تفتح الحوار، مش تقفله.`},
+
+{id:'offer-stack',cat:'ads',title:'بناء العرض',
+tags:['عرض','بيع'],
+what:`بدل ما تبيع منتج بسعر، تبني عرض: المنتج + إضافة + ضمان + سبب للاستعجال. القيمة بتبان أكبر من السعر.`,
+when:`صفحة بيع، عرض خاص، أو حملة موسمية.`,
+steps:[
+`اكتب المنتج الأساسي وقيمته.`,
+`زوّد إضافة صغيرة بتزيد النتيجة (دليل، بونص، شحن).`,
+`حط ضمان بيقلل الخطر.`,
+`حدّد سبب حقيقي للاستعجال: كمية، تاريخ، أو سعر بيفضل ثابت.`,
+`قارن: العرض كله بكام، والسعر لوحده كام.`
+],
+example:`"الكتاب + ٥ قوالب جاهزة + جلسة مراجعة نص ساعة = ٤٠٠ جنيه. الكتاب لوحده ٢٠٠. العرض لحد آخر الشهر."`,
+pitfall:`تكدّس بونصات ملهاش علاقة بالنتيجة، فيبان رخيص ومش مصدق.`},
+
+{id:'ad-testing',cat:'ads',title:'اختبار الإعلان قبل الصرف',
+tags:['إعلان','قياس'],
+what:`قبل ما تدفع في إعلان، اختبره: ٣ عناوين × ٢ صور، وقيس أول ٣ ثواني والتكلفة لكل نتيجة.`,
+when:`قبل أي ميزانية إعلانية، وكل مرة تغيّر الجمهور.`,
+steps:[
+`اكتب ٣ نسخ من أول سطر بس، واختبرهم.`,
+`الصورة/الفيديو: اختبر ٢ مشاهد افتتاحية.`,
+`شغّل ميزانية صغيرة ٣ أيام، وشوف معدل الاستمرار في المشاهدة.`,
+`اقتل النسخة اللي أول ٣ ثواني فيها ضعيفة، حتى لو باقي النص حلو.`,
+`وسّع بس في اللي نجح.`
+],
+example:`نسخة أ: "٣ كلمات خلت العميل يوافق." نسخة ب: "السعر مش مشكلتك." نسخة ج: "لو بتبيع ومش بتبيع…". اللي بيوقف التمرير أكتر هو اللي ياخد الميزانية.`,
+pitfall:`تغيّر كل حاجة مرة واحدة، فمش هتعرف إيه اللي نجح.`}
+);
+
+LIB.push(
+/* ================= الخطافات ================= */
+{id:'hook-question',cat:'hooks',title:'خطاف السؤال المباشر',
+tags:['خطاف','سؤال'],
+what:`سؤال بيخص الجمهور بشكل شخصي، بيخليه يجاوب في دماغه ويتوقف.`,
+when:`أول سطر في فيديو أو بوست، وأول جملة في إعلان موجه لجمهور محدد.`,
+steps:[
+`ابدأ بـ"إنت" أو "بتعمل إيه لما…" عشان تخاطب شخص مش جمهور.`,
+`اسأل سؤال بيوجع أو بيفضح عادة، مش سؤال معلومات.`,
+`خلي السؤال قصير: ٧ كلمات أو أقل.`,
+`بعد السؤال، ادّي إجابة سريعة عشان متبقاش خدعة.`
+],
+example:`"بتقعد قد إيه بتدوّر على أول سطر؟" / "آخر مرة كتبت حاجة عجبتك كانت إمتى؟"`,
+pitfall:`السؤال العام ("إنت جاهز تنجح؟") بيبقى إعلان مبيعات مش خطاف.`},
+
+{id:'hook-stat',cat:'hooks',title:'خطاف الرقم',
+tags:['خطاف','رقم'],
+what:`رقم محدد بيكسر التوقّع: كبير، غريب، أو مخالف للمنطق. الأرقام بتتخزن في الدماغ أسرع من الكلام.`,
+when:`عندك دليل أو تجربة أو إحصائية، أو بتفكك اعتقاد شائع.`,
+steps:[
+`اختار رقم واحد بس، وخلّيه غريب شوية.`,
+`حط الرقم في أول ٥ كلمات.`,
+`قول الرقم بيدل على إيه في نفس الجملة.`,
+`جهّز التفسير في السطر اللي بعده على طول.`
+],
+example:`"٩٠٪ من الإعلانات بتخسر في أول ٣ ثواني." / "٣ كلمات بس، وباع ١٢٠٠ نسخة."`,
+pitfall:`تخترع رقم. أي رقم مش حقيقي بيتكشف، وبيضيّع الثقة كلها.`},
+
+{id:'hook-contrarian',cat:'hooks',title:'خطاف القلب (نفي المتوقّع)',
+tags:['خطاف','رأي'],
+what:`تقول عكس اللي الناس مصدقاه، أو تنفي نصيحة شائعة. بيثير فضول وبيخلق جدل مفيد.`,
+when:`عندك رأي مدعوم بتجربة، أو بتفكك نصيحة قديمة.`,
+steps:[
+`اكتب الاعتقاد الشائع في نص جملة.`,
+`انفيه بوضوح: "غلط" / "مش صح".`,
+`ادّي سبب واحد سريع.`,
+`وضّح البديل الصح في الفيديو.`
+],
+example:`"النصيحة اللي بتسمعها كل يوم 'اكتب زي ما بتتكلم' — هي اللي مخلياك مش واضح."`,
+pitfall:`تنفي حاجة وأنت مش عندك بديل. الجدل من غير قيمة بيخسرك الجمهور.`},
+
+{id:'hook-midaction',cat:'hooks',title:'خطاف منتصف الحدث',
+tags:['خطاف','قصة'],
+what:`تبدأ من أعلى لحظة توتر في الحكاية، وبعدها ترجع تحكي. أقوى خطاف قصصي.`,
+when:`عندك قصة أو تجربة، أو بتفتح حلقة من سلسلة.`,
+steps:[
+`اختار اللحظة اللي فيها خسارة أو مفاجأة.`,
+`ابدأ بجملة فيها فعل وحركة.`,
+`سيب معلومة ناقصة: مين؟ ليه؟ إزاي؟`,
+`ارجع للبداية بسرعة، ومتطولش.`
+],
+example:`"في التالتة الفجر كنت واقف في الشارع بملابس الشغل، والموبايل بيتهز في جيبي."`,
+pitfall:`تبدأ من المنتصف وبعدها متكمّلش القصة، فالجمهور بيحس إنه اتنصب عليه.`},
+
+{id:'hook-objection',cat:'hooks',title:'خطاف الاعتراض',
+tags:['خطاف','بيع'],
+what:`تبدأ بالاعتراض اللي الجمهور بيفكر فيه، فبيحس إنك بتقرا دماغه.`,
+when:`إعلان لمنتج بيتباع، أو محتوى بيحل مشكلة معروفة.`,
+steps:[
+`اكتب الاعتراض بكلام العميل نفسه: "غالي"، "مش هيعمل حاجة".`,
+`قول إن ده طبيعي: "وأنا كنت فاكر كده."`,
+`ادّي أول دليل بيكسر الاعتراض.`,
+`كمّل بباقي التفاصيل.`
+],
+example:`"غالي؟ لو حسبتها، بتدفع أكتر في الشهر على حاجات مش بتفرق."`,
+pitfall:`تكتب الاعتراض بشكل سطحي عشان ترد عليه بسرعة. الاعتراض لازم يبان حقيقي.`},
+
+{id:'hook-curiosity',cat:'hooks',title:'خطاف الفضول (المعلومة المخبّية)',
+tags:['خطاف','فضول'],
+what:`توعد بمعلومة أو سر، من غير ما تفصح عنه في الأول.`,
+when:`محتوى تعليمي، أو قصة فيها كشف.`,
+steps:[
+`قول إن فيه حاجة مخبّية، وحدد مين اللي بيستخدمها.`,
+`متقولش الحاجة نفسها في السطر الأول.`,
+`ادّي تلميح واحد صغير.`,
+`افصح بسرعة: الفضول الطويل بيبقى نصب.`
+],
+example:`"فيه حاجة بيعملها كل كاتب إعلانات شاطر، ومحدش بيعلمها في الكورسات."`,
+pitfall:`تستخدم الفضول في كل فيديو، فالناس بتحس بالتكرار. نوّع.`},
+
+{id:'hook-challenge',cat:'hooks',title:'خطاف التحدي',
+tags:['خطاف','تحدي'],
+what:`تحدي بوقت أو بشرط: "جرّب ده ٣ أيام"، "اكتب سطر واحد قبل ما تكمل".`,
+when:`محتوى عملي، أو تحدي مجتمعي، أو بداية سلسلة.`,
+steps:[
+`حدّد التحدي بدقة: إيه، لمدة كام، وإيه النتيجة.`,
+`خلّيه سهل التنفيذ النهاردة.`,
+`قول إيه اللي بيخلي الناس تفشل فيه.`,
+`اطلب منهم يشاركوا النتيجة.`
+],
+example:`"اكتب أول سطر من أي حاجة النهاردة، وبعدها اقفل الموبايل ١٠ دقايق. جرّبها ٣ أيام وقوللي."`,
+pitfall:`تحدي مستحيل عشان يبان قوي. التحدي اللي محدش يقدر يعمله مبيجيبش تفاعل.`},
+
+{id:'hook-beforeafter',cat:'hooks',title:'خطاف قبل/بعد',
+tags:['خطاف','بصري'],
+what:`تفتح بلقطة "بعد" المثيرة، وبعدها توري "قبل". الفرق هو اللي بيشد.`,
+when:`إعلان، محتوى تحوّل، أو نتيجة بصرية.`,
+steps:[
+`ابدأ بالنتيجة النهائية في ٢ ثانية.`,
+`ارجع للحالة القديمة بنفس الكادر.`,
+`بيّن الفرق بسرعة، من غير كلام كتير.`,
+`كمّل بالطريقة.`
+],
+example:`(لقطة) مكتب فاضي ومرتّب — "ده مكتبي بعد أسبوعين." (لقطة) نفس المكتب مليان ورق — "وده كان قبل."`,
+pitfall:`تخلي "بعد" غير واقعية، فالناس متصدقش.`},
+
+{id:'hook-mistake',cat:'hooks',title:'خطاف الخطأ الشائع',
+tags:['خطاف','تعليمي'],
+what:`تبدأ بالخطأ اللي معظم الناس بيعملوه، فبيحس إنه اتكشف.`,
+when:`محتوى تعليمي، محتوى تصحيح مفاهيم، أو محتوى بيبيع حل.`,
+steps:[
+`اذكر الخطأ في جملة واحدة.`,
+`قول مين بيعمله (الجمهور نفسه).`,
+`وضّح تكلفته في سطر.`,
+`ادّي البديل الصح.`
+],
+example:`"أكبر خطأ في الكابشن إنك بتشرح المنتج بدل ما تقول العميل هيكسب إيه."`,
+pitfall:`تكدّب أخطاء مش حقيقية عشان تجذب الانتباه.`},
+
+{id:'hook-callout',cat:'hooks',title:'خطاف النداء المحدد',
+tags:['خطاف','جمهور'],
+what:`تسمّي جمهور بعينه، فالناس التانية تعدّي والناس المستهدفة تتوقف.`,
+when:`محتوى موجه لمجموعة معينة: أمهات، طلبة، أصحاب متاجر، مصورين.`,
+steps:[
+`سمّي الجمهور في أول ٣ كلمات: "لو إنت صاحب متجر…"`,
+`زوّد صفة بتضيّق الدايرة.`,
+`قول المشكلة اللي بتخصه.`,
+`كمّل بالمحتوى المخصص.`
+],
+example:`"لو إنت بتصوّر بالموبايل وبتنشر كل يوم… الفيديو ده هيوفرلك ساعة."`,
+pitfall:`تسمّي جمهور واسع جداً ("لو إنت شخص طموح")، فالنداء بيضيع.`},
+
+{id:'hook-quote',cat:'hooks',title:'خطاف الاقتباس من الناس',
+tags:['خطاف','كلام الناس'],
+what:`تبدأ بجملة قالها عميل أو حد من الجمهور، بصوته هو.`,
+when:`عندك تعليقات، رسايل، أو مراجعات حقيقية.`,
+steps:[
+`اختار جملة فيها انفعال أو اعتراض.`,
+`اكتبها بين علامات تنصيص، ومن غير تعديل.`,
+`قول مين قالها (عميل، متابع، صاحب).`,
+`رد عليها بالمحتوى.`
+],
+example:`"«جربت كل حاجة ومفيش فايدة» — الجملة دي جاتلي ١٤ مرة الشهر ده."`,
+pitfall:`تألّف اقتباس. لو الحاجة مش حقيقية، اسندها لنفسك.`},
+
+{id:'hook-list',cat:'hooks',title:'خطاف القائمة',
+tags:['خطاف','قائمة'],
+what:`توعد بعدد محدد من الحاجات، فالجمهور بيعرف إيه اللي مستنيه وبيكمّل.`,
+when:`محتوى تعليمي سريع، أو فيديو نصايح.`,
+steps:[
+`حدّد الرقم في أول جملة.`,
+`قول الموضوع بدقة.`,
+`خلّي كل نقطة قصيرة وواضحة.`,
+`حافظ على الرقم اللي وعدت بيه بالظبط.`
+],
+example:`"٥ حاجات بتخلي أول سطر بتاعك يوقف التمرير."`,
+pitfall:`توعد بـ٥ وتدّي ٣. عدم الوفاء بالوعد بيقلل الثقة.`},
+
+{id:'hook-visual',cat:'hooks',title:'الخطاف البصري',
+tags:['خطاف','فيديو'],
+what:`أول لقطة بتحصل فيها حاجة غريبة أو حركة، قبل أي كلام. الصورة بتوقف الإصبع قبل الأذن.`,
+when:`تيك توك، ريلز، إعلان فيديو.`,
+steps:[
+`اختار لقطة واحدة فيها حركة أو تناقض.`,
+`ابدأ بها من غير شعار ولا مقدمة.`,
+`حط الكلام على الشاشة في أول ثانية.`,
+`متسبش أول ثانية ساكنة.`
+],
+example:`إيد بترمي كوباية في الزبالة، والكلام على الشاشة: "ده أول قرار صح خدته الشهر ده."`,
+pitfall:`تبدأ بلوجو أو إنترو. ٢ ثواني لوجو = خسارة نص الجمهور.`}
+);
+
+LIB.push(
+/* ================= النبرة والصوت ================= */
+{id:'tone-choice',cat:'voice',title:'اختيار النبرة قبل الكتابة',
+tags:['نبرة','تخطيط'],
+what:`النبرة هي موقفك من الموضوع والجمهور. بتتحدد من: مين بيكلم مين، وإيه اللي محتاجه دلوقتي.`,
+when:`قبل أول سطر في أي نص: إعلان، فيديو، صفحة، رسالة.`,
+steps:[
+`حدّد الجمهور ومزاجه: مستعجل، قلق، فضولي، مقهور.`,
+`حدّد علاقتك بيه: صاحب، خبير، بائع، معلم.`,
+`اختار نبرة واحدة أساسية، ونبرة تانية للتفاصيل (مثلاً: ودود + واثق).`,
+`اكتب ٣ جمل تجربة، واقرأهم بصوت عالي.`
+],
+example:`جمهور أمهات مشغولة + علاقة "صاحبة بتفهم" = نبرة ودودة ومباشرة، من غير مبالغة ولا تحذير.`,
+pitfall:`تكتب بنبرة مختلفة في كل فقرة، فالنص بيبان مجمّع من مصادر.`},
+
+{id:'tone-three',cat:'voice',title:'النبرات الثلاث الأساسية',
+tags:['نبرة','أساسي'],
+what:`رسمي (مؤسسي)، ودود (قريب)، وفكاهي (خفيف). كل واحدة ليها قواعد كلمات وجمل.`,
+when:`لما تحس إن النص "مش واضح هويته" أو بيلخبط الجمهور.`,
+steps:[
+`رسمي: جمل كاملة، ضمير "نحن"، بدون عامية، ومصطلحات واضحة.`,
+`ودود: مخاطبة مباشرة بضمير "إنت"، جمل متوسطة، أمثلة من الحياة.`,
+`فكاهي: مقارنات غير متوقعة، مبالغة محسوبة، وذاتية في الكلام.`,
+`اختار واحدة، والتانية بس في التفاصيل.`
+],
+example:`نفس الفكرة بثلاث نبرات:
+رسمي: "نقدّم حلاً عملياً لتحسين جودة الكتابة الإعلانية."
+ودود: "لو إعلانك مش بيبيع، المشكلة غالباً في أول سطر."
+فكاهي: "إعلانك بيصرخ في وش الناس، فمحدش بيرد عليه."`,
+pitfall:`تخلط الفكاهي مع موضوع حساس (فلوس، صحة، فقد).`},
+
+{id:'tone-authority',cat:'voice',title:'نبرة الثقة بدون تفخيم',
+tags:['نبرة','ثقة'],
+what:`الثقة بتيجي من التفاصيل والأرقام والتجربة، مش من كلمات كبيرة.`,
+when:`صفحة بيع، محتوى خبير، أو عرض خدمة.`,
+steps:[
+`استبدل الكلمات الكبيرة بتفاصيل: بدل "احترافي" قول "٤٠ مشروع في ٣ سنين".`,
+`قول اللي مش بتعمله كمان (بيعمل ثقة).`,
+`متستخدمش "الأفضل في مصر" من غير دليل.`,
+`استخدم جمل قصيرة وحاسمة.`
+],
+example:`"أكتب إعلانات لمتاجر صغيرة. مش بعمل تصاميم، ومش بوعد بمبيعات في يوم."`,
+pitfall:`المبالغة ("نغيّر حياتك") بتقلل المصداقية عند الجمهور الواعي.`},
+
+{id:'tone-colloquial',cat:'voice',title:'عامية ولا فصحى؟',
+tags:['نبرة','مصر','لغة'],
+what:`الفصحى بتنفع للمحتوى المرجعي والرسمي، والعامية بتنفع للمحتوى القريب والإعلان. الأهم إنك تختار وتلتزم.`,
+when:`قبل كتابة أي محتوى موجه لجمهور مصري.`,
+steps:[
+`إعلان ومحتوى سوشيال: عامية مبسطة.`,
+`مقال مرجعي أو صفحة رسمية: فصحى سهلة من غير تعقيد.`,
+`محتوى مختلط: عامية في الأمثلة والحوار، فصحى في الشرح.`,
+`اقرأ بصوت عالي: لو الجملة مش بتتقال، غيّرها.`
+],
+example:`فصحى: "اختر عنواناً يوضح الفائدة."
+عامية: "اختار عنوان يقول فايدته في وشه."`,
+pitfall:`تخلط الفصحى والعامية في نفس الجملة ("لقد جربت الحل ده") فبيبان مصطنع.`},
+
+{id:'tone-consistency',cat:'voice',title:'الاتساق الصوتي',
+tags:['نبرة','اتساق'],
+what:`الصوت الواحد عبر المنشورات بيميّزك. بيتحدد بـ: طول الجملة، الكلمات المتكررة، طريقة الافتتاح، وطريقة الإغلاق.`,
+when:`لما تفتح حساب أو صفحة جديدة، أو تحس إن محتواك "مش عارف هويته".`,
+steps:[
+`اختار ٣ صفات للصوت (مثلاً: مباشر، عملي، دافي).`,
+`اكتب قايمة كلمات ممنوعة (كلام مبالغ، مصطلحات أجنبية).`,
+`اختار طريقة افتتاح ثابتة (سؤال، رقم، مشهد).`,
+`راجع ٥ منشورات قديمة: هل فيهم صوت واحد؟`
+],
+example:`صوت "المدرّب العملي": كل بوست يبدأ بخطأ شائع، وينتهي بخطوة واحدة النهاردة.`,
+pitfall:`تغيير الصوت حسب الترند، فبتفقد اللي بيتابعك عشان أسلوبك.`}
+);
+
+LIB.push(
+/* ================= اللغة المجازية ================= */
+{id:'simile',cat:'language',title:'التشبيه',
+tags:['مجاز','تشبيه'],
+what:`مقارنة بين حاجتين بأداة: زي، كأن، مثل. بتقرّب المعنى وتخلي الوصف محسوس.`,
+when:`لما تحس إن الوصف جاف أو مجرد، أو عايز توضّح إحساس صعب.`,
+steps:[
+`حدّد الصفة اللي عايز توصّلها (بطء، ثقل، راحة).`,
+`دوّر على حاجة في حياة الجمهور فيها نفس الإحساس.`,
+`اربطهم بأداة تشبيه واحدة.`,
+`اقطع كل تشبيه مالوش وظيفة.`
+],
+example:`"الانتظار كان تقيل زي شنطة مية على كتف واحد." / "صوته كان ناعم زي قماش مغسول كتير."`,
+pitfall:`تشبيه مبتذل ("زي القمر"، "زي الأسد"). استخدم صور من عالم الجمهور نفسه.`},
+
+{id:'metaphor',cat:'language',title:'الاستعارة',
+tags:['مجاز','استعارة'],
+what:`تقول إن حاجة هي حاجة تانية من غير أداة مقارنة. أقوى من التشبيه، وبتدخل القارئ جوه الصورة على طول.`,
+when:`عايز جملة تفضل في الدماغ، أو تفتح نص أو عنوان.`,
+steps:[
+`اختار الصورة اللي هتشتغل عليها (بحر، سكة، باب).`,
+`استخدمها في جملة واحدة من غير "زي".`,
+`كمّل الصورة بفعل من عالمها (يغرق، يمشي، يتقفل).`,
+`صورة واحدة لكل فقرة، مش تلاتة.`
+],
+example:`"الموبايل بقى بابه الوحيد للدنيا." / "كلامه كان سكينة بتقطع الهوا."`,
+pitfall:`تخلط صورتين في جملة ("بحر من الحديد")، فالمعنى بيتهد.`},
+
+{id:'metonymy',cat:'language',title:'الكناية',
+tags:['مجاز','كناية'],
+what:`تقول الشيء بصفة أو جزء منه، مش باسمه. بيدي لمسة أدبية وكثافة للمعنى.`,
+when:`كتابة سردية، عناوين، أو محتوى عايز إحساس فكري.`,
+steps:[
+`حدّد الحاجة اللي عايز تلمّح لها.`,
+`اختار صفة أو جزء بيمثلها (إيد = مساعدة، قلم = قرار).`,
+`استخدمها في سياق يوضّح المقصود.`,
+`متستخدمهاش في نص تعليمي محتاج دقة.`
+],
+example:`"القرية كلها عارفة إن الشغلانة دي إيد أبوه." / "الحبر اللي على ورق الشركة مش بيمسح."`,
+pitfall:`تستخدم كناية غير واضحة، فالقارئ بيحس إنك بتتكلم بالطلاسم.`},
+
+{id:'personification',cat:'language',title:'التجسيد',
+tags:['مجاز','تجسيد'],
+what:`بتدي لجماد أو فكرة صفات إنسانية: بتخاف، بتستنى، بتحكي.`,
+when:`كتابة سردية، إعلان عاطفي، أو محتوى بيوصّل إحساس.`,
+steps:[
+`اختار الشيء اللي هيتجسّد (وقت، بيت، فلوس).`,
+`ادّيله فعل إنساني واحد بس.`,
+`خلّي الفعل يخدم المعنى مش الزينة.`,
+`متكرّرهوش كتير في نفس النص.`
+],
+example:`"الفلوس مش بتنام، وبتسمع كل حاجة." / "البيت كان مستني حد يفتح الباب."`,
+pitfall:`تجسيد زيادة في نص إعلاني، فبيطلع شِعري ومش بيبيع.`},
+
+{id:'hyperbole',cat:'language',title:'المبالغة',
+tags:['مجاز','مبالغة'],
+what:`تضخيم متعمد للوصول لإحساس، مش لكذب. بتشتغل لما الجمهور يعرف إنها مبالغة.`,
+when:`محتوى فكاهي، إعلان فيه ثقة، أو عنوان جسور.`,
+steps:[
+`اختار حاجة قابلة للقياس.`,
+`ضخّمها بشكل واضح جداً.`,
+`حط بجانبها تفصيل حقيقي واحد.`,
+`متستخدمهاش في ادعاءات عن المنتج.`
+],
+example:`"ممكن أقعد أشرحلك الموضوع ده ١٠٠ سنة." / "الطابور كان بيوصل لكفر الشيخ."`,
+pitfall:`مبالغة في فوائد منتج ("هيغيّر حياتك في يوم") = ادعاء كاذب.`},
+
+{id:'sound-devices',cat:'language',title:'الجناس والسجع (بحرص)',
+tags:['مجاز','إيقاع'],
+what:`تشابه أصوات في آخر الجمل أو وسطها، بيدي إيقاع وحفظ. في العربية قوية جداً، وخطرها إنها تبقى تكلف.`,
+when:`عناوين، شعارات، أو جملة ختامية. مش في الشرح الطويل.`,
+steps:[
+`اختار كلمتين بينهم تشابه صوتي.`,
+`ابنِ الجملة حولهم، من غير ما تكسر المعنى.`,
+`اقرأ بصوت عالي: هل الجملة بتتقال طبيعي؟`,
+`لو لازم تغيّر المعنى عشان السجع، ارميه.`
+],
+example:`"اكتب مرة، واقراها مرة، وعدّلها مرة." / "الكلام بيفتح أبواب، والصمت بيسيبها مقفولة."`,
+pitfall:`السجع بيخلي الجملة مصطنعة، وخصوصاً في الإعلان.`},
+
+{id:'sensory',cat:'language',title:'الكتابة بالحواس',
+tags:['مجاز','حواس'],
+what:`تفاصيل محسوسة (صوت، ريحة، ملمس، طعم) بدل وصف مجرد. بتخلي القارئ يعيش المشهد.`,
+when:`سرد، إعلان منتج، أو أي نص محتاج إحساس.`,
+steps:[
+`استبدل الصفة المجردة بحاسة: بدل "الأكل كان حلو" → "ريحة السمن لفّت الأوضة".`,
+`اختار حسّين بس في الفقرة.`,
+`ادّي تفصيل صغير محدد (صوت المعلقة، برودة الكوباية).`,
+`ابعد عن الوصف العام ("كان جميل").`
+],
+example:`"الكوباية كانت سخنة على صوابعي، والقهوة فيها سكر زيادة." بدل: "كانت قهوة لذيذة."`,
+pitfall:`توصف كل الحواس في كل مشهد، فالنص بيتقل.`}
+);
+
+LIB.push(
+/* ================= الإيقاع ================= */
+{id:'sentence-length',cat:'pacing',title:'طول الجملة كأداة',
+tags:['إيقاع','جملة'],
+what:`جمل قصيرة = سرعة وتوتر. جمل طويلة = تفكير وهدوء. التنويع بينهم هو الإيقاع.`,
+when:`أي نص، وخصوصاً السرد والإعلان.`,
+steps:[
+`اكتب الجملة الطويلة، وبعدها جملة قصيرة جداً.`,
+`في لحظة التوتر: قصّر الجمل لحد ٥ كلمات.`,
+`في الشرح: اسمح بجملة أطول.`,
+`اقرأ بصوت عالي واسمع الإيقاع.`
+],
+example:`"كان بيمشي بسرعة. الشارع فاضي. الموبايل بيرن تاني. وفجأة… سكت كل حاجة."`,
+pitfall:`كل الجمل بنفس الطول، فالنص بيبقى ممل حتى لو معناه حلو.`},
+
+{id:'scene-cuts',cat:'pacing',title:'قطع المشهد',
+tags:['إيقاع','مونتاج'],
+what:`تنقّل بين مشاهد أو أفكار بسرعة، وبتخلّي الجمهور يكمّل الناقص في دماغه.`,
+when:`سكريبت، محتوى قصير، أو أي نص بيحكي أكتر من حدث.`,
+steps:[
+`اكتب المشهد اللي فيه الحدث الأساسي بس.`,
+`اقطع أي مقدمة قبل الحدث.`,
+`ادخل المشهد بعد بدايته بشوية، واطلع قبل نهايته.`,
+`اختبر: لو بدأت من السطر التاني، هل ضاع حاجة؟`
+],
+example:`بدل: "صحى، غسل وشه، فطر، وطلع" → "لبس الجزمة وهو بياكل عيش، والباب بيتقفل وراه."`,
+pitfall:`تقطع كل حاجة، فيبقى النص مفكك ومحدش فاهم إيه اللي بيحصل.`},
+
+{id:'compression',cat:'pacing',title:'التكثيف والحذف',
+tags:['إيقاع','تحرير'],
+what:`كل كلمة مالهاش وظيفة بتقلل سرعة النص. الحذف مش خسارة، هو توضيح.`,
+when:`المراجعة الثانية لأي نص، وخصوصاً الإعلان والفيديو.`,
+steps:[
+`اشيل كل صفة مش بتضيف معلومة.`,
+`اشيل التكرار: لو قلت الفكرة، متقولهاش تاني.`,
+`حوّل الجمل الاسمية لأفعال.`,
+`اقرأ بعد الحذف: هل المعنى اتغيّر؟`
+],
+example:`قبل: "أنا شخصياً بحب أقول إن أفضل حاجة ممكن تعملها عشان تبدأ هي إنك تبدأ فعلاً."
+بعد: "ابدأ. الباقي بيتظبط."`,
+pitfall:`تحذف كل التفاصيل لحد ما النص يبقى بلا شخصية.`},
+
+{id:'mobile-paragraphs',cat:'pacing',title:'الفقرة القصيرة للموبايل',
+tags:['إيقاع','موبايل'],
+what:`على الموبايل، الفقرة الطويلة بتبان حيطة. فقرة من سطرين، وسطر فاضي بينهم، بتخلي القراءة سهلة.`,
+when:`أي محتوى بيتقرأ على شاشة صغيرة: كابشن، مقال، رسالة.`,
+steps:[
+`خلي كل فقرة فكرة واحدة.`,
+`سطر واحد بين الفقرات.`,
+`استخدم سطر مستقل للجملة المهمة.`,
+`متستخدمش فقرة أطول من ٣ أسطر.`
+],
+example:`"أول سطر هو الإعلان الحقيقي.
+
+الباقي بس بيأكد.
+
+لو أول سطر ضعيف، مفيش حد هيقرا الباقي."`,
+pitfall:`تنسخ مقال طويل زي ما هو من Word، فبيطلع حيطة كلام.`},
+
+{id:'silence',cat:'pacing',title:'الصمت والوقفة',
+tags:['إيقاع','فيديو'],
+what:`السكوت المقصود في الفيديو (نص ثانية) بيدي وزن للجملة اللي بعده. في الكتابة: نقطة، سطر فاضي، أو جملة قصيرة.`,
+when:`سكريبت فيديو، أو لحظة مهمة في نص.`,
+steps:[
+`حدّد الجملة اللي عايزها تسمع.`,
+`حط قبلها وقفة أو سطر فاضي.`,
+`قصّر الجملة لـ٥ كلمات.`,
+`متكملش كلام على طول بعدها.`
+],
+example:`"خدت قرار… إنه ميرجعش." (وقفة) "ومرجعتش."`,
+pitfall:`وقفات كتير فبيبقى النص بطيء وممل.`}
+);
+
+LIB.push(
+/* ================= التحرير ================= */
+{id:'edit-checklist',cat:'editing',title:'قايمة التحرير العامة',
+tags:['تحرير','قايمة'],
+what:`سبع أسئلة بتمر بيها على أي نص قبل النشر.`,
+when:`قبل أي نشر، وقبل أي إرسال لعميل.`,
+steps:[
+`هل أول سطر يشد لوحده؟`,
+`هل كل فقرة بتضيف حاجة؟`,
+`هل فيه كلمة مبالغة مش مدعومة؟`,
+`هل الجمل الطويلة ممكن تتقسم؟`,
+`هل النبرة واحدة من الأول للآخر؟`,
+`هل فيه طلب واحد واضح؟`,
+`هل فيه خطأ إملائي أو علامة ترقيم ناقصة؟`
+],
+example:`نص إعلاني بعد المراجعة: أول سطر اتغيّر من "منتجنا الجديد" لـ"لو بتخسر عميل كل أسبوع، السبب في أول رسالة بتبعتها."`,
+pitfall:`تراجع النص وأنت مصمم على إنه حلو. سيب النص ساعة وبعدها اقراه.`},
+
+{id:'edit-dialogue',cat:'editing',title:'تحرير الحوار',
+tags:['تحرير','حوار'],
+what:`الحوار الحقيقي مليان تكرار وكلام ناقص. في النص، الحوار لازم يبان طبيعي بس يكون أقصر وأوضح.`,
+when:`أي مشهد فيه كلام، أو سكريبت تمثيلي.`,
+steps:[
+`اقرأ كل سطر بصوت عالي: لو مش هتقوله، امسحه.`,
+`اشيل التحيات والمقدمات ("إزاي حالك، تمام").`,
+`خلّي كل شخصية تتكلم بطريقتها: كلمات، طول جملة، سرعة.`,
+`خلّي المعلومات توصل من غير شرح مباشر.`
+],
+example:`بدل: "مرحبا يا أحمد، إزاي حالك؟ أنا عايز أسألك سؤال عن الشغل."
+→ "أحمد. الشغل خلص؟"`,
+pitfall:`تخلي كل الشخصيات بتتكلم بنفس الأسلوب، فمحدش بيفرق مين بيتكلم.`},
+
+{id:'edit-ad',cat:'editing',title:'تحرير الإعلان',
+tags:['تحرير','إعلان'],
+what:`مراجعة الإعلان بمعايير مختلفة: أول ٣ ثواني، وضوح العرض، ودليل واحد قوي، وطلب واحد.`,
+when:`قبل نشر أي إعلان، وقبل صرف أي ميزانية.`,
+steps:[
+`اقرأ أول سطر لوحده: هل يوقف التمرير؟`,
+`اشيل كل كلمة عن المنتج ومش عن العميل.`,
+`اختبر: هل فيه دليل واحد على الأقل؟`,
+`اختبر: هل الطلب واحد وسهل؟`,
+`اقرأه بصوت عالي في ٣٠ ثانية.`
+],
+example:`قبل: "منتج عالي الجودة بسعر مناسب للجميع."
+بعد: "بينضف في ٣ دقايق، وبيقعّل ٣ أسابيع. ٧٥ جنيه."`,
+pitfall:`تحط كل المميزات في الإعلان. الإعلان بيبيع فكرة واحدة.`},
+
+{id:'read-aloud',cat:'editing',title:'القراءة بصوت عالي واختبار ٣ ثواني',
+tags:['تحرير','اختبار'],
+what:`أسرع اختبار لجودة النص: اقراه بصوت عالي، وبعدها اختبر أول ٣ ثواني على حد تاني.`,
+when:`قبل النشر النهائي، وخصوصاً الفيديو والإعلان.`,
+steps:[
+`اقرأ النص كامل بصوت عالي.`,
+`علّم كل جملة اتلخبطت فيها.`,
+`اقرأ أول سطر على حد (أو سجّله) وشوف هيكمّل ولا لأ.`,
+`عدّل الأول قبل أي حاجة تانية.`
+],
+example:`جملة "بنسعى لتقديم حلول متكاملة" بتتلخبط في البق، ومعناها مش واضح → "بنعملك الحاجة اللي محتاجها في يوم واحد".`,
+pitfall:`تختبر النص على نفسك بس. أنت عارف النص، فمش هتحس بمشاكله.`}
+);
+
+LIB.push(
+/* ================= أخطاء شائعة ================= */
+{id:'mist-explain',cat:'mistakes',title:'الشرح بدل الإظهار',
+tags:['خطأ','سرد'],
+what:`إنك تقول للقارئ إن الشخصية حزينة، بدل ما توريه مشهد بيخليه يحس بده.`,
+when:`أي نص سردي أو إعلاني بيعتمد على الإحساس.`,
+steps:[
+`دوّر على كل جملة فيها صفة إحساس (حزين، متوتر، مبسوط).`,
+`اسأل: إيه اللي بيدل على الإحساس ده؟`,
+`استبدل الصفة بفعل أو تفصيل محسوس.`,
+`اقرأ المشهد: هل الإحساس وصل من غير ما تسميه؟`
+],
+example:`بدل "كان متوتر" → "فتح الرسالة، قفلها، فتحها تاني، ومسح الشاشة بإيده."`,
+pitfall:`تحذف كل الشرح لحد ما المشهد يبقى غامض. التوازن: مشهد واضح + إحساس متبني.`},
+
+{id:'mist-weak-hook',cat:'mistakes',title:'خطاف ضعيف أو متأخر',
+tags:['خطأ','خطاف'],
+what:`تبدأ بمقدمة، ترحيب، أو تعريف، فبتخسر الجمهور قبل ما توصل للفكرة.`,
+when:`تيك توك، ريلز، إعلان، أو أول سطر في بوست.`,
+steps:[
+`اشيل أول جملتين وشوف النص بيبدأ أحسن ولا لأ.`,
+`تأكد إن أول ٧ كلمات فيها فايدة أو سؤال أو صراع.`,
+`متذكرش اسمك ولا قناتك في الأول.`,
+`حط الخطاف على الشاشة كمان لو فيديو.`
+],
+example:`قبل: "أهلاً بيكم يا جماعة، النهاردة هنتكلم عن الكتابة."
+بعد: "٩٠٪ من الناس بتقرا أول سطر وبس. السبب؟"`,
+pitfall:`تحوّل كل الفيديو لخطافات، فمفيش محتوى حقيقي بعد الإثارة.`},
+
+{id:'mist-filler',cat:'mistakes',title:'الحشو والكلام الزيادة',
+tags:['خطأ','تحرير'],
+what:`كلمات بتاخد مساحة من غير ما تضيف معنى: "في الحقيقة"، "بشكل عام"، "جداً"، "كثيراً".`,
+when:`مراجعة أي نص، خصوصاً اللي بيتقرأ على الموبايل.`,
+steps:[
+`دوّر على الكلمات المتكررة اللي مالهاش معلومة.`,
+`اشيلها واحدة واحدة واقرأ.`,
+`استبدل الصفة الضعيفة بتفصيل.`,
+`قصّر الجملة اللي فيها أكتر من ١٥ كلمة.`
+],
+example:`قبل: "المنتج ده في الحقيقة من أفضل المنتجات اللي جربتها بشكل عام جداً."
+بعد: "جربته ٣ أسابيع. الفرق في الأسبوع التاني."`,
+pitfall:`تحذف كلمات بتدي نبرة (زي "بصراحة")، فيبقى النص جاف.`},
+
+{id:'mist-cliche',cat:'mistakes',title:'الكليشيهات',
+tags:['خطأ','لغة'],
+what:`جمل سمعتها ألف مرة: "في عالم سريع"، "رحلة النجاح"، "لا يفوتك"، "حصرياً". بتخلي النص بلا هوية.`,
+when:`أي نص، وخصوصاً العناوين والإعلانات.`,
+steps:[
+`اعمل قايمة بالكليشيهات الشائعة في مجالك.`,
+`لكل كليشيه، اكتب بديل محدد أو مثال.`,
+`اقرأ النص واستبدل.`,
+`اختبر: هل الجملة ممكن تكون في أي إعلان تاني؟ لو أيوه، غيّرها.`
+],
+example:`"لا يفوتك العرض" → "السعر بيرجع ٢٥٠ جنيه يوم الخميس."`,
+pitfall:`تبديل كليشيه بكليشيه تاني بكلمات مختلفة.`},
+
+{id:'mist-audience',cat:'mistakes',title:'مخاطبة الجميع',
+tags:['خطأ','جمهور'],
+what:`لما النص يكلم "كل الناس"، محدش بيحس إنه معنِي بيه. التحديد بيشد.`,
+when:`إعلان، صفحة بيع، أو محتوى جديد.`,
+steps:[
+`اكتب جملة واحدة عن الشخص اللي بتكتب له: عمره، شغله، مشكلته.`,
+`اشيل أي كلمة تخاطب الجميع ("الجميع"، "كلنا").`,
+`حط تفصيل يخصه هو.`,
+`اختبر: هل حد تاني ممكن يحس إن النص ليه؟`
+],
+example:`بدل "لكل من يريد تحسين حياته" → "لو بتصحى متأخر وبتوصل شغلك مش متوضّي، ده ليك."`,
+pitfall:`تضيّق لدرجة إن الجمهور يبقى ٥ أشخاص. الضيق المفيد هو اللي بيصف مشكلة مش نوع شخص.`},
+
+{id:'mist-no-proof',cat:'mistakes',title:'وعود بلا دليل',
+tags:['خطأ','ثقة'],
+what:`"الأفضل"، "الأسرع"، "مضمون" من غير رقم أو تجربة أو ضمان.`,
+when:`إعلان، صفحة منتج، أو محتوى بيع.`,
+steps:[
+`عدّ كل الوعود في النص.`,
+`لكل وعد، حدّد الدليل: رقم، تجربة، شهادة، ضمان.`,
+`اشيل الوعود اللي مالهاش دليل أو صغّرها.`,
+`حط الدليل جنب الوعد مش في آخر النص.`
+],
+example:`بدل "أسرع توصيل في مصر" → "التوصيل للقاهرة والجيزة في ٢٤ ساعة، وباقي المحافظات ٣ أيام."`,
+pitfall:`تستخدم رقم من غير مصدر، فبيبقى نفس المشكلة.`},
+
+{id:'mist-exaggeration',cat:'mistakes',title:'مبالغة تفقد المصداقية',
+tags:['خطأ','مصداقية'],
+what:`وعود كبيرة بلا حدود ("هيغيّر حياتك"، "مضمون ١٠٠٪") بتخلي الجمهور يشك في كل حاجة تانية.`,
+when:`إعلان منتج، محتوى بيع، أو وعد خدمة.`,
+steps:[
+`اشيل كلمات: مضمون، أكيد، نهائي، ١٠٠٪.`,
+`حط حدود واضحة: لمين الحل مناسب ومش مناسب لمين.`,
+`ادّي نتيجة واقعية بزمن.`,
+`قول اللي المنتج مش بيعمله.`
+],
+example:`بدل "هتخس ١٠ كيلو في أسبوع" → "مع الالتزام، متوسط النزول في أول شهر ٢–٣ كيلو."`,
+pitfall:`تخاف تحط حدود، فبتبالغ أكتر وتفقد الثقة.`},
+
+{id:'mist-unnatural-dialogue',cat:'mistakes',title:'حوار غير طبيعي',
+tags:['خطأ','حوار'],
+what:`شخصيات بتتكلم بلغة مقالات، أو بتشرح معلومات لبعضها عشان الجمهور يسمعها.`,
+when:`أي مشهد تمثيلي أو سكريبت فيه كلام.`,
+steps:[
+`اقرأ الحوار بصوت عالي بسرعة طبيعية.`,
+`اشيل الجمل اللي مفيش حد هيقولها في الواقع.`,
+`خلي كل شخصية تعرف حاجة، ومتقولهاش للي يعرفها.`,
+`انقل المعلومات لمشهد تاني أو للصورة.`
+],
+example:`بدل: "كما تعلم يا أحمد، الشركة تأسست عام ٢٠١٥ وتعمل في مجال التوزيع."
+→ "أحمد، إحنا هنا من ٢٠١٥، والملف ده مش أول مرة يعدي عليك."`,
+pitfall:`تخلي الحوار واقعي لدرجة الرغي، فالنص بيبطأ.`},
+
+{id:'mist-info-dump',cat:'mistakes',title:'حشو معلومات في الإعلان',
+tags:['خطأ','إعلان'],
+what:`تحط كل المواصفات والشروط في إعلان واحد، فالعميل بيته من كتر المعلومات.`,
+when:`إعلان منتج فيه تفاصيل كتير.`,
+steps:[
+`اختار فكرة واحدة للإعلان: نتيجة، أو خصيصة، أو عرض.`,
+`انقل باقي التفاصيل لصفحة المنتج.`,
+`كل إعلان = سبب واحد للشراء.`,
+`اختبر: هل ممكن أشيل جملة من غير ما الفكرة تتأثر؟`
+],
+example:`إعلان صابون: فكرة واحدة بس ("نضارة من أول استخدام") + صورة + سعر + طلب. باقي التفاصيل في الصفحة.`,
+pitfall:`تخاف تحذف معلومة، فالعميل بيحذف الإعلان كله.`},
+
+{id:'mist-no-cta',cat:'mistakes',title:'نهاية بلا طلب',
+tags:['خطأ','CTA'],
+what:`النص بيخلص من غير ما تقول للقارئ يعمل إيه، فبيخرج من غير فعل.`,
+when:`أي محتوى، حتى اللي مش بيبيع.`,
+steps:[
+`حدّد الفعل المطلوب في الآخر.`,
+`خلّيه واحد بس.`,
+`وضّح إيه اللي هيحصل بعده.`,
+`حطه في مكان واضح (آخر النص، أو على الشاشة).`
+],
+example:`"لو ده فادك، ابعتلي أول سطر هتكتبه النهاردة."`,
+pitfall:`تطلب ٤ أفعال، فمحدش بيعمل حاجة.`},
+
+{id:'mist-copying',cat:'mistakes',title:'نسخ أسلوب حد حرفياً',
+tags:['خطأ','هوية'],
+what:`تاخد جمل وطريقة حد تاني، فبيبان النص مسروق ومش ليه شخصية.`,
+when:`لما تلاقي محتوى ناجح وعايز تعمل زيه.`,
+steps:[
+`حلّل اللي نجح: البنية، مش الكلمات.`,
+`اكتب بنيتك الخاصة من الأول.`,
+`خد التقنية وامسح الكلمات.`,
+`اقرأ النص: هل فيه حاجة منه شخصياً؟`
+],
+example:`بدل ما تنسخ "٣ حاجات هتغير حياتك"، استخدم نفس التقنية (قائمة + وعد) بموضوعك وجمهورك.`,
+pitfall:`تنسخ لدرجة إن الجمهور يعرف مصدرك، فبيتابعه هو مش إنت.`},
+
+{id:'mist-grammar',cat:'mistakes',title:'أخطاء الإملاء والترقيم',
+tags:['خطأ','لغة'],
+what:`همزات، تاء مربوطة، وعلامات ترقيم بتضيع المعنى، وبتخلي النص يبان مستعجل.`,
+when:`قبل النشر، خصوصاً في النصوص الطويلة والإعلانات المدفوعة.`,
+steps:[
+`اقرأ النص من آخره للأول عشان تلاقي الأخطاء.`,
+`راجع الهمزات: إن/أن، إلى/إلي.`,
+`حط فاصلة مكان الوقفة الصغيرة، ونقطة في آخر الجملة.`,
+`متستخدمش علامات تعجب كتير.`
+],
+example:`خطأ: "ان شاء الله هبعتلك التفاصيل بكرة"
+صح: "إن شاء الله هبعتلك التفاصيل بكرة."`,
+pitfall:`تعتمد على المصحح التلقائي، وهو مش بيفهم السياق.`}
+);
+
+LIB.push(
+/* ================= نماذج كاملة ================= */
+{id:'ex-soap-ad',cat:'examples',title:'نموذج: إعلان صابون كامل',
+tags:['نموذج','إعلان','منتج'],
+what:`إعلان مكتوب بالكامل على فريمورك PAS مع دليل وطلب، جاهز للنسخ والتعديل على أي منتج.`,
+when:`عندك منتج بسيط وعايز إعلان مكتوب يشتغل على سوشيال أو واتساب.`,
+steps:[
+`اقرا النص وقسّمه: مشكلة، تهييج، حل، دليل، طلب.`,
+`بدّل المنتج والنتيجة والرقم بحاجاتك الحقيقية.`,
+`اسأل عميل واحد السؤال اللي في النص، واستخدم كلامه.`,
+`اقرأ بصوت عالي في ٣٠ ثانية، واحذف أي كلمة مش بتتقال.`
+],
+example:`لو بشرتك بتبقى دهنية بعد ساعتين من الغسيل، وبتجربي صابونة ورا صابونة ومفيش فرق…
+
+المشكلة مش بشرتك. المشكلة إن الصابون اللي فيه عطور زيادة بينضف ويمشي، ويسيب البشرة تفرز زيت أكتر.
+
+صابونة اللافندر معمولة بزيت جوز الهند والجلسرين، من غير عطور صناعية. بتنضف من غير ما تشيل ترطيب البشرة، والنتيجة بتفضل لآخر اليوم.
+
+٤٧ بنت جربوها الشهر اللي فات، ٤٠ منهم قالوا إن الدهون قلّت بعد أسبوع.
+
+الـ٣ قطع بـ٢٠٠ جنيه، والتوصيل ٣ أيام لكل المحافظات، والدفع عند الاستلام.
+
+ابعت كلمة "لافندر" على الواتساب، وأنا أبعتهولك الصور والمقاسات.`,
+pitfall:`تنسخ النص كلمة بكلمة لمنتج مختلف. النتيجة والرقم لازم يكونوا حقيقيين.`},
+
+{id:'ex-tiktok-script',cat:'examples',title:'نموذج: سكريبت تيك توك ٣٠ ثانية',
+tags:['نموذج','تيك توك','سكريبت'],
+what:`سكريبت كامل بالتوقيت، مع اللقطات والكلام على الشاشة.`,
+when:`عايز تصوّر فيديو تعليمي قصير النهاردة.`,
+steps:[
+`اقرا التوقيتات واللقطات.`,
+`بدّل الموضوع بموضوعك مع الحفاظ على ترتيب النبضات.`,
+`صوّر كل لقطة على حدة.`,
+`اقرأ الكلام بصوت طبيعي، وسيب ثانية صمت قبل آخر جملة.`
+],
+example:`٠–٢ ث | لقطة قريبة للوش | كلام: "أول سطر هو الإعلان كله."
+٢–٦ ث | لقطة متوسطة، إيد بتكتب | كلام: "لو ضعيف، الباقي مش هيتقرا."
+٦–١٢ ث | شاشة موبايل فيها بوستين | كلام: "الفرق بين الاتنين مش في الطول."
+١٢–٢٠ ث | قريب على الشاشة | كلام: "التاني بيبدأ بسؤال بيوجع."
+٢٠–٢٦ ث | لقطة تفاصيل | كلام: "استبدل 'منتج جديد' بـ'بتخسر عميل كل أسبوع؟'"
+٢٦–٣٠ ث | قريب للوش | كلام: "اكتب 'سطر' وأنا أبعتهولك ٥ قوالب."
+نص على الشاشة في آخر ٣ ثواني: اكتب سطر`,
+pitfall:`تقرا السكريبت بسرعة عشان تلحق الـ٣٠ ثانية، فالكلام بيبقى غير مفهوم.`},
+
+{id:'ex-short-scene',cat:'examples',title:'نموذج: مشهد دراما قصيرة',
+tags:['نموذج','دراما','مشهد'],
+what:`مشهد كامل بصيغة سكريبت: ترويسة، حركة، حوار، وتحوّل صغير في الآخر.`,
+when:`بتبدأ تكتب مسلسل رأسي أو فيلم قصير، أو عايز تفهم شكل السكريبت.`,
+steps:[
+`لاحظ الترويسة وسطر الحركة وصيغة الحوار.`,
+`بدّل المكان والشخصيات.`,
+`حافظ على التحوّل: المشهد لازم يخرج بحاجة اتغيّرت.`,
+`اختبر: لو شلت آخر سطرين، هل المشهد بيخسر؟`
+],
+example:`د/خ — مطبخ صغير — ليل
+
+منى بتغسل كوباية. سيد واقف عند الباب، شايل شنطة.
+
+سيد
+(بهدوء)
+أنا مش هقعد.
+
+منى بتكمّل غسل. الماية بتبقى أعلى شوية.
+
+منى
+خد المفتاح.
+
+سيد بيبص للمفتاح على الترابيزة. بيمد إيده، وبعدين يسحبها.
+
+سيد
+إنتي مش هتسألي فين رايح؟
+
+منى
+لو سألت، هتقولي.
+
+بتقفل الحنفية. بتلف.
+
+منى
+وأنا عارفة إنك هترجع.
+
+سيد بياخد المفتاح. بيطلع. الباب بيتقفل بهدوء. منى بتفتح الحنفية تاني.`,
+pitfall:`تكتب المشهد كله كلام. الحركة والصمت بيقولوا أكتر من الحوار.`},
+
+{id:'ex-youtube-pack',cat:'examples',title:'نموذج: عنوان ووصف يوتيوب',
+tags:['نموذج','يوتيوب'],
+what:`باقة كاملة لفيديو: عنوان، وصف، وثلاث عناوين بديلة للاختبار.`,
+when:`بترفع فيديو يوتيوب وعايز عنوان ووصف يشتغلوا مع بعض.`,
+steps:[
+`اختار عنوان من التلاتة وحطه في A/B.`,
+`الوصف أول سطرين بيظهروا في البحث، فحط الفايدة فيهم.`,
+`حط الفصول (timecodes) عشان المشاهد يتنقّل.`,
+`اختبر أول سطرين بعد النشر.`
+],
+example:`العنوان: إزاي تكتب أول سطر يوقف التمرير (٥ قوالب جاهزة)
+
+بدائل: 
+١. أول سطر هو الإعلان — إزاي تكتبه في دقيقتين
+٢. ٥ قوالب خطاف جربتها على ٣٠ فيديو
+
+الوصف:
+٩٠٪ من الناس بتقرا أول سطر وبس. في الفيديو ده هتشوف ٥ قوالب جاهزة، وإزاي تعدّلهم على منتجك، وإيه اللي بيخلي الخطاف ضعيف.
+
+الفصول:
+٠:٠٠ ليه أول سطر هو كل حاجة
+١:١٠ قالب السؤال
+٢:٣٠ قالب الرقم
+٤:٠٠ قالب الاعتراض
+٥:٤٠ إزاي تعدّلهم لمنتجك
+٧:٠٠ الغلطة اللي بتقتل الخطاف`,
+pitfall:`تحط كل الكلمات المفتاحية في الوصف فيبقى غير مقروء. الوصف للناس الأول.`},
+
+{id:'ex-whatsapp-followup',cat:'examples',title:'نموذج: رسالة واتساب ورد متابعة',
+tags:['نموذج','واتساب','بيع'],
+what:`رسالة أولى قصيرة، ورد متابعة بعد ٢٤ ساعة من غير ضغط.`,
+when:`عميل سأل ومشتراش، أو بتبدأ محادثة بيع على واتساب.`,
+steps:[
+`الرسالة الأولى: ٤ أسطر كتير، فيها سعر وطلب واحد.`,
+`المتابعة بعد يوم: سؤال بسيط، مش عرض جديد.`,
+`متكررش الرسالة نفسها.`,
+`سيب الباب مفتوح دايماً.`
+],
+example:`الرسالة الأولى:
+مساء الخير 👋
+صابونة اللافندر — نضارة من أول استخدام.
+٣ قطع بـ٢٠٠ جنيه، توصيل ٣ أيام، والدفع عند الاستلام.
+ابعت عنوانك وأنا أحجزهولك.
+
+المتابعة بعد يوم:
+مساء الخير، حبيت أتأكد بس إن الرسالة وصلتك؟
+لو محتاج صور أو مقاسات قبل ما تقرر، قوللي وأنا أبعتها.`,
+pitfall:`تعمل متابعة كل يوم، فالعميل بيحس بالضغط ويحظرك.`},
+
+{id:'ex-kishotenketsu-story',cat:'examples',title:'نموذج: قصة ٦٠ ثانية بكيشو-تين-كيتسو',
+tags:['نموذج','قصة','ريلز'],
+what:`قصة قصيرة من غير صراع، بزاوية بتتقلب في النهاية.`,
+when:`محتوى تأملي، ستوري، أو ريلز هادي.`,
+steps:[
+`قدّم الوضع في أول سطرين.`,
+`طوّر بتفاصيل صغيرة.`,
+`اقلب الزاوية في النص.`,
+`اربط في سطر واحد يفسّر البداية.`
+],
+example:`كل صبح كان بينزل يروي الزرعة اللي جنب السور.
+
+بيرويها، بيعدّ ورقها، وبيمشي.
+
+الجيران كانوا بيقولوا بيضيّع وقته. زرعة في شارع، ومحدش عارف هي إيه.
+
+في يوم سألته: ليه بترويها كل يوم؟
+
+قال: "دي كانت زرعة ابني. زرعها قبل ما يمشي، وقالي متسيبهاش تنشف."
+
+من يومها، بقيت أنا كمان ببصّ عليها كل صبح.`,
+pitfall:`تحاول تحط صراع وشرير، فالبنية بتتكسر. القوة هنا في الهدوء.`}
+);
+</script>
+<script>(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var CAT={};CATS.forEach(function(c){CAT[c.id]=c.name});
+
+/* ---------------- toast + copy ---------------- */
+var toastEl=$('#toast'),toastT;
+function toast(m){toastEl.textContent=m;toastEl.classList.add('on');clearTimeout(toastT);toastT=setTimeout(function(){toastEl.classList.remove('on')},1600)}
+function copyText(txt,btn){
+  var done=function(){if(btn){var o=btn.textContent;btn.textContent='تم النسخ';setTimeout(function(){btn.textContent=o},1200)}toast('اتنسخ')};
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(txt).then(done,function(){fallback()})}
+  else fallback();
+  function fallback(){
+    var ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){toast('مش قادر ينسخ، حدّد النص يدوي')}document.body.removeChild(ta);
+  }
+}
+
+/* ---------------- library ---------------- */
+var state={cat:'all',q:''};
+var chipsEl=$('#chips'),cardsEl=$('#cards'),emptyEl=$('#empty');
+
+function renderChips(){
+  chipsEl.innerHTML=CATS.map(function(c){
+    var n=c.id==='all'?LIB.length:LIB.filter(function(x){return x.cat===c.id}).length;
+    return '<button class="chip'+(state.cat===c.id?' on':'')+'" data-cat="'+c.id+'">'+c.name+' <span style="opacity:.6">'+n+'</span></button>';
+  }).join('');
+  $$('.chip',chipsEl).forEach(function(b){b.onclick=function(){state.cat=b.getAttribute('data-cat');renderChips();renderCards()}});
+}
+
+function matches(it){
+  if(state.cat!=='all'&&it.cat!==state.cat)return false;
+  var q=state.q.trim();
+  if(!q)return true;
+  var hay=(it.title+' '+it.what+' '+it.when+' '+(it.tags||[]).join(' ')+' '+it.example+' '+(it.steps||[]).join(' ')).toLowerCase();
+  return q.split(/\s+/).every(function(w){return hay.indexOf(w.toLowerCase())>-1});
+}
+
+function renderCards(){
+  var list=LIB.filter(matches);
+  cardsEl.innerHTML=list.map(function(it){
+    var i=LIB.indexOf(it)+1;
+    return '<button class="card" data-id="'+it.id+'">'+
+      '<div style="display:flex;justify-content:space-between;align-items:center">'+
+        '<span class="cat">'+CAT[it.cat]+'</span><span class="num mono">'+String(i).padStart(2,'0')+'</span></div>'+
+      '<h3>'+it.title+'</h3>'+
+      '<p>'+it.what+'</p>'+
+      '<span class="open">افتح التقنية ←</span>'+
+    '</button>';
+  }).join('');
+  emptyEl.hidden=list.length>0;
+  $$('.card',cardsEl).forEach(function(b){b.onclick=function(){openTech(b.getAttribute('data-id'),true)}});
+}
+
+/* ---------------- drawer ---------------- */
+var drawer=$('#drawer'),sheet=$('#sheet');
+function openTech(id,push){
+  var it=null;for(var i=0;i<LIB.length;i++){if(LIB[i].id===id){it=LIB[i];break}}
+  if(!it)return;
+  var steps=(it.steps||[]).map(function(s){return '<li>'+s+'</li>'}).join('');
+  sheet.innerHTML=
+    '<button class="close" data-close="1" aria-label="إغلاق">×</button>'+
+    '<div class="scat">'+CAT[it.cat]+'</div>'+
+    '<h2>'+it.title+'</h2>'+
+    '<div class="tagrow">'+(it.tags||[]).map(function(t){return '<span>'+t+'</span>'}).join('')+'</div>'+
+    '<div class="block"><h4>يعني إيه</h4><p>'+it.what+'</p></div>'+
+    '<div class="block"><h4>إمتى تستخدمها</h4><p>'+it.when+'</p></div>'+
+    '<div class="block"><h4>الخطوات</h4><ol>'+steps+'</ol></div>'+
+    '<div class="block"><h4>مثال بالعربي</h4><div class="example">'+it.example.replace(/\n/g,'<br>')+'</div></div>'+
+    '<div class="block"><h4>الفخ</h4><div class="pitfall">'+it.pitfall+'</div></div>'+
+    '<div class="block"><button class="copybtn" id="copytech">انسخ التقنية</button></div>';
+  drawer.classList.add('on');drawer.setAttribute('aria-hidden','false');
+  document.body.style.overflow='hidden';
+  if(push&&location.hash!=='#/t/'+id){history.replaceState(null,'','#/t/'+id)}
+  $('#copytech').onclick=function(){
+    var t=it.title+'\n\nيعني إيه: '+it.what+'\n\nإمتى: '+it.when+'\n\nالخطوات:\n'+(it.steps||[]).map(function(s,i){return (i+1)+'. '+s}).join('\n')+'\n\nمثال: '+it.example+'\n\nالفخ: '+it.pitfall;
+    copyText(t,this);
+  };
+  sheet.scrollTop=0;
+  $$('[data-close]',drawer).forEach(function(el){el.onclick=closeDrawer});
+}
+function closeDrawer(){
+  drawer.classList.remove('on');drawer.setAttribute('aria-hidden','true');
+  document.body.style.overflow='';
+  if(location.hash.indexOf('#/t/')===0)history.replaceState(null,'',location.pathname+location.search);
+}
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&drawer.classList.contains('on'))closeDrawer()});
+
+/* ---------------- tools registry ---------------- */
+var TOOLS=[
+ {id:'hooks',name:'مولّد الخطافات'},
+ {id:'headlines',name:'مولّد العناوين'},
+ {id:'adcopy',name:'بانِي نص الإعلان'},
+ {id:'script',name:'بانِي هيكل السكريبت'},
+ {id:'ideas',name:'مولّد الأفكار'},
+ {id:'tone',name:'مُعيد الصياغة بالنبرة'},
+ {id:'score',name:'مقياس العنوان'}
+];
+var tabsEl=$('#tooltabs'),panelEl=$('#toolpanel');
+var toolState={active:'hooks',counts:{}};
+
+function renderTabs(){
+  tabsEl.innerHTML=TOOLS.map(function(t){
+    return '<button class="tab'+(toolState.active===t.id?' on':'')+'" data-tool="'+t.id+'">'+t.name+'</button>';
+  }).join('');
+  $$('.tab',tabsEl).forEach(function(b){b.onclick=function(){
+    toolState.active=b.getAttribute('data-tool');renderTabs();renderTool();
+    if(location.hash.indexOf('#/tool/')===0)history.replaceState(null,'','#/tool/'+toolState.active);
+  }});
+}
+
+/* ---- helpers for form ---- */
+function field(label,id,ph,type){
+  return '<div class="field"><label for="'+id+'">'+label+'</label><input id="'+id+'" type="'+(type||'text')+'" placeholder="'+ph+'"></div>';
+}
+function area(label,id,ph){
+  return '<div class="field"><label for="'+id+'">'+label+'</label><textarea id="'+id+'" placeholder="'+ph+'"></textarea></div>';
+}
+function sel(label,id,opts){
+  return '<div class="field"><label for="'+id+'">'+label+'</label><select id="'+id+'">'+opts.map(function(o){return '<option value="'+o+'">'+o+'</option>'}).join('')+'</select></div>';
+}
+function outBox(html){
+  return '<div class="out" id="out"><div class="outhead"><span>الناتج</span><button class="copybtn" id="copyall">انسخ الكل</button></div><div id="outbody">'+html+'</div></div>';
+}
+function bindCopyAll(){
+  var b=$('#copyall');if(!b)return;
+  b.onclick=function(){
+    var t=$$('#outbody .result').map(function(e){return e.textContent.trim()}).join('\n\n');
+    copyText(t,b);
+  };
+}
+function rows(items){ /* items: [{tag,text}] */
+  return items.map(function(x){return '<div class="result">'+(x.tag?'<span class="rtag">'+x.tag+'</span>':'')+x.text+'</div>'}).join('');
+}
+function need(v,msg){ if(!v||!v.trim()){toast(msg||'اكتب الحاجة الأولى');return false} return true }
+
+/* ---------------- tool renderers ---------------- */
+function renderTool(){
+  var t=toolState.active;
+  if(t==='hooks')return toolHooks();
+  if(t==='headlines')return toolHeadlines();
+  if(t==='adcopy')return toolAdcopy();
+  if(t==='script')return toolScript();
+  if(t==='ideas')return toolIdeas();
+  if(t==='tone')return toolTone();
+  if(t==='score')return toolScore();
+}
+
+/* ===== 1. hooks ===== */
+var HOOK_TYPES=[
+ {k:'سؤال مباشر',f:function(d){return ['إمتى آخر مرة وقفت عند '+d.topic+' ومش عارف تبدأ؟','إنت بتتعامل مع '+d.topic+' إزاي لما الدنيا بتضغط؟','إيه أصعب حاجة في '+d.topic+' من وجهة نظرك؟']}},
+ {k:'رقم',f:function(d){return ['٣ حاجات في '+d.topic+' بتفرق أكتر من الباقي.','٣ أخطاء بتتكرر في '+d.topic+' ومحدش بينتبه لها.','حاجتين بس، وهما اللي بيفرقوا في '+d.topic+'.']}},
+ {k:'قلب المتوقّع',f:function(d){return ['كل اللي قالولك عن '+d.topic+' محتاج تعديل.','أشهر نصيحة في '+d.topic+' هي السبب في مشكلتك.','مش محتاج تبدأ من الأول. محتاج تمسح حاجة.']}},
+ {k:'منتصف الحدث',f:function(d){return ['أول مرة جربت '+d.topic+'، حصل اللي مكنتش متوقعه.','كنت قاعد في التالتة الفجر، و'+d.topic+' كان آخر حاجة في دماغي.','دفعت تمن غلطة واحدة في '+d.topic+'، وهحكيلك هي إيه.']}},
+ {k:'اعتراض',f:function(d){return ['«'+d.topic+' مش ليا» — الجملة دي بتتقال كل يوم.','بتفكر الموضوع في '+d.topic+' محتاج وقت كبير؟ الحقيقة أسرع مما تتخيل.','مش محتاج فلوس ولا أدوات. محتاج قرار واحد.']}},
+ {k:'فضول',f:function(d){return ['فيه حاجة واحدة في '+d.topic+' محدش بيتكلم عنها.','الحاجة اللي بتفرق في '+d.topic+' مش اللي بتحس إنها مهمة.','ده أصغر تغيير في '+d.topic+'، وأكبر فرق.']}},
+ {k:'تحدي',f:function(d){return ['جرّب الحاجة دي في '+d.topic+' ٣ أيام، وقوللي الفرق.','خد ١٠ دقايق النهاردة واعمل الحاجة دي في '+d.topic+'.','لو عملت الحاجة دي مرة واحدة، مش هترجع زي الأول.']}},
+ {k:'خطأ شائع',f:function(d){return ['أكبر خطأ في '+d.topic+' إنك تبدأ من غير خطة.','الخطأ اللي بيكلّفك أكتر حاجة في '+d.topic+' مش واضح.','بتعمل حاجة غلط في '+d.topic+' من غير ما تحس.']}},
+ {k:'نداء محدد',f:function(d){return ['لو إنت بتشتغل في '+d.topic+'، الفيديو ده ليك.','لو بتكتب كل يوم ولسه مش راضي، خد دقيقتين.','لو أول مرة تسمع عن '+d.topic+'، ابدأ من هنا.']}},
+ {k:'قائمة',f:function(d){return ['٥ حاجات في '+d.topic+' بتفرق أكتر من أي حاجة تانية.','٣ أخطاء، وحل واحد، في '+d.topic+'.','٤ خطوات بس، وهتلاقي '+d.topic+' أسهل.']}},
+ {k:'قبل/بعد',f:function(d){return ['شوف الفرق في '+d.topic+' قبل وبعد ما غيّرت الطريقة.','قبل وبعد: نفس '+d.topic+'، ونتيجة مختلفة.','فرق واحد صغير في '+d.topic+'، والنتيجة اتغيرت.']}},
+ {k:'بصري',f:function(d){return ['ابدأ بلقطة: '+d.topic+' في أسوأ حالة.','لقطة واحدة بتحكي كل حاجة عن '+d.topic+'.','وريهم الحاجة دي الأول، وبعدها اتكلم.']}}
+];
+function pick(arr,n){var a=arr.slice();var r=[];while(r.length<n&&a.length){r.push(a.splice(Math.floor(Math.random()*a.length),1)[0])}return r}
+
+function toolHooks(){
+  panelEl.innerHTML=
+    '<h3>مولّد الخطافات</h3>'+
+    '<p class="hint">اكتب الموضوع، وهيطلعلك ٨ خطافات من أنواع مختلفة. غيّر الجمهور والهدف وهتلاقي نبرة مختلفة.</p>'+
+    '<div class="field-row">'+
+      field('الموضوع (إيه اللي بتتكلم عنه؟)','h_topic','مثال: كتابة الإعلانات')+
+      field('الجمهور (لمين؟)','h_aud','مثال: أصحاب متاجر صغيرة')+
+    '</div>'+
+    '<div class="field-row">'+
+      sel('المنصة','h_platform',['تيك توك / ريلز','يوتيوب','إنستجرام','واتساب'])+
+      sel('الهدف','h_goal',['تعليم','بيع','قصة','تفاعل'])+
+    '</div>'+
+    '<button class="btn gold" id="h_go">ولّد الخطافات</button>'+
+    outBox('<div class="result small">لسه مفيش ناتج. اكتب الموضوع واضغط الزر.</div>');
+  $('#h_go').onclick=function(){
+    var topic=$('#h_topic').value.trim();
+    if(!need(topic,'اكتب الموضوع الأول'))return;
+    var aud=$('#h_aud').value.trim()||'الجمهور';
+    var platform=$('#h_platform').value, goal=$('#h_goal').value;
+    var d={topic:topic,aud:aud};
+    var chosen=pick(HOOK_TYPES,8);
+    var items=chosen.map(function(h){
+      var line=h.f(d)[Math.floor(Math.random()*3)];
+      var tip='';
+      if(platform==='تيك توك / ريلز')tip=' — قولها في أول ثانيتين وحطها مكتوبة على الشاشة.';
+      else if(platform==='يوتيوب')tip=' — تنفع عنوان أو أول ١٥ ثانية.';
+      else if(platform==='واتساب')tip=' — أول سطر في الرسالة، من غير مقدمات.';
+      else tip=' — أول سطر في الكابشن.';
+      if(goal==='بيع')tip+=' اربطها بالنتيجة أو السعر بعدها على طول.';
+      if(goal==='قصة')tip+=' كمّلها بمشهد مش بشرح.';
+      return {tag:h.k,text:line+tip};
+    });
+    $('#outbody').innerHTML=rows(items)+'<div class="result small">الخطافات قوالب، مش حقائق. أي رقم أو ادعاء لازم يكون حقيقي عندك.</div>';
+    bindCopyAll();
+  };
+}
+
+/* ===== 2. headlines ===== */
+function toolHeadlines(){
+  panelEl.innerHTML=
+    '<h3>مولّد العناوين</h3>'+
+    '<p class="hint">اكتب الموضوع والفايدة، وهيطلعلك ١٢ عنوان من قوالب مختلفة. اقرا كل واحد بصوت عالي واختار اللي يشد.</p>'+
+    field('الموضوع','t_topic','مثال: التسويق على إنستجرام')+
+    field('الفايدة أو النتيجة','t_benefit','مثال: تبيع من غير إعلانات مدفوعة')+
+    '<div class="field-row">'+
+      field('الجمهور','t_aud','مثال: أصحاب براندات صغيرة')+
+      field('رقم (اختياري)','t_num','٣')+
+    '</div>'+
+    field('العقبة (اختياري)','t_obs','مثال: تصرف ميزانية')+
+    '<button class="btn gold" id="t_go">ولّد العناوين</button>'+
+    outBox('<div class="result small">لسه مفيش ناتج.</div>');
+  $('#t_go').onclick=function(){
+    var topic=$('#t_topic').value.trim(),ben=$('#t_benefit').value.trim();
+    if(!need(topic,'اكتب الموضوع'))return;
+    if(!need(ben,'اكتب الفايدة'))return;
+    var aud=$('#t_aud').value.trim()||'المحترفين',num=$('#t_num').value.trim()||'٣',obs=$('#t_obs').value.trim();
+    var list=[
+      'إزاي '+ben+(obs&&ben.indexOf('من غير')<0?' من غير '+obs:''),
+      num+' خطوات عشان '+ben,
+      'الخطأ اللي بيوقف '+topic+' عندك',
+      num+' أسباب بتخلي '+topic+' مبيجيبش نتيجة',
+      'من الصفر لحد ما '+ben+' في '+num+' أيام',
+      'هل '+topic+' بيشتغل فعلاً؟',
+      'الطريقة اللي بيستخدمها '+aud+' عشان '+ben,
+      'بطّل الطريقة القديمة في '+topic+' — ابدأ من هنا',
+      'دليل '+topic+' في ٧ دقايق',
+      'ماذا لو المشكلة مش في '+topic+'؟',
+      'أفضل '+num+' طرق عشان '+ben,
+      topic+' في '+num+' دقايق — والنتيجة: '+ben
+    ];
+    $('#outbody').innerHTML=rows(list.map(function(h,i){return {tag:String(i+1),text:h}}))+
+      '<div class="result small">جرّب ٣ عناوين بس في الاختبار. العنوان الطويل بيتقص في البحث والموبايل.</div>';
+    bindCopyAll();
+  };
+}
+
+/* ===== 3. ad copy ===== */
+function toolAdcopy(){
+  panelEl.innerHTML=
+    '<h3>بانِي نص الإعلان</h3>'+
+    '<p class="hint">املأ الخانات، اختار الفريمورك، وهيطلعلك إعلان كامل + نسخة قصيرة للسوشيال وواتساب.</p>'+
+    '<div class="field-row">'+
+      field('اسم المنتج','a_prod','مثال: صابونة اللافندر')+
+      field('الجمهور','a_aud','مثال: بنات عندها بشرة دهنية')+
+    '</div>'+
+    '<div class="field-row">'+
+      field('المشكلة','a_problem','مثال: البشرة بتبقى دهنية بعد ساعتين')+
+      field('الفايدة / النتيجة','a_benefit','مثال: نضارة بتفضل لآخر اليوم')+
+    '</div>'+
+    '<div class="field-row">'+
+      field('الدليل (رقم أو تجربة)','a_proof','مثال: ٤٠ من ٤٧ بنت قالوا إن الفرق ظهر')+
+      field('السعر / العرض','a_offer','مثال: ٣ قطع بـ٢٠٠ جنيه')+
+    '</div>'+
+    '<div class="field-row">'+
+      field('الطلب (CTA)','a_cta','مثال: ابعت عنوانك وأنا أحجزه')+
+      sel('الفريمورك','a_fw',['AIDA','PAS','BAB','4Ps','FAB','Before–After–Bridge'])+
+    '</div>'+
+    '<button class="btn gold" id="a_go">ابنِ الإعلان</button>'+
+    outBox('<div class="result small">لسه مفيش ناتج.</div>');
+  $('#a_go').onclick=function(){
+    var p=$('#a_prod').value.trim(),aud=$('#a_aud').value.trim(),prob=$('#a_problem').value.trim(),
+        ben=$('#a_benefit').value.trim(),proof=$('#a_proof').value.trim(),offer=$('#a_offer').value.trim(),
+        cta=$('#a_cta').value.trim(),fw=$('#a_fw').value;
+    if(!need(p,'اكتب اسم المنتج'))return;
+    if(!need(ben,'اكتب الفايدة'))return;
+    var A=aud||'العميل',PR=prob||'المشكلة اللي بتقابلك',CF=proof||'[حط دليل حقيقي: رقم أو تجربة]',OF=offer||'[حط السعر]',CT=cta||'ابعتلنا رسالة';
+    var blocks=[];
+    function dot(t){t=String(t).trim();return /[.!؟…:]$/.test(t)?t:t+'.'}
+    function b(name,text){blocks.push({tag:name,text:dot(text)})}
+    if(fw==='AIDA'){
+      b('انتباه',PR+'؟ المشكلة مش فيك.');
+      b('اهتمام',p+' اتعمل مخصوص عشان '+A+'. لو جربت كل حاجة وملقيتش فرق، الفرق مش في الكمية، في الطريقة.');
+      b('رغبة',ben+'. وده اللي بيتكرر مع كل استخدام، مش مرة واحدة.');
+      b('إثبات',CF);
+      b('فعل',OF+' — '+CT);
+    } else if(fw==='PAS'){
+      b('المشكلة',PR+'.');
+      b('تهييج','وكل يوم بيعدّي وأنت لسه بتدوّر على حل، الخسارة بتزيد: وقت، فلوس، وثقة في نفسك.');
+      b('الحل',p+' — '+ben+'.');
+      b('إثبات',CF);
+      b('فعل',OF+' — '+CT);
+    } else if(fw==='BAB'){
+      b('قبل','دلوقتي: '+PR+'.');
+      b('بعد','بعد أسبوع من الاستخدام: '+ben+'.');
+      b('الجسر',p+' — ده اللي بينقلك من الأول للتاني، من غير ما تغيّر روتينك.');
+      b('إثبات',CF);
+      b('فعل',OF+' — '+CT);
+    } else if(fw==='4Ps'){
+      b('وعد',ben+' — في وقت أقصر مما تتخيل.');
+      b('صورة','تخيّل إنك بتبدأ يومك من غير الوجع ده: '+PR+'.');
+      b('إثبات',CF);
+      b('دفع',OF+' — '+CT);
+    } else if(fw==='FAB'){
+      b('الخصيصة',p+': [اكتب خصيصة واحدة حقيقية: مكوّن، وزن، مدة].');
+      b('الميزة','بتعمل إيه عملياً: بتوفّر وقت/مجهود/فلوس.');
+      b('الفايدة',ben+'.');
+      b('إثبات',CF);
+      b('فعل',OF+' — '+CT);
+    } else {
+      b('قبل','قبل: '+PR+'.');
+      b('بعد','بعد: '+ben+'.');
+      b('الجسر','الجسر: '+p+'.');
+      b('إثبات',CF);
+      b('فعل',OF+' — '+CT);
+    }
+    var long=blocks.map(function(x){return x.text}).join('\n\n');
+    var short=PR+'؟ '+p+' — '+ben+'. '+OF+'. '+CT+'.';
+    var wa=p+' — '+ben+'.\n'+OF+'.\nالتوصيل ٣ أيام، والدفع عند الاستلام.\n'+CT+'.';
+    $('#outbody').innerHTML=
+      rows(blocks)+
+      '<div class="result head">النسخة الطويلة</div><div class="result">'+long+'</div>'+
+      '<div class="result head">نسخة سوشيال قصيرة</div><div class="result">'+short+'</div>'+
+      '<div class="result head">نسخة واتساب</div><div class="result">'+wa+'</div>'+
+      '<div class="result small">أي حاجة بين أقواس مربعة لازم تتبدل بحقيقة عندك قبل النشر.</div>';
+    bindCopyAll();
+  };
+}
+
+/* ===== 4. script builder ===== */
+var SCRIPT_TYPES={
+ 'تيك توك ٣٠ ثانية':[
+  {t:'٠–٢ ث',n:'الخطاف',g:'توقف التمرير',f:function(i){return 'لقطة قريبة + جملة واحدة عن '+i+' (٧ كلمات أو أقل).'}},
+  {t:'٢–٦ ث',n:'الوعد',g:'تقول للجمهور هياخد إيه',f:function(i){return '«في أقل من دقيقة هقولك إيه اللي بيفرق في: '+i+'».'}},
+  {t:'٦–١٢ ث',n:'النقطة الأولى',g:'أول جزء من الحل',f:function(i){return 'أول خطوة عملية في '+i+'، جملة واحدة + لقطة ليها.'}},
+  {t:'١٢–١٨ ث',n:'النقطة التانية',g:'تصعيد أو تفصيل',f:function(i){return 'الخطوة التانية، وورّي مثال سريع على '+i+'.'}},
+  {t:'١٨–٢٤ ث',n:'الدليل',g:'مصداقية',f:function(i){return 'رقم أو نتيجة حقيقية من تجربتك مع '+i+'.'}},
+  {t:'٢٤–٣٠ ث',n:'الطلب',g:'فعل واحد',f:function(i){return 'اطلب حاجة واحدة بس: تعليق، متابعة، أو لينك.'}}
+ ],
+ 'تيك توك ٦٠ ثانية':[
+  {t:'٠–٣ ث',n:'الخطاف',g:'توقف التمرير',f:function(i){return 'أعلى لحظة في '+i+'، من غير مقدمة.'}},
+  {t:'٣–١٠ ث',n:'المشكلة',g:'تبني التعاطف',f:function(i){return 'وصف المشكلة بلغة الجمهور نفسها حوالين '+i+'.'}},
+  {t:'١٠–٢٥ ث',n:'المحاولة الأولى',g:'تثبت إنك جربت',f:function(i){return 'إيه اللي جربته وليه مظبطش في '+i+'.'}},
+  {t:'٢٥–٤٠ ث',n:'الكشف',g:'الفكرة الأساسية',f:function(i){return 'الحل أو المعلومة اللي غيّرت '+i+' عندك.'}},
+  {t:'٤٠–٥٠ ث',n:'الدليل',g:'تثبيت',f:function(i){return 'نتيجة، رقم، أو قبل/بعد.'}},
+  {t:'٥٠–٦٠ ث',n:'الطلب',g:'فعل واحد',f:function(i){return 'طلب واحد + سطر يحث على الحفظ أو المشاركة.'}}
+ ],
+ 'ريلز تعليمي ٤٥ ثانية':[
+  {t:'٠–٣ ث',n:'سؤال',g:'جذب الجمهور المحدد',f:function(i){return 'سؤال بيوجع بصيغة «إنت بتعمل إيه لما…» عن '+i+'.'}},
+  {t:'٣–١٠ ث',n:'الخريطة',g:'تقول إيه اللي جاي',f:function(i){return '٣ حاجات هنغطيهم في '+i+'، بسرعة.'}},
+  {t:'١٠–٣٥ ث',n:'التنفيذ',g:'القيمة',f:function(i){return '٣ خطوات في '+i+'، كل خطوة لقطة + جملة.'}},
+  {t:'٣٥–٤٠ ث',n:'إثبات',g:'مصداقية',f:function(i){return 'مثال سريع أو رقم.'}},
+  {t:'٤٠–٤٥ ث',n:'طلب',g:'تحويل',f:function(i){return 'كلمة واحدة يكتبها في التعليق.'}}
+ ],
+ 'يوتيوب ٨ دقايق':[
+  {t:'٠–١٥ ث',n:'الخطاف',g:'توقف المشاهد',f:function(i){return 'مشهد أو جملة عن '+i+'، من غير ترحيب.'}},
+  {t:'١٥–٤٥ ث',n:'الوعد والخريطة',g:'تعرف المشاهد بالفايدة',f:function(i){return '«هتشوف ٣ حاجات عن '+i+'، وآخر حاجة هي اللي بتفرق».'}},
+  {t:'٤٥ ث–٢:٣٠',n:'الفصل الأول',g:'الأساس',f:function(i){return 'أول فكرة في '+i+'، مع مثال حقيقي.'}},
+  {t:'٢:٣٠–٤:٣٠',n:'الفصل التاني',g:'التطبيق',f:function(i){return 'إزاي تنفذ في '+i+' خطوة بخطوة.'}},
+  {t:'٤:٣٠–٦:٣٠',n:'الفصل التالت',g:'اللي محدش بيقوله',f:function(i){return 'الخطأ الشائع في '+i+' وإزاي تتجنبه.'}},
+  {t:'٦:٣٠–٨:٠٠',n:'الخاتمة',g:'إغلاق وطلب',f:function(i){return 'لخّص في ٣ جمل، وطلب واحد.'}}
+ ],
+ 'دراما قصيرة — ٣ مشاهد':[
+  {t:'مشهد ١',n:'الموقف',g:'تعريف سريع',f:function(i){return 'موقف عادي في ٥ ثواني، وبعده حاجة غلط تخص '+i+'.'}},
+  {t:'مشهد ٢',n:'المواجهة',g:'الصراع',f:function(i){return 'حوار قصير، كل سطر يكشف حاجة عن '+i+'.'}},
+  {t:'مشهد ٣',n:'الكشف',g:'قلب الفهم',f:function(i){return 'معلومة بتغيّر معنى المشهد الأول، وقطع على سؤال.'}}
+ ],
+ 'إعلان ٣٠ ثانية':[
+  {t:'٠–٣ ث',n:'خطاف بصري',g:'توقف',f:function(i){return 'لقطة غريبة أو مشكلة واضحة مرتبطة بـ'+i+'.'}},
+  {t:'٣–٨ ث',n:'المشكلة',g:'تعاطف',f:function(i){return 'جملة بكلام العميل نفسه.'}},
+  {t:'٨–١٨ ث',n:'الحل',g:'وضّح المنتج في الاستخدام',f:function(i){return 'المنتج وهو بيحل '+i+'، مش وصف للمنتج.'}},
+  {t:'١٨–٢٥ ث',n:'الدليل',g:'مصداقية',f:function(i){return 'رقم، رأي عميل، أو نتيجة.'}},
+  {t:'٢٥–٣٠ ث',n:'الطلب',g:'تحويل',f:function(i){return 'طلب واحد + طريقة الشراء.'}}
+ ]
+};
+function toolScript(){
+  panelEl.innerHTML=
+    '<h3>بانِي هيكل السكريبت</h3>'+
+    '<p class="hint">اكتب الفكرة، اختار النوع، وهيطلعلك ورقة نبضات كاملة بالتوقيت ووظيفة كل نبضة وإيه اللي تكتبه فيها.</p>'+
+    field('الفكرة','s_idea','مثال: إزاي تختار صابونة مناسبة لبشرتك')+
+    '<div class="field-row">'+
+      sel('النوع','s_type',Object.keys(SCRIPT_TYPES))+
+      field('الجمهور','s_aud','مثال: بنات بتشتري أونلاين')+
+    '</div>'+
+    field('الهدف','s_goal','مثال: تعليم / بيع / متابعة')+
+    '<button class="btn gold" id="s_go">ابنِ الهيكل</button>'+
+    outBox('<div class="result small">لسه مفيش ناتج.</div>');
+  $('#s_go').onclick=function(){
+    var idea=$('#s_idea').value.trim();
+    if(!need(idea,'اكتب الفكرة'))return;
+    var type=$('#s_type').value,aud=$('#s_aud').value.trim()||'الجمهور',goal=$('#s_goal').value.trim()||'تعليم';
+    var beats=SCRIPT_TYPES[type];
+    var html=beats.map(function(b){
+      return '<div class="result"><span class="rtag">'+b.t+'</span><b>'+b.n+'</b> — '+b.g+'\n'+b.f(idea)+'</div>';
+    }).join('');
+    $('#outbody').innerHTML=html+
+      '<div class="result small">الجمهور: '+aud+' · الهدف: '+goal+' · النوع: '+type+'\nاكتب سكريبتك على الجدول ده، ومتزوّدش نبضة إلا لو لازم.</div>';
+    bindCopyAll();
+  };
+}
+
+/* ===== 5. ideas ===== */
+var IDEA={
+ hero:['بنت عندها ١٩ سنة وبتشتغل من موبايلها','راجل بيرجع لبلده بعد ١٠ سنين','أب بيفتح محل صغير جنب محل ابنه','موظف اكتشف إن شغله مالوش معنى','بنت بتخاف تتكلم قدام الناس','شاب بيساعد أمه في مشروعها','ست بدأت من الصفر بعد الخمسين','مصوّر بيصوّر حياة الناس ومش عارف يبدأ حياته'],
+ want:['الخروج من وظيفة مريحة ومقفولة','إثبات استحقاق فرصة تانية','استرجاع ثقة حد فيه','إكمال حاجة بدأت من سنين','أول ١٠٠٠ جنيه من شغل حر','الحقيقة اللي محدش بيتكلم عنها','مصالحة مع النفس','التخلص من عادة بتاكل الوقت'],
+ obstacle:['الأهل مش موافقين','مفيش فلوس ولا وقت','تجربتين فشل قبل كده','خيانة حد وثق فيه','الخوف من رأي الناس','مسؤولية حد بيعتمد عليه','معلومة ناقصة بتخليه يتردد','وقت ضيق جداً'],
+ turn:['حد آمن قال الحقيقة','غلطة صغيرة كشفت كل حاجة','فقدان أهم حاجة','رؤية التجربة في حد تاني','قرار عكس الخوف','اكتشاف إن الخوف مش السبب'],
+ angle:['يبدأ من نص الحدث','يتحكي بصوت شخص تاني','يبدأ بلقطة من النهاية','على شكل رسالة صوتية','يوم واحد بس في حياته','مقارنة بين نسختين منه'],
+ opening:['لقطة قريبة على إيد بترتعش وهي بتفتح رسالة','صوت مية بتنزل في حوض، والكلام على الشاشة','مكتب مليان ورق، وشخص واقف في النص ساكت','موبايل بينور في أوضة ضلمة','لقطة واسعة لشارع فاضي، وبعدها خطوة واحدة','كوباية شاي بتتهز وهي على الترابيزة']
+};
+function toolIdeas(){
+  panelEl.innerHTML=
+    '<h3>مولّد الأفكار</h3>'+
+    '<p class="hint">كل ضغطة بتطلّع تركيبة جديدة: شخصية + رغبة + عقبة + تحوّل، ومعاها زاوية سرد ولقطة افتتاحية.</p>'+
+    '<button class="btn gold" id="i_go">فكرة جديدة</button>'+
+    outBox('<div class="result small">اضغط الزر.</div>');
+  var n=0;
+  $('#i_go').onclick=function(){
+    n++;
+    var p=pick(IDEA.hero,1)[0],w=pick(IDEA.want,1)[0],o=pick(IDEA.obstacle,1)[0],t=pick(IDEA.turn,1)[0],a=pick(IDEA.angle,1)[0],op=pick(IDEA.opening,1)[0];
+    var items=[
+      {tag:'الحكاية',text:p+'. الرغبة: '+w+'. العقبة: '+o+'. التحوّل: '+t+'.'},
+      {tag:'الزاوية',text:'اتحكي القصة بالطريقة دي: '+a+'.'},
+      {tag:'أول لقطة',text:op+'.'},
+      {tag:'جملة افتتاحية',text:'«'+w+'» — ده أول سطر تقوله، والباقي يشرح ليه.'},
+      {tag:'السؤال اللي بيحرّك القصة',text:'إيه اللي هيخلّي القرار مختلف المرة دي؟'}
+    ];
+    $('#outbody').innerHTML=rows(items)+'<div class="result small">فكرة رقم '+n+'. الفكرة مش نص: خد التركيبة واكتب منها مشهد واحد بس.</div>';
+    bindCopyAll();
+  };
+}
+
+/* ===== 6. tone rewriter ===== */
+var TONE={
+ 'ودّي':{open:['خليني أقولك حاجة: ','بصراحة، ','تعالى نتكلم بجد: '],close:[' وأنا معاك لو حبيت.',' لو حابب، أنا موجود.',''],map:{'يجب':'من الأفضل','خطأ':'غلط بسيط','مشكلة':'حاجة محتاجة تعديل','لا':'مش'}},
+ 'رسمي':{open:['من المهم توضيح أن ','في هذا السياق، ','نشير إلى أن '],close:['','.',''],map:{'مش':'لا','عايز':'يرغب','حاجة':'أمر','كتير':'كثير'}},
+ 'فكاهي':{open:['بص يا سيدي، ','تخيّل بقى إن ','مش عارف إنت عارف ولا لأ، بس '],close:[' ودي مش نصيحة، دي تجربة.',' وخلاص كده.',''],map:{'صعب':'مستحيل شوية','مشكلة':'مصيبة صغيرة','سريع':'أسرع من اللازم'}},
+ 'درامي':{open:['اسمع… ','فيه لحظة بيفهم فيها الواحد إن ','وقبل ما ترد، خد بالك: '],close:['','…',' ومفيش رجوع بعد كده.']},
+ 'حماسي':{open:['تعالى نقولها بصراحة: ','دلوقتي وقتها: ','يلا بينا: '],close:[' يلا نبدأ!',' جربها النهاردة.',''],map:{'بسيط':'سهل جداً','ممكن':'ممكن جداً'}},
+ 'هادئ':{open:['بهدوء: ','من غير استعجال: ','خد نفس، وبعدين: '],close:['','','. مفيش داعي للعجلة.']},
+ 'غامض':{open:['فيه حاجة محدش بيقولها: ','لو عرفت الحاجة دي، ','قبل ما تكمل، اعرف إن '],close:['…',' والباقي هتعرفه لوحدك.',''],map:{'واضح':'مش واضح زي ما فاكر'}},
+ 'بيعي مباشر':{open:['باختصار: ','اللي بتحتاجه دلوقتي: ','الحل بسيط: '],close:[' ابعتلي وأنا أظبطلك.',' اللينك في البايو.',''],map:{'ممكن':'متاح دلوقتي','جيد':'بيشتغل'}},
+ 'قصير جداً':{open:[''],close:[''],map:{}}
+};
+function shorten(s){
+  var parts=s.split(/[،,.!؟]\s*/).filter(Boolean);
+  var out=parts[0]||s;
+  var words=out.split(/\s+/);
+  if(words.length>10)out=words.slice(0,10).join(' ')+'…';
+  return out;
+}
+function replaceWord(s,k,v){
+  var esc=k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+  var re=new RegExp('(^|[\\s،.:!؟«»\"\'()])'+esc+'(?=$|[\\s،.:!؟«»\"\'()])','g');
+  return s.replace(re,function(m,p1){return p1+v});
+}
+function applyTone(text,tone,vi){
+  var t=TONE[tone];if(!t)return text;
+  var s=text.trim().replace(/\s+/g,' ');
+  var fillers=['في الحقيقة','بشكل عام','أنا شخصياً','بصراحة','جداً','كثيراً','يعني','أصلاً','فعلاً'];
+  fillers.forEach(function(f){s=replaceWord(s,f,'')});
+  s=s.replace(/\s{2,}/g,' ').trim();
+  if(t.map){Object.keys(t.map).forEach(function(k){s=replaceWord(s,k,t.map[k])})}
+  if(tone==='قصير جداً'){
+    var parts=s.split(/[،,.!؟]\s*/).filter(Boolean);
+    var a=shorten(s);
+    var b=s.split(/\s+/).slice(0,7).join(' ')+'…';
+    var c=s.replace(/^(لازم|يجب|من الضروري)\s+/,'').split(/\s+/).slice(0,8).join(' ')+'…';
+    return [a,b,c][vi%3];
+  }
+  var open=t.open[vi%t.open.length]||'',close=t.close[vi%t.close.length]||'';
+  var body=s.replace(/[.۔…]+$/,'');
+  if(close&&!/[.!؟…]$/.test(body))body+='.';
+  var out=open+body+close;
+  if(tone==='درامي')out=out.replace(/،/g,'…');
+  out=out.replace(/\.{2,}/g,'.').replace(/\.\s*…/g,'…').trim();
+  if(!/[.!؟…]$/.test(out))out+='.';
+  if(tone==='فكاهي'&&vi===0)out+=' 🙂';
+  if(tone==='ودّي'&&vi===2)out+=' ❤️';
+  return out;
+}
+function toolTone(){
+  panelEl.innerHTML=
+    '<h3>مُعيد الصياغة بالنبرة</h3>'+
+    '<p class="hint">اكتب جملة، اختار النبرة، وهيطلعلك ٣ نسخ. التغيير قواعدي (استبدال كلمات وإضافات)، فعدّل على الناتج بإيدك.</p>'+
+    area('الجملة','r_text','مثال: لازم تبدأ تكتب كل يوم عشان تتحسن')+
+    sel('النبرة','r_tone',Object.keys(TONE))+
+    '<button class="btn gold" id="r_go">عيد الصياغة</button>'+
+    outBox('<div class="result small">لسه مفيش ناتج.</div>');
+  $('#r_go').onclick=function(){
+    var txt=$('#r_text').value.trim();
+    if(!need(txt,'اكتب الجملة'))return;
+    var tone=$('#r_tone').value;
+    var items=[0,1,2].map(function(i){return {tag:'نسخة '+(i+1),text:applyTone(txt,tone,i)}});
+    $('#outbody').innerHTML=rows(items)+'<div class="result small">الناتج مسودة. اقراه بصوت عالي وعدّل الكلمات اللي مش بتتقال طبيعي.</div>';
+    bindCopyAll();
+  };
+}
+
+/* ===== 7. headline scorer ===== */
+var VAGUE=['رائع','ممتاز','أفضل','حصري','مذهل','لا يفوتك','جديد','مميز','احترافي','فريد','الأول'];
+var WEAK=['يتم','من خلال','بشكل','في إطار','على مستوى','نحن نقدم','نسعى'];
+var BENEFIT_WORDS=['إزاي','كيف','خطوة','خطوات','بدون','من غير','قبل','بعد','أسرع','أسهل','أوفر','توفر','تكسب','تبيع','تتعلم','نتيجة','طريقة','دليل','قالب','قالب','خطأ','سر','تجربة'];
+function scoreHeadline(h){
+  var s=h.trim(),flags=[],score=0,len=s.length;
+  function add(pts,ok,txt,fix){score+=pts;flags.push({ok:ok,txt:txt,fix:fix})}
+  if(len>=25&&len<=65){add(20,true,'الطول مناسب ('+len+' حرف)','')}
+  else if(len<25){add(8,false,'العنوان قصير ('+len+' حرف)','زوّد تفصيل أو فايدة توضّح الوعد.')}
+  else {add(5,false,'العنوان طويل ('+len+' حرف)','قصّره لأقل من ٦٥ حرف عشان يبان كامل على الموبايل.')}
+  var hasNum=/[0-9٠-٩]/.test(s);
+  add(hasNum?15:4,hasNum,hasNum?'فيه رقم محدد':'مفيش رقم في العنوان',hasNum?'':'حط رقم (٣ خطوات، ٥ دقايق) عشان يبقى ملموس.');
+  var bword=BENEFIT_WORDS.some(function(w){return s.indexOf(w)>-1});
+  add(bword?15:5,bword,bword?'فيه وعد أو فايدة واضحة':'مفيش وعد واضح',bword?'':'قول القارئ هيكسب إيه بالظبط.');
+  var aud=/إنت|بتاعك|ليك|أصحاب|لو /.test(s);
+  add(aud?10:3,aud,aud?'بيخاطب جمهور محدد':'مش موجه لحد بعينه',aud?'':'خاطب القارئ: "لو إنت بتعمل…" أو سمّي الجمهور.');
+  var vague=VAGUE.filter(function(w){return s.indexOf(w)>-1});
+  if(vague.length){add(-12,false,'فيه كلمات مطاطة: '+vague.join('، '),'بدّل الكلمات دي بتفصيل أو رقم.')}
+  var weak=WEAK.filter(function(w){return s.indexOf(w)>-1});
+  if(weak.length){add(-10,false,'فيه صياغة مكتبية: '+weak.join('، '),'اكتب بصيغة فعل مباشر بدل "يتم/من خلال".')}
+  if(/!{2,}|\?{2,}/.test(s)){add(-6,false,'علامات ترقيم زيادة','علامة واحدة كفاية.')}
+  if(s.split(' ').length>14){add(-8,false,'الجملة طويلة ('+s.split(' ').length+' كلمة)','اقسمها لجملتين أو اختصر.')}
+  if(/^[\u0600-\u06FF\s]+$/.test(s)&&!/[.،!؟:]$/.test(s)){add(3,true,'من غير نقطة في الآخر — مناسب للعنوان','')}
+  var pct=Math.max(0,Math.min(100,Math.round(score)));
+  return {pct:pct,flags:flags};
+}
+function improveHeadline(h){
+  var s=h.trim().replace(/[.!]+$/,'');
+  VAGUE.forEach(function(w){s=s.replace(w,'')});
+  WEAK.forEach(function(w){s=s.replace(w,'')});
+  s=s.replace(/\s{2,}/g,' ').trim();
+  if(!/[0-9٠-٩]/.test(s))s=s+' — ٣ خطوات';
+  if(s.length>65)s=s.slice(0,62).trim()+'…';
+  return s;
+}
+function toolScore(){
+  panelEl.innerHTML=
+    '<h3>مقياس العنوان</h3>'+
+    '<p class="hint">اكتب عنوانك، والمقياس هيقولك درجته وإيه اللي بيضعّفه، ويديك نسخة محسّنة.</p>'+
+    area('العنوان','c_text','مثال: منتج ممتاز بسعر مناسب للجميع')+
+    '<button class="btn gold" id="c_go">قيّم العنوان</button>'+
+    outBox('<div class="result small">لسه مفيش ناتج.</div>');
+  $('#c_go').onclick=function(){
+    var h=$('#c_text').value.trim();
+    if(!need(h,'اكتب العنوان'))return;
+    var r=scoreHeadline(h);
+    var flags=r.flags.map(function(f){
+      return '<div class="flag '+(f.ok?'ok':'bad')+'"><i></i><div>'+f.txt+(f.fix?'<span class="fix">'+f.fix+'</span>':'')+'</div></div>';
+    }).join('');
+    var verdict=r.pct>=75?'عنوان قوي — جرّبه في اختبار A/B.':r.pct>=50?'عنوان مقبول — محتاج تفصيل أو رقم.':'عنوان ضعيف — عدّله قبل النشر.';
+    $('#outbody').innerHTML=
+      '<div class="score-wrap"><div class="score-ring" style="--p:'+r.pct+'"><b>'+r.pct+'</b></div>'+
+      '<div><div style="font-weight:700;margin-bottom:4px">'+verdict+'</div><div class="small">الدرجة من ١٠٠ على: الطول، الرقم، الوعد، الجمهور، والكلمات المطاطة.</div></div></div>'+
+      '<div class="flags">'+flags+'</div>'+
+      '<div class="result head" style="margin-top:16px">نسخة محسّنة</div><div class="result">'+improveHeadline(h)+'</div>'+
+      '<div class="result small">النسخة المحسّنة اقتراح آلي — عدّلها لحد ما تبقى طبيعية.</div>';
+    bindCopyAll();
+  };
+}
+
+/* ---------------- init ---------------- */
+$('#stat-techniques').textContent=LIB.length;
+$('#stat-cats').textContent=CATS.length-1;
+renderChips();renderCards();
+renderTabs();renderTool();
+$('#q').addEventListener('input',function(){state.q=this.value;renderCards()});
+$$('.nav a').forEach(function(a){a.onclick=function(){
+  $$('.nav a').forEach(function(x){x.classList.remove('on')});a.classList.add('on');
+}});
+
+if(location.hash.indexOf('#/t/')===0){openTech(location.hash.replace('#/t/',''),false)}
+if(location.hash.indexOf('#/tool/')===0){
+  var tid=location.hash.replace('#/tool/','');
+  if(TOOLS.some(function(t){return t.id===tid})){toolState.active=tid;renderTabs();renderTool()}
+}
+})();
+</script>
+</body>
+</html>
