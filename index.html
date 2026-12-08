@@ -1287,12 +1287,16 @@ if(!line.length)return;
 if(y>H-M-base){newPage()}
 var jt='';for(var q=0;q<line.length;q++)jt+=line[q].t+' ';
 var rtl=/[\u0600-\u06FF]/.test(jt);
-var px=rtl?W-M:M;
+try{x.direction=rtl?'rtl':'ltr'}catch(e){}
 x.textAlign=rtl?'right':'left';x.fillStyle='#161310';
-for(var i=0;i<line.length;i++){
-var w=line[i];x.font=w.f;
-x.fillText(w.t,px,y);
-px+=rtl?-(w.w+space):(w.w+space);
+var px=rtl?W-M:M,i=0;
+while(i<line.length){
+var f=line[i].f,j=i,txt='',wsum=0;
+while(j<line.length&&line[j].f===f){txt+=(j>i?' ':'')+line[j].t;wsum+=line[j].w+(j>i?space:0);j++}
+x.font=f;
+x.fillText(txt,px,y);
+px+=rtl?-wsum:wsum;
+i=j;
 }
 y+=base*1.85;line=[];lw=0;
 }
