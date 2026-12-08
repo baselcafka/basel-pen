@@ -1,6 +1,6 @@
 /* باسل بن — service worker: بيفتح من غير نت */
-var C='basel-pen-v7';
-var SHELL=["./", "./index.html", "./core1.js", "./core2.js", "./core3.js", "./f_lint.js", "./lang.js", "./lib.js", "./manifest.webmanifest", "./icon.svg"];
+var C='basel-pen-v8';
+var SHELL=["./", "./index.html", "./core1.js", "./core2.js", "./core3.js", "./f_lint.js", "./f_pace.js", "./lang.js", "./lib.js", "./manifest.webmanifest", "./icon.svg"];
 self.addEventListener('install',function(e){
   e.waitUntil(caches.open(C).then(function(c){return c.addAll(SHELL).catch(function(){})}).then(function(){return self.skipWaiting()}));
 });
