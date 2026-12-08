@@ -70,7 +70,6 @@ padding:7px 11px;font-size:14px;color:var(--muted);cursor:pointer;transition:.16
 }
 .top .nav a:hover,.iconbtn:hover{color:var(--ink);background:var(--surface-2);border-color:var(--line-soft)}
 .langbtn,.themebtn{display:inline-flex;align-items:center;gap:6px;font-size:13.5px}
-@media(max-width:720px){.top .nav a.hide-s{display:none}}
 .hero{padding:34px 0 10px;position:relative}
 .hero-top{display:flex;align-items:flex-start;gap:18px}
 .photo{
@@ -395,8 +394,6 @@ footer{border-top:1px solid var(--line);background:var(--surface-2)}
 .sq .cnt{display:inline-block;align-self:flex-start}
 .out .outhead{gap:10px;flex-wrap:wrap}
 @media(max-width:640px){
-.top .nav a[href="#/"]{display:none}
-.top .nav a{font-size:13px;padding:6px 8px}
 .top .wrap{gap:6px;min-height:56px;padding-top:6px;padding-bottom:6px}
 .brand{font-size:17px}
 .iconbtn{width:32px;height:32px;min-width:32px}
@@ -404,7 +401,19 @@ footer{border-top:1px solid var(--line);background:var(--surface-2)}
 .hero:after{display:none}
 .hero:before{inset-inline-end:30px}
 .sec-head h2{font-size:1.35rem}
-}</style></head><body><header class="top"><div class="wrap"><a class="brand" href="#/"><span class="dot"></span><span data-i18n="brand">باسل بن</span></a><nav class="nav"><a href="#/" data-i18n="navHome">الرئيسية</a><a href="#/library" data-i18n="navLib">المكتبة</a><a href="#/tools" data-i18n="navTools">الأدوات</a><a href="#/room" data-i18n="navRoom" class="hide-s">مساحة الكتابة</a><button class="iconbtn langbtn" id="langBtn" aria-label="Language">EN</button><button class="iconbtn themebtn" id="themeBtn" aria-label="Theme">☾</button></nav></div></header><main id="app"><section id="view-home"><div class="wrap"><div class="hero"><div class="hero-top"><img class="photo" id="photo" alt="Basel"><div class="hero-copy"><div class="eyebrow" data-i18n="eyebrow">مكتبة ومساحة كتابة</div><h1 data-i18n="h1">اكتب من أول فكرة لحد <span>ملف جاهز</span></h1><p class="lead" data-i18n="lead">كل تقنيات الكتابة في مكان واحد، ومحرر بيكتب فيه ويطلّع PDF، ومصمم أغلفة، وأدوات بتفكّ القفل لما تقف.</p></div></div><div class="searchwrap"><div class="searchbar"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="smart" type="search" data-i18n-ph="searchPh" placeholder="عايز تكتب إيه؟" autocomplete="off" aria-label="Search"><button class="go" id="smartGo" data-i18n="searchGo">روّحني</button></div><div class="sug" id="sug"></div></div></div><section id="home-squares"><div class="sec-head"><h2 data-i18n="pickSec">اختار نوع الكتابة</h2><p data-i18n="pickSecSub">كل مربع بيفتح قسمه: التقنيات، الأمثلة، والأدوات اللي تخصه.</p></div><div class="squares" id="squares"></div></section></div></section><section id="view-section" hidden><div class="wrap" id="sectionBody"></div></section><section id="view-library" hidden><div class="wrap" id="libraryBody"></div></section><section id="view-tools" hidden><div class="wrap" id="toolsBody"></div></section><section id="view-room" hidden><div class="wrap" id="roomBody"></div></section><section id="view-cover" hidden><div class="wrap" id="coverBody"></div></section><section id="view-unblock" hidden><div class="wrap" id="unblockBody"></div></section></main><footer><div class="wrap"><div><strong data-i18n="brand">باسل بن</strong> · <span data-i18n="footNote">كل حاجة بتشتغل في المتصفح من غير تسجيل.</span></div><div data-i18n="footRight">اكتب، عدّل، صدّر.</div></div></footer><div class="drawer" id="drawer" aria-hidden="true"><div class="scrim" data-close="1"></div><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div><div class="toast" id="toast"></div><script>const CATS = [
+}
+.menubtn{display:none}
+.mmenu{display:none}
+@media(max-width:640px){
+.top .nav a{display:none}
+.menubtn{display:inline-flex;align-items:center;justify-content:center;font-size:17px;line-height:1}
+.mmenu.on{display:block;position:fixed;inset-inline:10px;top:62px;z-index:80;
+background:var(--surface);border:1px solid var(--line);border-radius:14px;
+box-shadow:0 18px 40px -24px rgba(40,25,10,.7);padding:8px;overflow:hidden}
+.mmenu.on a{display:block;padding:12px 14px;border-radius:10px;font-size:15.5px;font-weight:600}
+.mmenu.on a:hover{background:var(--surface-2)}
+.mmenu.on a+a{border-top:1px solid var(--line-soft)}
+}</style></head><body><header class="top"><div class="wrap"><a class="brand" href="#/"><span class="dot"></span><span data-i18n="brand">باسل بن</span></a><nav class="nav"><a href="#/" data-i18n="navHome">الرئيسية</a><a href="#/library" data-i18n="navLib">المكتبة</a><a href="#/tools" data-i18n="navTools">الأدوات</a><a href="#/room" data-i18n="navRoom" class="hide-s">مساحة الكتابة</a><button class="iconbtn menubtn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button><button class="iconbtn langbtn" id="langBtn" aria-label="Language">EN</button><button class="iconbtn themebtn" id="themeBtn" aria-label="Theme">☾</button></nav></div></header><div class="mmenu" id="mmenu" aria-hidden="true"><a href="#/" data-i18n="navHome">الرئيسية</a><a href="#/library" data-i18n="navLib">المكتبة</a><a href="#/tools" data-i18n="navTools">الأدوات</a><a href="#/room" data-i18n="navRoom">مساحة الكتابة</a><a href="#/cover" data-i18n="coverTitle">مصمم الأغلفة</a><a href="#/unblock" data-i18n="unblockTitle">فك القفل</a></div><main id="app"><section id="view-home"><div class="wrap"><div class="hero"><div class="hero-top"><img class="photo" id="photo" alt="Basel"><div class="hero-copy"><div class="eyebrow" data-i18n="eyebrow">مكتبة ومساحة كتابة</div><h1 data-i18n="h1">اكتب من أول فكرة لحد <span>ملف جاهز</span></h1><p class="lead" data-i18n="lead">كل تقنيات الكتابة في مكان واحد، ومحرر بيكتب فيه ويطلّع PDF، ومصمم أغلفة، وأدوات بتفكّ القفل لما تقف.</p></div></div><div class="searchwrap"><div class="searchbar"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="smart" type="search" data-i18n-ph="searchPh" placeholder="عايز تكتب إيه؟" autocomplete="off" aria-label="Search"><button class="go" id="smartGo" data-i18n="searchGo">روّحني</button></div><div class="sug" id="sug"></div></div></div><section id="home-squares"><div class="sec-head"><h2 data-i18n="pickSec">اختار نوع الكتابة</h2><p data-i18n="pickSecSub">كل مربع بيفتح قسمه: التقنيات، الأمثلة، والأدوات اللي تخصه.</p></div><div class="squares" id="squares"></div></section></div></section><section id="view-section" hidden><div class="wrap" id="sectionBody"></div></section><section id="view-library" hidden><div class="wrap" id="libraryBody"></div></section><section id="view-tools" hidden><div class="wrap" id="toolsBody"></div></section><section id="view-room" hidden><div class="wrap" id="roomBody"></div></section><section id="view-cover" hidden><div class="wrap" id="coverBody"></div></section><section id="view-unblock" hidden><div class="wrap" id="unblockBody"></div></section></main><footer><div class="wrap"><div><strong data-i18n="brand">باسل بن</strong> · <span data-i18n="footNote">كل حاجة بتشتغل في المتصفح من غير تسجيل.</span></div><div data-i18n="footRight">اكتب، عدّل، صدّر.</div></div></footer><div class="drawer" id="drawer" aria-hidden="true"><div class="scrim" data-close="1"></div><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div><div class="toast" id="toast"></div><script>const CATS = [
 {id:'all',   name:'الكل'},
 {id:'story', name:'بنية القصة', desc:'الهيكل اللي بيخلي الحكاية تمشي وتقف'},
 {id:'script',name:'السكريبت', desc:'صيغ الكتابة للفيديو والمسلسل والمشهد'},
@@ -2415,6 +2424,12 @@ if(/^#\/t\//.test(location.hash)){var id=location.hash.split('/')[2];openTech(id
 function setTheme(nt){THEME=nt;store('bp_theme',nt);applyTheme()}
 function init(){
 applyTheme();applyLang();wireSearch();wireDrawer();
+var mb=$('#menuBtn'),mm=$('#mmenu');
+if(mb&&mm){
+mb.addEventListener('click',function(e){e.stopPropagation();var on=mm.classList.toggle('on');mm.setAttribute('aria-hidden',on?'false':'true');mb.setAttribute('aria-expanded',on?'true':'false')});
+mm.addEventListener('click',function(e){var t=e.target.closest?e.target.closest('a'):null;if(t){mm.classList.remove('on');mm.setAttribute('aria-hidden','true');mb.setAttribute('aria-expanded','false')}});
+document.addEventListener('click',function(e){if(mm.classList.contains('on')&&(!e.target.closest||!e.target.closest('.mmenu'))&&e.target!==mb&&!mb.contains(e.target)){mm.classList.remove('on');mm.setAttribute('aria-hidden','true');mb.setAttribute('aria-expanded','false')}});
+}
 var lb=$('#langBtn');if(lb)lb.addEventListener('click',function(){setLang(L==='ar'?'en':'ar')});
 var tb=$('#themeBtn');if(tb)tb.addEventListener('click',function(){setTheme(THEME==='dark'?'light':'dark')});
 window.addEventListener('hashchange',route);
