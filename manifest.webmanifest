@@ -1,0 +1,17 @@
+{
+  "name": "باسل بن — مساحة الكتابة",
+  "short_name": "باسل بن",
+  "description": "مكتبة كتابة عربية ومحرر بتصدير PDF، مساعد شخصيات، فاحص حوار، مصمم أغلفة، ومشاريع محفوظة على الجهاز.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5efe3",
+  "theme_color": "#bf5238",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
