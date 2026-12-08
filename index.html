@@ -396,10 +396,9 @@ position:relative;overflow:hidden}
 .writecard:hover{transform:translateY(-2px)}
 .menubtn{display:none}
 .railscrim{position:fixed;inset:0;z-index:88;background:rgba(30,20,10,.34);backdrop-filter:blur(2px)}
-.rail{position:fixed;top:0;bottom:0;inset-inline-start:0;width:min(320px,86vw);z-index:90;
-background:var(--surface);border-inline-end:1px solid var(--line);box-shadow:0 0 40px -10px rgba(40,25,10,.5);
+.rail{position:fixed;top:0;bottom:0;left:0;right:auto;width:min(320px,86vw);z-index:90;
+background:var(--surface);border-inline-start:1px solid var(--line);box-shadow:0 0 40px -10px rgba(40,25,10,.5);
 transform:translateX(-102%);transition:transform .22s ease;display:flex;flex-direction:column}
-html[dir="rtl"] .rail{transform:translateX(102%)}
 .rail.on{transform:none!important}
 .rail-head{display:flex;align-items:center;gap:10px;padding:14px 14px 12px;border-bottom:1px solid var(--line-soft)}
 .rail-head strong{font-family:var(--font-head);font-size:1.05rem;flex:1}
@@ -2476,9 +2475,11 @@ if(wc)wc.addEventListener('click',function(e){
 e.preventDefault();
 if(location.hash!=='#/room')history.pushState(null,'','#/room');
 showView('room');renderRoom();
+window.scrollTo(0,0);
 var ed=$('#editorPage');
 if(ed){
-ed.focus();
+try{ed.focus({preventScroll:true})}catch(err){ed.focus()}
+window.scrollTo(0,0);
 try{var r=document.createRange();r.selectNodeContents(ed);r.collapse(false);var sel=window.getSelection();sel.removeAllRanges();sel.addRange(r)}catch(err){}
 }
 toggleRail(false);
