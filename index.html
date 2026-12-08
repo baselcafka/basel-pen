@@ -1,16 +1,4 @@
-<!doctype html>
-<html lang="ar" dir="rtl" data-theme="light">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>باسل بن — مساحة الكتابة</title>
-<meta name="description" content="باسل بن: مكتبة كتابة عربية وإنجليزية، محرر نصوص بتصدير PDF، مصمم أغلفة، وأدوات للخطافات والإعلانات — كلها تعمل في المتصفح.">
-<meta name="theme-color" content="#f5efe3">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23bf5238'/%3E%3Cpath d='M20 46c14 2 22-6 24-20 1-5-1-8-5-7-12 3-17 13-19 27z' fill='%23fff6ea'/%3E%3C/svg%3E">
-<style>*,*::before,*::after{box-sizing:border-box}
+<!doctype html><html lang="ar" dir="rtl" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>باسل بن — مساحة الكتابة</title><meta name="description" content="باسل بن: مكتبة كتابة عربية وإنجليزية، محرر نصوص بتصدير PDF، مصمم أغلفة، وأدوات للخطافات والإعلانات — كلها تعمل في المتصفح."><meta name="theme-color" content="#f5efe3"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23bf5238'/%3E%3Cpath d='M20 46c14 2 22-6 24-20 1-5-1-8-5-7-12 3-17 13-19 27z' fill='%23fff6ea'/%3E%3C/svg%3E"><style>*,*::before,*::after{box-sizing:border-box}
 :root{
 --bg:#f5efe3;
 --bg-2:#efe7d8;
@@ -304,75 +292,104 @@ body{background:#fff;color:#000}
 #editorPage{min-height:auto;padding:0;font-size:12pt;line-height:1.8}
 @page{margin:18mm 16mm}
 }
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style>
-</head>
-<body>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#/"><span class="dot"></span><span data-i18n="brand">باسل بن</span></a>
-    <nav class="nav">
-      <a href="#/" data-i18n="navHome">الرئيسية</a>
-      <a href="#/library" data-i18n="navLib">المكتبة</a>
-      <a href="#/tools" data-i18n="navTools">الأدوات</a>
-      <a href="#/room" data-i18n="navRoom" class="hide-s">مساحة الكتابة</a>
-      <button class="iconbtn langbtn" id="langBtn" aria-label="Language">EN</button>
-      <button class="iconbtn themebtn" id="themeBtn" aria-label="Theme">☾</button>
-    </nav>
-  </div>
-</header>
-
-<main id="app">
-  <section id="view-home">
-    <div class="wrap">
-      <div class="hero">
-        <div class="hero-top">
-          <img class="photo" id="photo" alt="Basel">
-          <div class="hero-copy">
-            <div class="eyebrow" data-i18n="eyebrow">مكتبة ومساحة كتابة</div>
-            <h1 data-i18n="h1">اكتب من أول فكرة لحد <span>ملف جاهز</span></h1>
-            <p class="lead" data-i18n="lead">كل تقنيات الكتابة في مكان واحد، ومحرر بيكتب فيه ويطلّع PDF، ومصمم أغلفة، وأدوات بتفكّ القفل لما تقف.</p>
-          </div>
-        </div>
-        <div class="searchwrap">
-          <div class="searchbar">
-            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-            <input id="smart" type="search" data-i18n-ph="searchPh" placeholder="عايز تكتب إيه؟" autocomplete="off" aria-label="Search">
-            <button class="go" id="smartGo" data-i18n="searchGo">روّحني</button>
-          </div>
-          <div class="sug" id="sug"></div>
-        </div>
-      </div>
-      <section id="home-squares">
-        <div class="sec-head">
-          <h2 data-i18n="pickSec">اختار نوع الكتابة</h2>
-          <p data-i18n="pickSecSub">كل مربع بيفتح قسمه: التقنيات، الأمثلة، والأدوات اللي تخصه.</p>
-        </div>
-        <div class="squares" id="squares"></div>
-      </section>
-    </div>
-  </section>
-
-  <section id="view-section" hidden><div class="wrap" id="sectionBody"></div></section>
-  <section id="view-library" hidden><div class="wrap" id="libraryBody"></div></section>
-  <section id="view-tools" hidden><div class="wrap" id="toolsBody"></div></section>
-  <section id="view-room" hidden><div class="wrap" id="roomBody"></div></section>
-  <section id="view-cover" hidden><div class="wrap" id="coverBody"></div></section>
-  <section id="view-unblock" hidden><div class="wrap" id="unblockBody"></div></section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <div><strong data-i18n="brand">باسل بن</strong> · <span data-i18n="footNote">كل حاجة بتشتغل في المتصفح من غير تسجيل.</span></div>
-    <div data-i18n="footRight">اكتب، عدّل، صدّر.</div>
-  </div>
-</footer>
-
-<div class="drawer" id="drawer" aria-hidden="true">
-  <div class="scrim" data-close="1"></div>
-  <div class="sheet" id="sheet" role="dialog" aria-modal="true"></div>
-</div>
-<div class="toast" id="toast"></div>
-<script>const CATS = [
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+:root{
+--bg:#e9dbc0;
+--bg-2:#f2e8d6;
+--surface:#fdfaf1;
+--surface-2:#f7efdd;
+--ink:#221b13;
+--muted:#6d5d47;
+--line:rgba(34,27,19,.16);
+--line-soft:rgba(34,27,19,.08);
+--accent:#a8342a;
+--accent-soft:rgba(168,52,42,.10);
+--accent-2:#26506b;
+--accent-2-soft:rgba(38,80,107,.10);
+--good:#2f6b45;
+--bad:#a8342a;
+--shadow:0 16px 34px -26px rgba(60,40,20,.6);
+--font-hand:"Aref Ruqaa","Amiri",serif;
+}
+html[data-theme="dark"]{
+--bg:#17120e;
+--bg-2:#1e1712;
+--surface:#241c16;
+--surface-2:#2b211a;
+--ink:#f2e7d3;
+--muted:#b6a68d;
+--line:rgba(242,231,211,.16);
+--line-soft:rgba(242,231,211,.08);
+--accent:#d9755a;
+--accent-soft:rgba(217,117,90,.14);
+--accent-2:#8fb0c4;
+--accent-2-soft:rgba(143,176,196,.12);
+--shadow:0 20px 44px -28px rgba(0,0,0,.9);
+}
+body{
+background:
+radial-gradient(900px 460px at 50% -8%, rgba(255,252,244,.55), transparent 65%),
+repeating-linear-gradient(92deg, rgba(120,88,48,.045) 0 2px, transparent 2px 8px),
+linear-gradient(180deg,var(--bg-2) 0%,var(--bg) 55%,var(--bg-2) 100%);
+background-attachment:fixed;
+}
+html[data-theme="dark"] body{
+background:
+radial-gradient(760px 420px at 50% -6%, rgba(217,117,90,.10), transparent 66%),
+repeating-linear-gradient(92deg, rgba(255,235,200,.02) 0 2px, transparent 2px 8px),
+linear-gradient(180deg,var(--bg-2) 0%,var(--bg) 60%,#120e0a 100%);
+}
+.brand .dot{width:12px;height:12px;border-radius:50% 50% 50% 2px;transform:rotate(-45deg);background:var(--accent)}
+.eyebrow{font-family:var(--font-hand);font-size:1rem;letter-spacing:0;color:var(--accent)}
+.sec-head h2{position:relative;display:inline-block}
+.sec-head h2:after{content:"";position:absolute;inset-inline-start:0;bottom:-4px;width:56px;height:2px;background:var(--accent);opacity:.75;border-radius:2px}
+.sec-head p{font-family:var(--font-hand);font-size:.98rem;color:var(--muted)}
+.hero{
+position:relative;background:var(--surface);border:1px solid var(--line);
+border-radius:var(--r);padding:26px 22px 22px;overflow:hidden;
+box-shadow:var(--shadow);
+background-image:
+repeating-linear-gradient(180deg, transparent 0 33px, var(--line-soft) 33px 34px);
+}
+.hero:before{
+content:"";position:absolute;top:0;bottom:0;inset-inline-end:44px;width:1px;
+background:linear-gradient(180deg,transparent,var(--accent-soft) 12%,var(--accent-soft) 88%,transparent);
+}
+.hero:after{
+content:"";position:absolute;top:14px;inset-inline-start:14px;width:64px;height:16px;
+background:var(--accent-soft);border:1px dashed var(--line);border-radius:3px;transform:rotate(-3deg);
+}
+.hero h1 span{border-bottom:3px solid var(--accent-soft);padding-bottom:2px}
+.photo{border-radius:10px;border:1px solid var(--line);box-shadow:0 10px 22px -14px rgba(40,25,10,.7);transform:rotate(-1.4deg)}
+.sq,.card,.pcard,.panel,.editorbox,.sidecard,.out,.cover-stage{
+background:var(--surface);border:1px solid var(--line);
+box-shadow:var(--shadow);
+}
+.sq{background-image:repeating-linear-gradient(180deg,transparent 0 29px,var(--line-soft) 29px 30px)}
+.sq .cnt{background:var(--accent-soft);color:var(--accent);border-radius:6px;padding:2px 8px}
+.sq.accent{background:var(--surface-2)}
+.sq.accent .cnt{background:var(--accent-2-soft);color:var(--accent-2)}
+.sq:hover{transform:translateY(-3px) rotate(-.4deg)}
+.card{background-image:linear-gradient(180deg,var(--surface),var(--surface-2))}
+.pitfall{border-inline-start:3px solid var(--accent);background:var(--accent-soft)}
+.example{background:var(--surface-2);border:1px dashed var(--line);font-family:var(--font-head)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff8ef}
+.btn.primary:hover{filter:brightness(1.06)}
+.btn.ghost{border-color:var(--line);background:var(--surface)}
+.searchbar{background:var(--surface);border:1px solid var(--line);box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
+.searchbar .go{background:var(--accent-2);color:#fff}
+.toolbar{background:var(--surface-2);border:1px solid var(--line)}
+.tb.on,.chip.on{background:var(--accent);border-color:var(--accent);color:#fff8ef}
+.editorbox{border-radius:14px}
+#editorPage{background:var(--surface);background-image:repeating-linear-gradient(180deg,transparent 0 31px,var(--line-soft) 31px 32px)}
+.out .outhead{border-bottom:1px dashed var(--line)}
+.result{border-bottom:1px dashed var(--line-soft)}
+.timer{font-family:var(--font-hand);color:var(--accent);font-size:1.1rem}
+footer{border-top:1px solid var(--line);background:var(--surface-2)}
+.drawer .sheet{background:var(--surface);border-inline-start:1px solid var(--line)}
+.sug{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}
+.sug .row:hover{background:var(--accent-soft)}
+.toast{background:var(--ink);color:var(--surface)}</style></head><body><header class="top"><div class="wrap"><a class="brand" href="#/"><span class="dot"></span><span data-i18n="brand">باسل بن</span></a><nav class="nav"><a href="#/" data-i18n="navHome">الرئيسية</a><a href="#/library" data-i18n="navLib">المكتبة</a><a href="#/tools" data-i18n="navTools">الأدوات</a><a href="#/room" data-i18n="navRoom" class="hide-s">مساحة الكتابة</a><button class="iconbtn langbtn" id="langBtn" aria-label="Language">EN</button><button class="iconbtn themebtn" id="themeBtn" aria-label="Theme">☾</button></nav></div></header><main id="app"><section id="view-home"><div class="wrap"><div class="hero"><div class="hero-top"><img class="photo" id="photo" alt="Basel"><div class="hero-copy"><div class="eyebrow" data-i18n="eyebrow">مكتبة ومساحة كتابة</div><h1 data-i18n="h1">اكتب من أول فكرة لحد <span>ملف جاهز</span></h1><p class="lead" data-i18n="lead">كل تقنيات الكتابة في مكان واحد، ومحرر بيكتب فيه ويطلّع PDF، ومصمم أغلفة، وأدوات بتفكّ القفل لما تقف.</p></div></div><div class="searchwrap"><div class="searchbar"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="smart" type="search" data-i18n-ph="searchPh" placeholder="عايز تكتب إيه؟" autocomplete="off" aria-label="Search"><button class="go" id="smartGo" data-i18n="searchGo">روّحني</button></div><div class="sug" id="sug"></div></div></div><section id="home-squares"><div class="sec-head"><h2 data-i18n="pickSec">اختار نوع الكتابة</h2><p data-i18n="pickSecSub">كل مربع بيفتح قسمه: التقنيات، الأمثلة، والأدوات اللي تخصه.</p></div><div class="squares" id="squares"></div></section></div></section><section id="view-section" hidden><div class="wrap" id="sectionBody"></div></section><section id="view-library" hidden><div class="wrap" id="libraryBody"></div></section><section id="view-tools" hidden><div class="wrap" id="toolsBody"></div></section><section id="view-room" hidden><div class="wrap" id="roomBody"></div></section><section id="view-cover" hidden><div class="wrap" id="coverBody"></div></section><section id="view-unblock" hidden><div class="wrap" id="unblockBody"></div></section></main><footer><div class="wrap"><div><strong data-i18n="brand">باسل بن</strong> · <span data-i18n="footNote">كل حاجة بتشتغل في المتصفح من غير تسجيل.</span></div><div data-i18n="footRight">اكتب، عدّل، صدّر.</div></div></footer><div class="drawer" id="drawer" aria-hidden="true"><div class="scrim" data-close="1"></div><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div><div class="toast" id="toast"></div><script>const CATS = [
 {id:'all',   name:'الكل'},
 {id:'story', name:'بنية القصة', desc:'الهيكل اللي بيخلي الحكاية تمشي وتقف'},
 {id:'script',name:'السكريبت', desc:'صيغ الكتابة للفيديو والمسلسل والمشهد'},
@@ -390,7 +407,6 @@ body{background:#fff;color:#000}
 const LIB = [
 /* ================= بنية القصة ================= */
 {id:'three-act',cat:'story',title:'البنية الثلاثية',
-tags:['أساس','قصة','سينما'],
 what:`تقسيم الحكاية لثلاث مراحل: تقديم وتهيئة، صراع وتصعيد، ثم حلّ وتحوّل. أقدم وأثبت هيكل في السرد، وكل الأفلام والمسلسلات تقريباً بتتنفس من خلاله حتى لو مخبّي.`,
 when:`معاك فكرة وبتحوّلها لحكاية كاملة: فيلم قصير، مشهد دراما، سكريبت تيك توك طويل، أو قصة مكتوبة. ومفيد لما تحس إن النص "تايه" ومش عارف يبدأ منين.`,
 steps:[
@@ -403,7 +419,6 @@ steps:[
 example:`شاب بيفتح عربية أكل من عربية أبوه المتوفّي (تقديم)، أول أسبوع بيخسر ويجيه إخطار بالإخلاء (كسر الحال)، بياخد فلوس حرام عشان يكمّل ويخسر ثقة أمه (تصعيد)، وبعدها يختار يرجع يبيع من عربية صغيرة جنب المطعم اللي كان عايز يبقى زيّه (تحوّل وحلّ).`,
 pitfall:`إنك تقعد في الفصل الأول كتير. الجمهور بيسامح تصعيد ضعيف، لكنه مش بيسامح مقدمة طويلة.`},
 {id:'hero-journey',cat:'story',title:'رحلة البطل',
-tags:['قصة','أسطورة','12 مرحلة'],
 what:`هيكل جوزيف كامبل اللي حوّله فوجلر لاثنتي عشر مرحلة، بيمشي من العالم العادي للنداء، ثم العبور لمغامرة، ثم العودة متغيّر. أساس معظم أفلام المغامرة والأنيمي.`,
 when:`لما الحكاية عن تحوّل شخصية كبيرة أو رحلة أو رغبة جريئة: فيلم قصير طموح، سلسلة محتوى بتحكي قصة حد، أو قصة براند بيحكي بدايته.`,
 steps:[
@@ -417,7 +432,6 @@ steps:[
 example:`بنت في قرية بتخاف من الماية (عالم عادي)، بيروح بيتهم موسم جفاف (نداء)، جدتها بتحكيها عن بئر قديم (مرشد)، بتنزل البئر وبتغرق وبتطلع (موت رمزي)، وبترجع تنظّم أهل القرية على الماية (عودة بالجوايز).`,
 pitfall:`تستخدم كل المراحل في فيديو ٣٠ ثانية. في المحتوى القصير اختار ثلاث مراحل بس: النداء، الاختبار، العودة.`},
 {id:'save-the-cat',cat:'story',title:'بصمة القط — ١٥ نبضة',
-tags:['قصة','فيلم','نبضات'],
 what:`ورقة نبضات بليك سنايدر: ١٥ نقطة ثابتة بتقسم الفيلم وتضبط إيقاع التصعيد، من الصورة الافتتاحية لحد الخاتمة. بقت المعيار في هوليوود.`,
 when:`لكتابة فيلم قصير أو حلقة أو سكريبت طويل محتاج إحكام. كمان مفيدة كقايمة مراجعة لأي حكاية: هل كل نقطة موجودة؟`,
 steps:[
@@ -433,7 +447,6 @@ steps:[
 example:`تيك توك ٦٠ ثانية عن حد بيحاول يبطّل سهر: صورة افتتاحية (٣ فجراً والساعة بتلمع)، وعد (بيقول هنام بدري النهاردة)، تقسيم أول (صحابه بيقعدوه)، قاع (بينام في الشغل)، خاتمة (بيرمي الموبايل في درج وبيصحى فجراً).`,
 pitfall:`تفتكر إن النبضات لازم تكون مشاهد منفصلة. في المحتوى القصير نبضة واحدة ممكن تكون جملة واحدة.`},
 {id:'kishotenketsu',cat:'story',title:'كيشو-تين-كيتسو',
-tags:['قصة','ياباني','بدون صراع'],
 what:`بنية يابانية من أربع خطوات: تقديم (كي)، تطوير (شو)، تحوّل أو مفاجأة (تن)، ومصالحة أو خاتمة (كيتسو). الفرق إنها مش محتاجة صراع ولا عدو، بتعتمد على تغيير زاوية.`,
 when:`لما تحكي قصة هادية أو محتوى مفيد أو إعلان لطيف من غير شرير ولا مشكلة كبيرة. ممتازة للريلز التأملية ولمحتوى العلامات.`,
 steps:[
@@ -445,7 +458,6 @@ steps:[
 example:`(تقديم) راجل بيروي زرعة بسيطة كل يوم الصبح. (تطوير) بيقيس طولها، بيسقيها، بيكلّمها. (تحوّل) بنكتشف إنه بيرويها على قبر ابنه. (مصالحة) الصبح بقى مش روتين، بقى زيارة.`,
 pitfall:`تخترع صراع مفتعل عشان تحس إن القصة "بتتحرك". في البنية دي الحركة في المعنى مش في الأحداث.`},
 {id:'seven-point',cat:'story',title:'البنية السباعية',
-tags:['قصة','تخطيط'],
 what:`سبع نقاط بتبدأ من النهاية: حالة ساكنة، حدث محفّز، ضغط متزايد، وأخيراً حلّ. بتحوّلك من "أكتب وأشوف" لخطة واضحة.`,
 when:`عندك سلسلة حلقات أو قصة طويلة، أو بتكتب أول مرة ومحتاج تحدد النهاية قبل ما تبدأ.`,
 steps:[
@@ -458,7 +470,6 @@ steps:[
 example:`النهاية: مدير بيسيب الشغل ويفتح مشروع صغير. البداية: موظف مقهور. الضغط الأول: عرض ترقية بشرط سفر. التاني: أمه بتتعب. التالت: المشروع الصغير بيجيب أول عميل. الحل: بيسيب الترقية.`,
 pitfall:`تحسب النقاط السبع مشاهد. هي محطات قرار، والمشاهد بتبنيها.`},
 {id:'in-medias-res',cat:'story',title:'البداية من قلب الحدث',
-tags:['افتتاحية','قصة'],
 what:`تبدأ الحكاية في نص موقف مشغول، وبعدين ترجع تشرح إزاي وصلنا هنا. أسرع طريقة تكسب انتباه في أول ٣ ثواني.`,
 when:`المحتوى القصير، الإعلانات، وأي نص بتنافس فيه على ثانية واحدة. كمان في المقالات اللي عايزة تشد القارئ من السطر الأول.`,
 steps:[
@@ -470,7 +481,6 @@ steps:[
 example:`"الراجل ده دفع ٥٠ ألف جنيه عشان كوباية شاي، وأنا السبب." بعدها ترجع تحكي إزاي.`,
 pitfall:`تبدأ من النص وبعدها متكمّلش الشرح. لو مش هرجع أعرف القصة، الافتتاحية بتبقى خدعة.`},
 {id:'snowflake',cat:'story',title:'طريقة ندفة الثلج',
-tags:['تخطيط','رواية'],
 what:`توسيع الفكرة على مراحل: جملة واحدة، ثم فقرة، ثم شخصيات، ثم ملخص صفحة، وهكذا لحد ما يبقى عندك هيكل كامل.`,
 when:`فكرة كبيرة (رواية، سلسلة، مشروع محتوى) ومش عارف تبدأ منين، أو بتتوه في التفاصيل بدري.`,
 steps:[
@@ -483,7 +493,6 @@ steps:[
 example:`جملة: "بنت بتكتشف إن حياة أبوها كلها كذبة." فقرة: بتلاقي صندوق، بتفتحه، بتقابل حد، بتفهم الحقيقة، بتختار تسكت أو تحكي.`,
 pitfall:`تقفز للتفاصيل من غير ما تسأل: هل الفكرة نفسها قوية؟`},
 {id:'short-arc',cat:'story',title:'قوس القصة في ٣٠–٦٠ ثانية',
-tags:['ريلز','تيك توك','قصير'],
 what:`ضغط البنية الثلاثية في نص قصير: خطاف، مشكلة، محاولة، تحوّل، نقطة نهاية. كل جزء ثانية أو ثانيتين.`,
 when:`ريلز، تيك توك، ستوري، إعلان قصير. أي حاجة أقل من دقيقة.`,
 steps:[
@@ -497,7 +506,6 @@ example:`"أول مرة أحاول أنام قبل ١٢… فشلت ٣ مرات.
 pitfall:`تحط أكتر من فكرة في فيديو واحد. فيديو واحد = فكرة واحدة.`},
 /* ================= السكريبت ================= */
 {id:'scene-heading',cat:'script',title:'ترويسة المشهد',
-tags:['صيغة','سينما'],
 what:`السطر اللي بيفتح كل مشهد: داخلي/خارجي، المكان، الوقت. بيعرّف المصوّر والمخرج والمونتير إنهم في نفس المكان.`,
 when:`أي سكريبت مشاهد: فيلم قصير، إعلان، مسلسل، فيديو تمثيلي.`,
 steps:[
@@ -510,7 +518,6 @@ example:`د/خ — أوضة سيد — ليل
 سيد قاعد على السرير، الموبايل بينور في وشه.`,
 pitfall:`تكتب "مكان جميل وقت الغروب" بدل مكان محدد. الترويسة للمكان، والوصف بيتكتب بعدها.`},
 {id:'action-lines',cat:'script',title:'سطر الحركة',
-tags:['صيغة','وصف'],
 what:`الوصف اللي بيحكي اللي بنشوفه بس، بصيغة المضارع، وبأفعال واضحة. مش بندخل جوه دماغ الشخصية.`,
 when:`بين الحوار، وفي كل مشهد محتاج وصف بصري.`,
 steps:[
@@ -522,7 +529,6 @@ steps:[
 example:`بيفتح التلاجة. مفيش حاجة جواها غير لمونة. يقفلها بهدوء ويسند ضهره عليها.`,
 pitfall:`تحوّل السطر لرواية: "كان حاسس إن الدنيا بتقفل عليه". دي حاجة الكاميرا مش بتشوفها.`},
 {id:'dialogue-format',cat:'script',title:'صيغة الحوار',
-tags:['صيغة','حوار'],
 what:`قواعد كتابة اسم المتكلم في نص السطر، والكلام تحته، والتوجيه بين قوسين لو لازم. الوضوح أهم من الزخرفة.`,
 when:`كل مشهد فيه كلام.`,
 steps:[
@@ -538,7 +544,6 @@ example:`سيد
 إنت مش بتسيب، إنت بتهرب.`,
 pitfall:`تكتب توجيهات في كل سطر ("بغضب")، فالممثل بيبقى ماشي على ريموت كنترول.`},
 {id:'beat-sheet',cat:'script',title:'ورقة النبضات',
-tags:['صيغة','تخطيط'],
 what:`جدول من عمودين أو تلاتة: النبضة، الهدف منها، وإيه اللي بيحصل فيها. قبل أي سكريبت، دي الخريطة.`,
 when:`قبل كتابة أي نص طويل، ولما تحس إن السكريبت "بيمشي بس مش بيحكي".`,
 steps:[
@@ -551,7 +556,6 @@ example:`٣ | تصعيد | العميل بيرفض العرض التاني
 ٤ | كشف | بنعرف إن الشريك هو اللي بلّغ`,
 pitfall:`تكتب النبضات كأنها مشاهد نهائية، فالنص بيطلع جاف. النبضة سطر، والمشهد بيكتب بحرية.`},
 {id:'shot-list',cat:'script',title:'قائمة اللقطات',
-tags:['إنتاج','تصوير'],
 what:`لكل مشهد: اللقطة، حجمها (قريب/متوسط/واسع)، حركة الكاميرا، وإيه المطلوب يبان فيها. بتوفّر وقت تصوير كبير.`,
 when:`قبل التصوير، وخصوصاً لو بتصوّر لوحدك بالموبايل.`,
 steps:[
@@ -565,7 +569,6 @@ example:`لقطة ١: واسع — الشارع فاضي.
 لقطة ٣: قريب — إيده بترتعش وهو بيدق.`,
 pitfall:`تصوّر مشهد كامل بلقطة واحدة، فالمونتاج يبقى مقصوص من غير بدائل.`},
 {id:'tiktok-script',cat:'script',title:'سكريبت تيك توك ٣٠ ثانية',
-tags:['تيك توك','قصير'],
 what:`نص قصير مبني على: خطاف، وعد، محتوى، إثبات، وطلب واحد. مكتوب بجمل قصيرة تنفع تتحكي بسرعة.`,
 when:`أي فيديو رأسي قصير: تيك توك، ريلز، شورتس، ستوري.`,
 steps:[
@@ -578,7 +581,6 @@ steps:[
 example:`"٣ كلمات خلت العميل يوافق على السعر." (خطاف) — "وأنا هقولك إزاي تستخدمها في أي عرض." (وعد) — "الأولى: قول السعر وبعدها اسكت." — "التانية: اربطه بنتيجة مش بمنتج." — "التالتة: سيبله قرار واحد بس." — "جربتها ٦ مرات، نجحت ٥." (إثبات) — "اكتب 'سعر' وأنا أبعتلك القايمة." (طلب).`,
 pitfall:`تحاول تحط محتوى لمدة دقيقة في ٣٠ ثانية، فالفيديو بيبقى سريع ومفيش حد بيفهم.`},
 {id:'youtube-structure',cat:'script',title:'هيكل فيديو يوتيوب طويل',
-tags:['يوتيوب','طويل'],
 what:`ترتيب بيحافظ على المشاهد في فيديو ٨–١٥ دقيقة: خطاف، وعد، خريطة، فصول، نقاط إثبات، وخاتمة بتقفل الدايرة.`,
 when:`فيديو يوتيوب أو محاضرة أو كورس قصير.`,
 steps:[
@@ -591,7 +593,6 @@ steps:[
 example:`"لو بتكتب إعلانات ومش بتبيع، المشكلة مش في المنتج — في أول ٧ كلمات." (خطاف) — "النهاردة: ٣ أخطاء، وإزاي تصلحهم في ٥ دقايق." (خريطة) — الفصول — "لو عايز القالب، اللينك تحت." (خاتمة).`,
 pitfall:`تبدأ بـ"أهلاً بيكم في قناتي" وتقعد دقيقة تعريف بنفسك. المشاهد بيمشي.`},
 {id:'short-drama',cat:'script',title:'دراما قصيرة — مسلسل رأسي',
-tags:['دراما','مسلسلات'],
 what:`حلقة قصيرة (١–٣ دقايق) بتبني على: موقف بسيط، سر، مواجهة، وقطع في لحظة توتر عشان الحلقة اللي بعدها.`,
 when:`مسلسل رأسي، سلسلة حلقات، أو محتوى قصصي بيتابع.`,
 steps:[
@@ -604,7 +605,6 @@ steps:[
 example:`(موقف) أختين بيفطروا. (غلط) موبايل واحدة بيرن وبيبان اسم المتوفّي. (صراع) التانية عايزة تعرف مين بيرن. (كشف) المتصل بيقول "أنا عارف إنك سمعتي". (قطع) الباب بيخبط.`,
 pitfall:`تشرح ماضي الشخصيات في الحلقة الأولى كلها. الحلقة الأولى تشد، والسر يتفتح على ٥ حلقات.`},
 {id:'voiceover',cat:'script',title:'سكريبت التعليق الصوتي',
-tags:['فيديو','صوت'],
 what:`نص مكتوب للأذن مش للعين: جمل قصيرة، فواصل تنفّس، وكلمات سهلة النطق.`,
 when:`فيديو وثائقي، إعلان بصوت، فيديو شرح بدون ظهور حد.`,
 steps:[
@@ -617,7 +617,6 @@ steps:[
 example:`"فيه قرار واحد بياخده كل يوم / من غير ما يحس / وهو بيحدد حياته كلها. / القرار ده هو / إيه أول حاجة بيعملها الصبح."`,
 pitfall:`تكتب فقرات أدبية جميلة وصعبة النطق. الجملة اللي بتتلخبط في بقك مش هتتسمع حلو.`},
 {id:'script-format-tools',cat:'script',title:'أدوات وقواعد التنسيق',
-tags:['تنسيق','أدوات'],
 what:`قواعد شكل السكريبت اللي بتخليه مقروء للمنتج: خط واحد ثابت، هوامش، سطر فاضي بين المشاهد، وترقيم الصفحات.`,
 when:`قبل ما تبعت سكريبت لحد، أو قبل ما تطبعه.`,
 steps:[
@@ -632,7 +631,6 @@ example:`العنوان: "بابا" — فيلم قصير — نسخة ٢
 د/خ — مطبخ صغير — صبح`,
 pitfall:`تبعت ملف Word بيتفتح بشكل مختلف على جهاز التاني. PDF بيحل ده.`},
 {id:'ad-script-30',cat:'script',title:'سكريبت إعلان ٣٠ ثانية',
-tags:['إعلان','فيديو'],
 what:`إعلان قصير بأربع نبضات: خطاف بصري، مشكلة، حل، ودليل + طلب. كل ثانية محسوبة.`,
 when:`إعلان فيديو على فيسبوك، إنستجرام، تيك توك، أو يوتيوب.`,
 steps:[
@@ -648,7 +646,6 @@ pitfall:`تتكلم عن مكونات المنتج أكتر من نتيجة ال
 LIB.push(
 /* ================= الإعلانات ================= */
 {id:'aida',cat:'ads',title:'AIDA — انتباه، اهتمام، رغبة، فعل',
-tags:['إعلان','كلاسيكي'],
 what:`أشهر فريمورك إعلاني: تلفت الانتباه، تخلّي القارئ يهتم، تولّد رغبة، وتقفله بفعل. ترتيب بيحاكي قرار الشراء.`,
 when:`إعلان مكتوب، صفحة منتج، إيميل تسويقي، أو سكريبت إعلان فيديو.`,
 steps:[
@@ -663,7 +660,6 @@ example:`انتباه: "بقالك سنة بتكتب إعلانات ومفيش �
 فعل: "حمّل القالب مجاناً من اللينك."`,
 pitfall:`تستنى لآخر سطر عشان تقول الفايدة. الرغبة لازم تبدأ من السطر التاني.`},
 {id:'pas',cat:'ads',title:'PAS — مشكلة، تهييج، حل',
-tags:['إعلان','مباشر'],
 what:`أسرع فريمورك إعلاني: تسمّي المشكلة، تزوّد الإحساس بيها، وتقدّم الحل. قوي جداً في الإعلانات المباشرة.`,
 when:`الجمهور عارف إن عنده مشكلة بس مؤجّل الحل، أو منتج بيحل وجع واضح.`,
 steps:[
@@ -678,7 +674,6 @@ example:`"بتقعد ساعتين تكتب كابشن ومفيش تفاعل." (�
 "خدهم من اللينك." (طلب)`,
 pitfall:`تزوّد التهييج لحد ما تحس إنك بتخوّف العميل. الضغط الزيادة بيولّد مقاومة مش شراء.`},
 {id:'bab',cat:'ads',title:'BAB — قبل، بعد، جسر',
-tags:['إعلان','تحوّل'],
 what:`توري الوضع الحالي، وبعده الوضع بعد الحل، وبعدين الجسر اللي بينقل العميل من الأول للتاني.`,
 when:`المنتج بيحل حالة مستمرة (تعب، مظهر، تنظيم وقت)، أو لما تكون النتيجة بصرية.`,
 steps:[
@@ -692,7 +687,6 @@ example:`قبل: "بتبدأ يومك بتلاتين دقيقة تدوير عل�
 الجسر: "الملف ده منظّم بستة أقسام بتنسخ منها على طول."`,
 pitfall:`تكتب "بعد" بشكل مبالغ فيه (حياة مثالية). خليها واقعية عشان تصدّق.`},
 {id:'four-ps',cat:'ads',title:'4Ps — وعد، صورة، إثبات، دفع',
-tags:['إعلان','سوشيال'],
 what:`أربع خطوات: وعد كبير، صورة حسّية للنتيجة، إثبات إنه بيشتغل، ودعوة للتحرك.`,
 when:`إعلان سوشيال، بوست ممول، أو كابشن بيبيع.`,
 steps:[
@@ -704,7 +698,6 @@ steps:[
 example:`"في ٧ أيام هتبقى بتنام قبل ١٢." — "هتصحى من غير منبّه، وفنجان واحد هيكفيك." — "٨ من ١٠ جربوه قالوا إنهم ناموا أسرع في تالت يوم." — "ابدأ الليلة، العرض لحد الخميس."`,
 pitfall:`الوعد الكبير من غير إثبات بيبقى كلام. لو مش عندك دليل، صغّر الوعد.`},
 {id:'fab',cat:'ads',title:'FAB — خصيصة، ميزة، فايدة',
-tags:['إعلان','منتج'],
 what:`تحويل مواصفات المنتج لمعنى في حياة العميل: الخصيصة إيه هي، الميزة إيه اللي بتعملها، الفايدة إيه اللي بيحس بيها.`,
 when:`صفحة منتج، كتالوج، أو إعلان منتج فيه مواصفات كتير.`,
 steps:[
@@ -718,7 +711,6 @@ example:`خصيصة: صابون ١٠٠ جرام بزيت جوز الهند.
 فايدة: مش هتحتاج تشتري كل أسبوعين، وهتوفر فلوسك.`,
 pitfall:`تقول الخصايص وتقف. العميل مش بيدفع في "١٠٠ جرام"، بيدفع في اللي هيكسبه.`},
 {id:'before-after-bridge',cat:'ads',title:'Before–After–Bridge بالصور',
-tags:['إعلان','بصري'],
 what:`نسخة بصرية من BAB: لقطة قبل، لقطة بعد، وجسر بيوضّح المنتج. بتشتغل حلو في فيديو ١٥ ثانية.`,
 when:`إعلان فيديو قصير، أو كاروسيل صور.`,
 steps:[
@@ -730,7 +722,6 @@ steps:[
 example:`(قبل) مكتب مليان ورق / "قبل: بتدوّر على عقد ربع ساعة." (جسر) الملف مفتوح على الشاشة / "الملف بيرتّب كل عقد باسمه." (بعد) المكتب فاضي / "بعد: ٣ ثواني وتلاقيه."`,
 pitfall:`تخلي لقطة "بعد" مختلفة في المكان والإضاءة، فيبان إنها مش نفس الحالة.`},
 {id:'objections',cat:'ads',title:'معالجة الاعتراضات',
-tags:['إعلان','بيع'],
 what:`قبل ما العميل يشتري، عنده ٣–٥ اعتراضات (غالي، مش هيشتغل معايا، مش محتاجه دلوقتي، مش واثق). الرد عليها في النص بيقفل الصفقة.`,
 when:`إعلان لمنتج مدفوع، صفحة بيع، أو رد واتساب على عميل متردد.`,
 steps:[
@@ -744,7 +735,6 @@ example:`"غالي؟ السعر ده مرة واحدة، والبديل بتشت
 "مش محتاجه دلوقتي؟ خده على جنب، بس العرض بيخلص الخميس."`,
 pitfall:`تكتب ردود عامة ("جودة عالية، سعر مناسب") من غير رقم أو ضمان.`},
 {id:'ugc-script',cat:'ads',title:'إعلان UGC — بلسان العميل',
-tags:['إعلان','تيك توك'],
 what:`إعلان شكله مش إعلان: حد عادي بيحكي تجربته بكلامه، والكاميرا بتلقطه وهو بيعمل حاجة.`,
 when:`تيك توك وريلز، أو لما الإعلانات المصقولة بتفشل.`,
 steps:[
@@ -757,7 +747,6 @@ steps:[
 example:`"كنت فاكر كريمات الشعر كلها زي بعض. جربت ده لأن صحبتي جابته. أول أسبوع مفيش حاجة. تاني أسبوع شعري بقى بيتسرّح من غير وجع. مش معجزة، بس فرق."`,
 pitfall:`تخلي حد يقرأ سكريبت مكتوب بلغة إعلانية، فبيطلع مصطنع. سيب مساحة للكلام الطبيعي.`},
 {id:'whatsapp-ad',cat:'ads',title:'إعلان واتساب للطلب المباشر',
-tags:['واتساب','مصر','بيع'],
 what:`رسالة قصيرة بتوصل للعميل في واتساب: صورة + سطر فايدة + سعر + طريقة الطلب في سطرين.`,
 when:`البيع المباشر في مصر، أو متابعة عميل سأل ومشتراش.`,
 steps:[
@@ -773,7 +762,6 @@ example:`"صابونة اللافندر — نضارة وريحة بتقعد ا�
 ابعت عنوانك وأنا أحجزهولك."`,
 pitfall:`تبعت رسالة طويلة فيها كل التفاصيل مرة واحدة. أول رسالة وظيفتها تفتح الحوار، مش تقفله.`},
 {id:'offer-stack',cat:'ads',title:'بناء العرض',
-tags:['عرض','بيع'],
 what:`بدل ما تبيع منتج بسعر، تبني عرض: المنتج + إضافة + ضمان + سبب للاستعجال. القيمة بتبان أكبر من السعر.`,
 when:`صفحة بيع، عرض خاص، أو حملة موسمية.`,
 steps:[
@@ -786,7 +774,6 @@ steps:[
 example:`"الكتاب + ٥ قوالب جاهزة + جلسة مراجعة نص ساعة = ٤٠٠ جنيه. الكتاب لوحده ٢٠٠. العرض لحد آخر الشهر."`,
 pitfall:`تكدّس بونصات ملهاش علاقة بالنتيجة، فيبان رخيص ومش مصدق.`},
 {id:'ad-testing',cat:'ads',title:'اختبار الإعلان قبل الصرف',
-tags:['إعلان','قياس'],
 what:`قبل ما تدفع في إعلان، اختبره: ٣ عناوين × ٢ صور، وقيس أول ٣ ثواني والتكلفة لكل نتيجة.`,
 when:`قبل أي ميزانية إعلانية، وكل مرة تغيّر الجمهور.`,
 steps:[
@@ -802,7 +789,6 @@ pitfall:`تغيّر كل حاجة مرة واحدة، فمش هتعرف إيه �
 LIB.push(
 /* ================= الخطافات ================= */
 {id:'hook-question',cat:'hooks',title:'خطاف السؤال المباشر',
-tags:['خطاف','سؤال'],
 what:`سؤال بيخص الجمهور بشكل شخصي، بيخليه يجاوب في دماغه ويتوقف.`,
 when:`أول سطر في فيديو أو بوست، وأول جملة في إعلان موجه لجمهور محدد.`,
 steps:[
@@ -814,7 +800,6 @@ steps:[
 example:`"بتقعد قد إيه بتدوّر على أول سطر؟" / "آخر مرة كتبت حاجة عجبتك كانت إمتى؟"`,
 pitfall:`السؤال العام ("إنت جاهز تنجح؟") بيبقى إعلان مبيعات مش خطاف.`},
 {id:'hook-stat',cat:'hooks',title:'خطاف الرقم',
-tags:['خطاف','رقم'],
 what:`رقم محدد بيكسر التوقّع: كبير، غريب، أو مخالف للمنطق. الأرقام بتتخزن في الدماغ أسرع من الكلام.`,
 when:`عندك دليل أو تجربة أو إحصائية، أو بتفكك اعتقاد شائع.`,
 steps:[
@@ -826,7 +811,6 @@ steps:[
 example:`"٩٠٪ من الإعلانات بتخسر في أول ٣ ثواني." / "٣ كلمات بس، وباع ١٢٠٠ نسخة."`,
 pitfall:`تخترع رقم. أي رقم مش حقيقي بيتكشف، وبيضيّع الثقة كلها.`},
 {id:'hook-contrarian',cat:'hooks',title:'خطاف القلب (نفي المتوقّع)',
-tags:['خطاف','رأي'],
 what:`تقول عكس اللي الناس مصدقاه، أو تنفي نصيحة شائعة. بيثير فضول وبيخلق جدل مفيد.`,
 when:`عندك رأي مدعوم بتجربة، أو بتفكك نصيحة قديمة.`,
 steps:[
@@ -838,7 +822,6 @@ steps:[
 example:`"النصيحة اللي بتسمعها كل يوم 'اكتب زي ما بتتكلم' — هي اللي مخلياك مش واضح."`,
 pitfall:`تنفي حاجة وأنت مش عندك بديل. الجدل من غير قيمة بيخسرك الجمهور.`},
 {id:'hook-midaction',cat:'hooks',title:'خطاف منتصف الحدث',
-tags:['خطاف','قصة'],
 what:`تبدأ من أعلى لحظة توتر في الحكاية، وبعدها ترجع تحكي. أقوى خطاف قصصي.`,
 when:`عندك قصة أو تجربة، أو بتفتح حلقة من سلسلة.`,
 steps:[
@@ -850,7 +833,6 @@ steps:[
 example:`"في التالتة الفجر كنت واقف في الشارع بملابس الشغل، والموبايل بيتهز في جيبي."`,
 pitfall:`تبدأ من المنتصف وبعدها متكمّلش القصة، فالجمهور بيحس إنه اتنصب عليه.`},
 {id:'hook-objection',cat:'hooks',title:'خطاف الاعتراض',
-tags:['خطاف','بيع'],
 what:`تبدأ بالاعتراض اللي الجمهور بيفكر فيه، فبيحس إنك بتقرا دماغه.`,
 when:`إعلان لمنتج بيتباع، أو محتوى بيحل مشكلة معروفة.`,
 steps:[
@@ -862,7 +844,6 @@ steps:[
 example:`"غالي؟ لو حسبتها، بتدفع أكتر في الشهر على حاجات مش بتفرق."`,
 pitfall:`تكتب الاعتراض بشكل سطحي عشان ترد عليه بسرعة. الاعتراض لازم يبان حقيقي.`},
 {id:'hook-curiosity',cat:'hooks',title:'خطاف الفضول (المعلومة المخبّية)',
-tags:['خطاف','فضول'],
 what:`توعد بمعلومة أو سر، من غير ما تفصح عنه في الأول.`,
 when:`محتوى تعليمي، أو قصة فيها كشف.`,
 steps:[
@@ -874,7 +855,6 @@ steps:[
 example:`"فيه حاجة بيعملها كل كاتب إعلانات شاطر، ومحدش بيعلمها في الكورسات."`,
 pitfall:`تستخدم الفضول في كل فيديو، فالناس بتحس بالتكرار. نوّع.`},
 {id:'hook-challenge',cat:'hooks',title:'خطاف التحدي',
-tags:['خطاف','تحدي'],
 what:`تحدي بوقت أو بشرط: "جرّب ده ٣ أيام"، "اكتب سطر واحد قبل ما تكمل".`,
 when:`محتوى عملي، أو تحدي مجتمعي، أو بداية سلسلة.`,
 steps:[
@@ -886,7 +866,6 @@ steps:[
 example:`"اكتب أول سطر من أي حاجة النهاردة، وبعدها اقفل الموبايل ١٠ دقايق. جرّبها ٣ أيام وقوللي."`,
 pitfall:`تحدي مستحيل عشان يبان قوي. التحدي اللي محدش يقدر يعمله مبيجيبش تفاعل.`},
 {id:'hook-beforeafter',cat:'hooks',title:'خطاف قبل/بعد',
-tags:['خطاف','بصري'],
 what:`تفتح بلقطة "بعد" المثيرة، وبعدها توري "قبل". الفرق هو اللي بيشد.`,
 when:`إعلان، محتوى تحوّل، أو نتيجة بصرية.`,
 steps:[
@@ -898,7 +877,6 @@ steps:[
 example:`(لقطة) مكتب فاضي ومرتّب — "ده مكتبي بعد أسبوعين." (لقطة) نفس المكتب مليان ورق — "وده كان قبل."`,
 pitfall:`تخلي "بعد" غير واقعية، فالناس متصدقش.`},
 {id:'hook-mistake',cat:'hooks',title:'خطاف الخطأ الشائع',
-tags:['خطاف','تعليمي'],
 what:`تبدأ بالخطأ اللي معظم الناس بيعملوه، فبيحس إنه اتكشف.`,
 when:`محتوى تعليمي، محتوى تصحيح مفاهيم، أو محتوى بيبيع حل.`,
 steps:[
@@ -910,7 +888,6 @@ steps:[
 example:`"أكبر خطأ في الكابشن إنك بتشرح المنتج بدل ما تقول العميل هيكسب إيه."`,
 pitfall:`تكدّب أخطاء مش حقيقية عشان تجذب الانتباه.`},
 {id:'hook-callout',cat:'hooks',title:'خطاف النداء المحدد',
-tags:['خطاف','جمهور'],
 what:`تسمّي جمهور بعينه، فالناس التانية تعدّي والناس المستهدفة تتوقف.`,
 when:`محتوى موجه لمجموعة معينة: أمهات، طلبة، أصحاب متاجر، مصورين.`,
 steps:[
@@ -922,7 +899,6 @@ steps:[
 example:`"لو إنت بتصوّر بالموبايل وبتنشر كل يوم… الفيديو ده هيوفرلك ساعة."`,
 pitfall:`تسمّي جمهور واسع جداً ("لو إنت شخص طموح")، فالنداء بيضيع.`},
 {id:'hook-quote',cat:'hooks',title:'خطاف الاقتباس من الناس',
-tags:['خطاف','كلام الناس'],
 what:`تبدأ بجملة قالها عميل أو حد من الجمهور، بصوته هو.`,
 when:`عندك تعليقات، رسايل، أو مراجعات حقيقية.`,
 steps:[
@@ -934,7 +910,6 @@ steps:[
 example:`"«جربت كل حاجة ومفيش فايدة» — الجملة دي جاتلي ١٤ مرة الشهر ده."`,
 pitfall:`تألّف اقتباس. لو الحاجة مش حقيقية، اسندها لنفسك.`},
 {id:'hook-list',cat:'hooks',title:'خطاف القائمة',
-tags:['خطاف','قائمة'],
 what:`توعد بعدد محدد من الحاجات، فالجمهور بيعرف إيه اللي مستنيه وبيكمّل.`,
 when:`محتوى تعليمي سريع، أو فيديو نصايح.`,
 steps:[
@@ -946,7 +921,6 @@ steps:[
 example:`"٥ حاجات بتخلي أول سطر بتاعك يوقف التمرير."`,
 pitfall:`توعد بـ٥ وتدّي ٣. عدم الوفاء بالوعد بيقلل الثقة.`},
 {id:'hook-visual',cat:'hooks',title:'الخطاف البصري',
-tags:['خطاف','فيديو'],
 what:`أول لقطة بتحصل فيها حاجة غريبة أو حركة، قبل أي كلام. الصورة بتوقف الإصبع قبل الأذن.`,
 when:`تيك توك، ريلز، إعلان فيديو.`,
 steps:[
@@ -961,7 +935,6 @@ pitfall:`تبدأ بلوجو أو إنترو. ٢ ثواني لوجو = خسار�
 LIB.push(
 /* ================= النبرة والصوت ================= */
 {id:'tone-choice',cat:'voice',title:'اختيار النبرة قبل الكتابة',
-tags:['نبرة','تخطيط'],
 what:`النبرة هي موقفك من الموضوع والجمهور. بتتحدد من: مين بيكلم مين، وإيه اللي محتاجه دلوقتي.`,
 when:`قبل أول سطر في أي نص: إعلان، فيديو، صفحة، رسالة.`,
 steps:[
@@ -973,7 +946,6 @@ steps:[
 example:`جمهور أمهات مشغولة + علاقة "صاحبة بتفهم" = نبرة ودودة ومباشرة، من غير مبالغة ولا تحذير.`,
 pitfall:`تكتب بنبرة مختلفة في كل فقرة، فالنص بيبان مجمّع من مصادر.`},
 {id:'tone-three',cat:'voice',title:'النبرات الثلاث الأساسية',
-tags:['نبرة','أساسي'],
 what:`رسمي (مؤسسي)، ودود (قريب)، وفكاهي (خفيف). كل واحدة ليها قواعد كلمات وجمل.`,
 when:`لما تحس إن النص "مش واضح هويته" أو بيلخبط الجمهور.`,
 steps:[
@@ -988,7 +960,6 @@ example:`نفس الفكرة بثلاث نبرات:
 فكاهي: "إعلانك بيصرخ في وش الناس، فمحدش بيرد عليه."`,
 pitfall:`تخلط الفكاهي مع موضوع حساس (فلوس، صحة، فقد).`},
 {id:'tone-authority',cat:'voice',title:'نبرة الثقة بدون تفخيم',
-tags:['نبرة','ثقة'],
 what:`الثقة بتيجي من التفاصيل والأرقام والتجربة، مش من كلمات كبيرة.`,
 when:`صفحة بيع، محتوى خبير، أو عرض خدمة.`,
 steps:[
@@ -1000,7 +971,6 @@ steps:[
 example:`"أكتب إعلانات لمتاجر صغيرة. مش بعمل تصاميم، ومش بوعد بمبيعات في يوم."`,
 pitfall:`المبالغة ("نغيّر حياتك") بتقلل المصداقية عند الجمهور الواعي.`},
 {id:'tone-colloquial',cat:'voice',title:'عامية ولا فصحى؟',
-tags:['نبرة','مصر','لغة'],
 what:`الفصحى بتنفع للمحتوى المرجعي والرسمي، والعامية بتنفع للمحتوى القريب والإعلان. الأهم إنك تختار وتلتزم.`,
 when:`قبل كتابة أي محتوى موجه لجمهور مصري.`,
 steps:[
@@ -1013,7 +983,6 @@ example:`فصحى: "اختر عنواناً يوضح الفائدة."
 عامية: "اختار عنوان يقول فايدته في وشه."`,
 pitfall:`تخلط الفصحى والعامية في نفس الجملة ("لقد جربت الحل ده") فبيبان مصطنع.`},
 {id:'tone-consistency',cat:'voice',title:'الاتساق الصوتي',
-tags:['نبرة','اتساق'],
 what:`الصوت الواحد عبر المنشورات بيميّزك. بيتحدد بـ: طول الجملة، الكلمات المتكررة، طريقة الافتتاح، وطريقة الإغلاق.`,
 when:`لما تفتح حساب أو صفحة جديدة، أو تحس إن محتواك "مش عارف هويته".`,
 steps:[
@@ -1028,7 +997,6 @@ pitfall:`تغيير الصوت حسب الترند، فبتفقد اللي بي�
 LIB.push(
 /* ================= اللغة المجازية ================= */
 {id:'simile',cat:'language',title:'التشبيه',
-tags:['مجاز','تشبيه'],
 what:`مقارنة بين حاجتين بأداة: زي، كأن، مثل. بتقرّب المعنى وتخلي الوصف محسوس.`,
 when:`لما تحس إن الوصف جاف أو مجرد، أو عايز توضّح إحساس صعب.`,
 steps:[
@@ -1040,7 +1008,6 @@ steps:[
 example:`"الانتظار كان تقيل زي شنطة مية على كتف واحد." / "صوته كان ناعم زي قماش مغسول كتير."`,
 pitfall:`تشبيه مبتذل ("زي القمر"، "زي الأسد"). استخدم صور من عالم الجمهور نفسه.`},
 {id:'metaphor',cat:'language',title:'الاستعارة',
-tags:['مجاز','استعارة'],
 what:`تقول إن حاجة هي حاجة تانية من غير أداة مقارنة. أقوى من التشبيه، وبتدخل القارئ جوه الصورة على طول.`,
 when:`عايز جملة تفضل في الدماغ، أو تفتح نص أو عنوان.`,
 steps:[
@@ -1052,7 +1019,6 @@ steps:[
 example:`"الموبايل بقى بابه الوحيد للدنيا." / "كلامه كان سكينة بتقطع الهوا."`,
 pitfall:`تخلط صورتين في جملة ("بحر من الحديد")، فالمعنى بيتهد.`},
 {id:'metonymy',cat:'language',title:'الكناية',
-tags:['مجاز','كناية'],
 what:`تقول الشيء بصفة أو جزء منه، مش باسمه. بيدي لمسة أدبية وكثافة للمعنى.`,
 when:`كتابة سردية، عناوين، أو محتوى عايز إحساس فكري.`,
 steps:[
@@ -1064,7 +1030,6 @@ steps:[
 example:`"القرية كلها عارفة إن الشغلانة دي إيد أبوه." / "الحبر اللي على ورق الشركة مش بيمسح."`,
 pitfall:`تستخدم كناية غير واضحة، فالقارئ بيحس إنك بتتكلم بالطلاسم.`},
 {id:'personification',cat:'language',title:'التجسيد',
-tags:['مجاز','تجسيد'],
 what:`بتدي لجماد أو فكرة صفات إنسانية: بتخاف، بتستنى، بتحكي.`,
 when:`كتابة سردية، إعلان عاطفي، أو محتوى بيوصّل إحساس.`,
 steps:[
@@ -1076,7 +1041,6 @@ steps:[
 example:`"الفلوس مش بتنام، وبتسمع كل حاجة." / "البيت كان مستني حد يفتح الباب."`,
 pitfall:`تجسيد زيادة في نص إعلاني، فبيطلع شِعري ومش بيبيع.`},
 {id:'hyperbole',cat:'language',title:'المبالغة',
-tags:['مجاز','مبالغة'],
 what:`تضخيم متعمد للوصول لإحساس، مش لكذب. بتشتغل لما الجمهور يعرف إنها مبالغة.`,
 when:`محتوى فكاهي، إعلان فيه ثقة، أو عنوان جسور.`,
 steps:[
@@ -1088,7 +1052,6 @@ steps:[
 example:`"ممكن أقعد أشرحلك الموضوع ده ١٠٠ سنة." / "الطابور كان بيوصل لكفر الشيخ."`,
 pitfall:`مبالغة في فوائد منتج ("هيغيّر حياتك في يوم") = ادعاء كاذب.`},
 {id:'sound-devices',cat:'language',title:'الجناس والسجع (بحرص)',
-tags:['مجاز','إيقاع'],
 what:`تشابه أصوات في آخر الجمل أو وسطها، بيدي إيقاع وحفظ. في العربية قوية جداً، وخطرها إنها تبقى تكلف.`,
 when:`عناوين، شعارات، أو جملة ختامية. مش في الشرح الطويل.`,
 steps:[
@@ -1100,7 +1063,6 @@ steps:[
 example:`"اكتب مرة، واقراها مرة، وعدّلها مرة." / "الكلام بيفتح أبواب، والصمت بيسيبها مقفولة."`,
 pitfall:`السجع بيخلي الجملة مصطنعة، وخصوصاً في الإعلان.`},
 {id:'sensory',cat:'language',title:'الكتابة بالحواس',
-tags:['مجاز','حواس'],
 what:`تفاصيل محسوسة (صوت، ريحة، ملمس، طعم) بدل وصف مجرد. بتخلي القارئ يعيش المشهد.`,
 when:`سرد، إعلان منتج، أو أي نص محتاج إحساس.`,
 steps:[
@@ -1115,7 +1077,6 @@ pitfall:`توصف كل الحواس في كل مشهد، فالنص بيتقل.`
 LIB.push(
 /* ================= الإيقاع ================= */
 {id:'sentence-length',cat:'pacing',title:'طول الجملة كأداة',
-tags:['إيقاع','جملة'],
 what:`جمل قصيرة = سرعة وتوتر. جمل طويلة = تفكير وهدوء. التنويع بينهم هو الإيقاع.`,
 when:`أي نص، وخصوصاً السرد والإعلان.`,
 steps:[
@@ -1127,7 +1088,6 @@ steps:[
 example:`"كان بيمشي بسرعة. الشارع فاضي. الموبايل بيرن تاني. وفجأة… سكت كل حاجة."`,
 pitfall:`كل الجمل بنفس الطول، فالنص بيبقى ممل حتى لو معناه حلو.`},
 {id:'scene-cuts',cat:'pacing',title:'قطع المشهد',
-tags:['إيقاع','مونتاج'],
 what:`تنقّل بين مشاهد أو أفكار بسرعة، وبتخلّي الجمهور يكمّل الناقص في دماغه.`,
 when:`سكريبت، محتوى قصير، أو أي نص بيحكي أكتر من حدث.`,
 steps:[
@@ -1139,7 +1099,6 @@ steps:[
 example:`بدل: "صحى، غسل وشه، فطر، وطلع" → "لبس الجزمة وهو بياكل عيش، والباب بيتقفل وراه."`,
 pitfall:`تقطع كل حاجة، فيبقى النص مفكك ومحدش فاهم إيه اللي بيحصل.`},
 {id:'compression',cat:'pacing',title:'التكثيف والحذف',
-tags:['إيقاع','تحرير'],
 what:`كل كلمة مالهاش وظيفة بتقلل سرعة النص. الحذف مش خسارة، هو توضيح.`,
 when:`المراجعة الثانية لأي نص، وخصوصاً الإعلان والفيديو.`,
 steps:[
@@ -1152,7 +1111,6 @@ example:`قبل: "أنا شخصياً بحب أقول إن أفضل حاجة م�
 بعد: "ابدأ. الباقي بيتظبط."`,
 pitfall:`تحذف كل التفاصيل لحد ما النص يبقى بلا شخصية.`},
 {id:'mobile-paragraphs',cat:'pacing',title:'الفقرة القصيرة للموبايل',
-tags:['إيقاع','موبايل'],
 what:`على الموبايل، الفقرة الطويلة بتبان حيطة. فقرة من سطرين، وسطر فاضي بينهم، بتخلي القراءة سهلة.`,
 when:`أي محتوى بيتقرأ على شاشة صغيرة: كابشن، مقال، رسالة.`,
 steps:[
@@ -1166,7 +1124,6 @@ example:`"أول سطر هو الإعلان الحقيقي.
 لو أول سطر ضعيف، مفيش حد هيقرا الباقي."`,
 pitfall:`تنسخ مقال طويل زي ما هو من Word، فبيطلع حيطة كلام.`},
 {id:'silence',cat:'pacing',title:'الصمت والوقفة',
-tags:['إيقاع','فيديو'],
 what:`السكوت المقصود في الفيديو (نص ثانية) بيدي وزن للجملة اللي بعده. في الكتابة: نقطة، سطر فاضي، أو جملة قصيرة.`,
 when:`سكريبت فيديو، أو لحظة مهمة في نص.`,
 steps:[
@@ -1181,7 +1138,6 @@ pitfall:`وقفات كتير فبيبقى النص بطيء وممل.`}
 LIB.push(
 /* ================= التحرير ================= */
 {id:'edit-checklist',cat:'editing',title:'قايمة التحرير العامة',
-tags:['تحرير','قايمة'],
 what:`سبع أسئلة بتمر بيها على أي نص قبل النشر.`,
 when:`قبل أي نشر، وقبل أي إرسال لعميل.`,
 steps:[
@@ -1196,7 +1152,6 @@ steps:[
 example:`نص إعلاني بعد المراجعة: أول سطر اتغيّر من "منتجنا الجديد" لـ"لو بتخسر عميل كل أسبوع، السبب في أول رسالة بتبعتها."`,
 pitfall:`تراجع النص وأنت مصمم على إنه حلو. سيب النص ساعة وبعدها اقراه.`},
 {id:'edit-dialogue',cat:'editing',title:'تحرير الحوار',
-tags:['تحرير','حوار'],
 what:`الحوار الحقيقي مليان تكرار وكلام ناقص. في النص، الحوار لازم يبان طبيعي بس يكون أقصر وأوضح.`,
 when:`أي مشهد فيه كلام، أو سكريبت تمثيلي.`,
 steps:[
@@ -1209,7 +1164,6 @@ example:`بدل: "مرحبا يا أحمد، إزاي حالك؟ أنا عايز
 → "أحمد. الشغل خلص؟"`,
 pitfall:`تخلي كل الشخصيات بتتكلم بنفس الأسلوب، فمحدش بيفرق مين بيتكلم.`},
 {id:'edit-ad',cat:'editing',title:'تحرير الإعلان',
-tags:['تحرير','إعلان'],
 what:`مراجعة الإعلان بمعايير مختلفة: أول ٣ ثواني، وضوح العرض، ودليل واحد قوي، وطلب واحد.`,
 when:`قبل نشر أي إعلان، وقبل صرف أي ميزانية.`,
 steps:[
@@ -1223,7 +1177,6 @@ example:`قبل: "منتج عالي الجودة بسعر مناسب للجمي�
 بعد: "بينضف في ٣ دقايق، وبيقعّل ٣ أسابيع. ٧٥ جنيه."`,
 pitfall:`تحط كل المميزات في الإعلان. الإعلان بيبيع فكرة واحدة.`},
 {id:'read-aloud',cat:'editing',title:'القراءة بصوت عالي واختبار ٣ ثواني',
-tags:['تحرير','اختبار'],
 what:`أسرع اختبار لجودة النص: اقراه بصوت عالي، وبعدها اختبر أول ٣ ثواني على حد تاني.`,
 when:`قبل النشر النهائي، وخصوصاً الفيديو والإعلان.`,
 steps:[
@@ -1238,7 +1191,6 @@ pitfall:`تختبر النص على نفسك بس. أنت عارف النص، ف
 LIB.push(
 /* ================= أخطاء شائعة ================= */
 {id:'mist-explain',cat:'mistakes',title:'الشرح بدل الإظهار',
-tags:['خطأ','سرد'],
 what:`إنك تقول للقارئ إن الشخصية حزينة، بدل ما توريه مشهد بيخليه يحس بده.`,
 when:`أي نص سردي أو إعلاني بيعتمد على الإحساس.`,
 steps:[
@@ -1250,7 +1202,6 @@ steps:[
 example:`بدل "كان متوتر" → "فتح الرسالة، قفلها، فتحها تاني، ومسح الشاشة بإيده."`,
 pitfall:`تحذف كل الشرح لحد ما المشهد يبقى غامض. التوازن: مشهد واضح + إحساس متبني.`},
 {id:'mist-weak-hook',cat:'mistakes',title:'خطاف ضعيف أو متأخر',
-tags:['خطأ','خطاف'],
 what:`تبدأ بمقدمة، ترحيب، أو تعريف، فبتخسر الجمهور قبل ما توصل للفكرة.`,
 when:`تيك توك، ريلز، إعلان، أو أول سطر في بوست.`,
 steps:[
@@ -1263,7 +1214,6 @@ example:`قبل: "أهلاً بيكم يا جماعة، النهاردة هنت�
 بعد: "٩٠٪ من الناس بتقرا أول سطر وبس. السبب؟"`,
 pitfall:`تحوّل كل الفيديو لخطافات، فمفيش محتوى حقيقي بعد الإثارة.`},
 {id:'mist-filler',cat:'mistakes',title:'الحشو والكلام الزيادة',
-tags:['خطأ','تحرير'],
 what:`كلمات بتاخد مساحة من غير ما تضيف معنى: "في الحقيقة"، "بشكل عام"، "جداً"، "كثيراً".`,
 when:`مراجعة أي نص، خصوصاً اللي بيتقرأ على الموبايل.`,
 steps:[
@@ -1276,7 +1226,6 @@ example:`قبل: "المنتج ده في الحقيقة من أفضل المنت
 بعد: "جربته ٣ أسابيع. الفرق في الأسبوع التاني."`,
 pitfall:`تحذف كلمات بتدي نبرة (زي "بصراحة")، فيبقى النص جاف.`},
 {id:'mist-cliche',cat:'mistakes',title:'الكليشيهات',
-tags:['خطأ','لغة'],
 what:`جمل سمعتها ألف مرة: "في عالم سريع"، "رحلة النجاح"، "لا يفوتك"، "حصرياً". بتخلي النص بلا هوية.`,
 when:`أي نص، وخصوصاً العناوين والإعلانات.`,
 steps:[
@@ -1288,7 +1237,6 @@ steps:[
 example:`"لا يفوتك العرض" → "السعر بيرجع ٢٥٠ جنيه يوم الخميس."`,
 pitfall:`تبديل كليشيه بكليشيه تاني بكلمات مختلفة.`},
 {id:'mist-audience',cat:'mistakes',title:'مخاطبة الجميع',
-tags:['خطأ','جمهور'],
 what:`لما النص يكلم "كل الناس"، محدش بيحس إنه معنِي بيه. التحديد بيشد.`,
 when:`إعلان، صفحة بيع، أو محتوى جديد.`,
 steps:[
@@ -1300,7 +1248,6 @@ steps:[
 example:`بدل "لكل من يريد تحسين حياته" → "لو بتصحى متأخر وبتوصل شغلك مش متوضّي، ده ليك."`,
 pitfall:`تضيّق لدرجة إن الجمهور يبقى ٥ أشخاص. الضيق المفيد هو اللي بيصف مشكلة مش نوع شخص.`},
 {id:'mist-no-proof',cat:'mistakes',title:'وعود بلا دليل',
-tags:['خطأ','ثقة'],
 what:`"الأفضل"، "الأسرع"، "مضمون" من غير رقم أو تجربة أو ضمان.`,
 when:`إعلان، صفحة منتج، أو محتوى بيع.`,
 steps:[
@@ -1312,7 +1259,6 @@ steps:[
 example:`بدل "أسرع توصيل في مصر" → "التوصيل للقاهرة والجيزة في ٢٤ ساعة، وباقي المحافظات ٣ أيام."`,
 pitfall:`تستخدم رقم من غير مصدر، فبيبقى نفس المشكلة.`},
 {id:'mist-exaggeration',cat:'mistakes',title:'مبالغة تفقد المصداقية',
-tags:['خطأ','مصداقية'],
 what:`وعود كبيرة بلا حدود ("هيغيّر حياتك"، "مضمون ١٠٠٪") بتخلي الجمهور يشك في كل حاجة تانية.`,
 when:`إعلان منتج، محتوى بيع، أو وعد خدمة.`,
 steps:[
@@ -1324,7 +1270,6 @@ steps:[
 example:`بدل "هتخس ١٠ كيلو في أسبوع" → "مع الالتزام، متوسط النزول في أول شهر ٢–٣ كيلو."`,
 pitfall:`تخاف تحط حدود، فبتبالغ أكتر وتفقد الثقة.`},
 {id:'mist-unnatural-dialogue',cat:'mistakes',title:'حوار غير طبيعي',
-tags:['خطأ','حوار'],
 what:`شخصيات بتتكلم بلغة مقالات، أو بتشرح معلومات لبعضها عشان الجمهور يسمعها.`,
 when:`أي مشهد تمثيلي أو سكريبت فيه كلام.`,
 steps:[
@@ -1337,7 +1282,6 @@ example:`بدل: "كما تعلم يا أحمد، الشركة تأسست عام
 → "أحمد، إحنا هنا من ٢٠١٥، والملف ده مش أول مرة يعدي عليك."`,
 pitfall:`تخلي الحوار واقعي لدرجة الرغي، فالنص بيبطأ.`},
 {id:'mist-info-dump',cat:'mistakes',title:'حشو معلومات في الإعلان',
-tags:['خطأ','إعلان'],
 what:`تحط كل المواصفات والشروط في إعلان واحد، فالعميل بيته من كتر المعلومات.`,
 when:`إعلان منتج فيه تفاصيل كتير.`,
 steps:[
@@ -1349,7 +1293,6 @@ steps:[
 example:`إعلان صابون: فكرة واحدة بس ("نضارة من أول استخدام") + صورة + سعر + طلب. باقي التفاصيل في الصفحة.`,
 pitfall:`تخاف تحذف معلومة، فالعميل بيحذف الإعلان كله.`},
 {id:'mist-no-cta',cat:'mistakes',title:'نهاية بلا طلب',
-tags:['خطأ','CTA'],
 what:`النص بيخلص من غير ما تقول للقارئ يعمل إيه، فبيخرج من غير فعل.`,
 when:`أي محتوى، حتى اللي مش بيبيع.`,
 steps:[
@@ -1361,7 +1304,6 @@ steps:[
 example:`"لو ده فادك، ابعتلي أول سطر هتكتبه النهاردة."`,
 pitfall:`تطلب ٤ أفعال، فمحدش بيعمل حاجة.`},
 {id:'mist-copying',cat:'mistakes',title:'نسخ أسلوب حد حرفياً',
-tags:['خطأ','هوية'],
 what:`تاخد جمل وطريقة حد تاني، فبيبان النص مسروق ومش ليه شخصية.`,
 when:`لما تلاقي محتوى ناجح وعايز تعمل زيه.`,
 steps:[
@@ -1373,7 +1315,6 @@ steps:[
 example:`بدل ما تنسخ "٣ حاجات هتغير حياتك"، استخدم نفس التقنية (قائمة + وعد) بموضوعك وجمهورك.`,
 pitfall:`تنسخ لدرجة إن الجمهور يعرف مصدرك، فبيتابعه هو مش إنت.`},
 {id:'mist-grammar',cat:'mistakes',title:'أخطاء الإملاء والترقيم',
-tags:['خطأ','لغة'],
 what:`همزات، تاء مربوطة، وعلامات ترقيم بتضيع المعنى، وبتخلي النص يبان مستعجل.`,
 when:`قبل النشر، خصوصاً في النصوص الطويلة والإعلانات المدفوعة.`,
 steps:[
@@ -1389,7 +1330,6 @@ pitfall:`تعتمد على المصحح التلقائي، وهو مش بيفه�
 LIB.push(
 /* ================= نماذج كاملة ================= */
 {id:'ex-soap-ad',cat:'examples',title:'نموذج: إعلان صابون كامل',
-tags:['نموذج','إعلان','منتج'],
 what:`إعلان مكتوب بالكامل على فريمورك PAS مع دليل وطلب، جاهز للنسخ والتعديل على أي منتج.`,
 when:`عندك منتج بسيط وعايز إعلان مكتوب يشتغل على سوشيال أو واتساب.`,
 steps:[
@@ -1406,7 +1346,6 @@ example:`لو بشرتك بتبقى دهنية بعد ساعتين من الغس
 ابعت كلمة "لافندر" على الواتساب، وأنا أبعتهولك الصور والمقاسات.`,
 pitfall:`تنسخ النص كلمة بكلمة لمنتج مختلف. النتيجة والرقم لازم يكونوا حقيقيين.`},
 {id:'ex-tiktok-script',cat:'examples',title:'نموذج: سكريبت تيك توك ٣٠ ثانية',
-tags:['نموذج','تيك توك','سكريبت'],
 what:`سكريبت كامل بالتوقيت، مع اللقطات والكلام على الشاشة.`,
 when:`عايز تصوّر فيديو تعليمي قصير النهاردة.`,
 steps:[
@@ -1424,7 +1363,6 @@ example:`٠–٢ ث | لقطة قريبة للوش | كلام: "أول سطر ه
 نص على الشاشة في آخر ٣ ثواني: اكتب سطر`,
 pitfall:`تقرا السكريبت بسرعة عشان تلحق الـ٣٠ ثانية، فالكلام بيبقى غير مفهوم.`},
 {id:'ex-short-scene',cat:'examples',title:'نموذج: مشهد دراما قصيرة',
-tags:['نموذج','دراما','مشهد'],
 what:`مشهد كامل بصيغة سكريبت: ترويسة، حركة، حوار، وتحوّل صغير في الآخر.`,
 when:`بتبدأ تكتب مسلسل رأسي أو فيلم قصير، أو عايز تفهم شكل السكريبت.`,
 steps:[
@@ -1452,7 +1390,6 @@ example:`د/خ — مطبخ صغير — ليل
 سيد بياخد المفتاح. بيطلع. الباب بيتقفل بهدوء. منى بتفتح الحنفية تاني.`,
 pitfall:`تكتب المشهد كله كلام. الحركة والصمت بيقولوا أكتر من الحوار.`},
 {id:'ex-youtube-pack',cat:'examples',title:'نموذج: عنوان ووصف يوتيوب',
-tags:['نموذج','يوتيوب'],
 what:`باقة كاملة لفيديو: عنوان، وصف، وثلاث عناوين بديلة للاختبار.`,
 when:`بترفع فيديو يوتيوب وعايز عنوان ووصف يشتغلوا مع بعض.`,
 steps:[
@@ -1476,7 +1413,6 @@ example:`العنوان: إزاي تكتب أول سطر يوقف التمرير
 ٧:٠٠ الغلطة اللي بتقتل الخطاف`,
 pitfall:`تحط كل الكلمات المفتاحية في الوصف فيبقى غير مقروء. الوصف للناس الأول.`},
 {id:'ex-whatsapp-followup',cat:'examples',title:'نموذج: رسالة واتساب ورد متابعة',
-tags:['نموذج','واتساب','بيع'],
 what:`رسالة أولى قصيرة، ورد متابعة بعد ٢٤ ساعة من غير ضغط.`,
 when:`عميل سأل ومشتراش، أو بتبدأ محادثة بيع على واتساب.`,
 steps:[
@@ -1495,7 +1431,6 @@ example:`الرسالة الأولى:
 لو محتاج صور أو مقاسات قبل ما تقرر، قوللي وأنا أبعتها.`,
 pitfall:`تعمل متابعة كل يوم، فالعميل بيحس بالضغط ويحظرك.`},
 {id:'ex-kishotenketsu-story',cat:'examples',title:'نموذج: قصة ٦٠ ثانية بكيشو-تين-كيتسو',
-tags:['نموذج','قصة','ريلز'],
 what:`قصة قصيرة من غير صراع، بزاوية بتتقلب في النهاية.`,
 when:`محتوى تأملي، ستوري، أو ريلز هادي.`,
 steps:[
@@ -1515,7 +1450,6 @@ pitfall:`تحاول تحط صراع وشرير، فالبنية بتتكسر. ا
 LIB.push(
 /* ================= العناوين ================= */
 {id:'hl-howto',cat:'headlines',title:'كيف + نتيجة + بدون عقبة',
-tags:['عنوان','قالب'],
 what:`قالب العنوان الأكثر استخداماً: "إزاي تعمل X من غير Y". بيوعد بنتيجة واضحة وبيشيل الخوف اللي بيمنع القارئ.`,
 when:`محتوى تعليمي، فيديو يوتيوب، مقال، أو كاروسيل.`,
 steps:[
@@ -1527,7 +1461,6 @@ steps:[
 example:`"إزاي تكتب إعلان بيبيع من غير ما تحس إنك بتتوسل."`,
 pitfall:`كلمة "من غير" تكون غير حقيقية. لو مش ممكن، العنوان بيبقى نصب.`},
 {id:'hl-number',cat:'headlines',title:'رقم + مدة + نتيجة',
-tags:['عنوان','رقم'],
 what:`عنوان فيه رقم ومدة، بيخلي النتيجة قابلة للقياس، فالقارئ بيعرف هو هياخد إيه في قد إيه.`,
 when:`قوايم، تحديات، خطط، أو محتوى بيوعد بسرعة.`,
 steps:[
@@ -1539,7 +1472,6 @@ steps:[
 example:`"٥ تعديلات في ١٠ دقايق بتخلي الكابشن بتاعك يتحوّل لطلبات."`,
 pitfall:`"٥٠ نصيحة" بتخلي القارئ يهرب. أقل رقم بيشتغل أحسن.`},
 {id:'hl-mistake',cat:'headlines',title:'الخطأ اللي + الخسارة',
-tags:['عنوان','خوف'],
 what:`عنوان بيركّز على خطأ بيكلّف القارئ حاجة، فبيحس إنه لازم يقرا عشان يوقف الخسارة.`,
 when:`محتوى تصحيحي، أو إعلان لحل مشكلة.`,
 steps:[
@@ -1551,7 +1483,6 @@ steps:[
 example:`"الخطأ اللي بيخلي إعلانك ياخد مشاهدات ومفيش مبيعات."`,
 pitfall:`تكدّب الخسارة لتخويف الناس. الخوف من غير حل بيطرد الجمهور.`},
 {id:'hl-reasons',cat:'headlines',title:'X أسباب + نتيجة',
-tags:['عنوان','قائمة'],
 what:`عنوان بيوعد بسبب واضح لنتيجة يعرفها الجمهور، فبيخلي القارئ يقيس فهمه.`,
 when:`تحليل، محتوى تفسيري، أو فيديو رأي.`,
 steps:[
@@ -1563,7 +1494,6 @@ steps:[
 example:`"٣ أسباب بتخلي الفيديو بتاعك يتشاف وميتنشرش."`,
 pitfall:`تكتب أسباب متداخلة، فيبان العنوان أطول من المحتوى.`},
 {id:'hl-beforeafter',cat:'headlines',title:'من … إلى …',
-tags:['عنوان','تحوّل'],
 what:`عنوان بيوري المسافة بين حالتين، فالتحوّل نفسه هو الوعد.`,
 when:`قصص تحوّل، شهادات، أو محتوى نتائج.`,
 steps:[
@@ -1575,7 +1505,6 @@ steps:[
 example:`"من ٣ مشاهدات في الفيديو إلى ٤٠ ألف — الفرق كان في أول ثانيتين."`,
 pitfall:`الحالة الجديدة مبالغ فيها ("من صفر لصاحب إمبراطورية").`},
 {id:'hl-question',cat:'headlines',title:'هل …؟ — عنوان سؤالي',
-tags:['عنوان','سؤال'],
 what:`سؤال بيخلي القارئ يجاوب في دماغه، فبيتحرك عشان يتأكد من الإجابة.`,
 when:`محتوى رأي، مقارنة، أو محتوى بيصحح معلومة.`,
 steps:[
@@ -1587,7 +1516,6 @@ steps:[
 example:`"هل الكتابة بالعامية بتقلل فرص البيع؟"`,
 pitfall:`سؤال إجابته واضحة جداً ("هل عايز تنجح؟") فمفيش داعي يقرا.`},
 {id:'hl-method',cat:'headlines',title:'الطريقة اللي …',
-tags:['عنوان','منهج'],
 what:`عنوان بيوعد بطريقة أو نظام، مش بنصيحة.`,
 when:`محتوى بيشرح نظام أو فريمورك، أو إعلان لكورس.`,
 steps:[
@@ -1599,7 +1527,6 @@ steps:[
 example:`"الطريقة اللي بيستخدمها كتّاب الإعلانات عشان يكتبوا ١٠ عناوين في ١٠ دقايق."`,
 pitfall:`"الطريقة" من غير تفاصيل بتبقى عنوان فاضي.`},
 {id:'hl-stopstart',cat:'headlines',title:'بطّل … وابدأ …',
-tags:['عنوان','تغيير'],
 what:`عنوان بيطلب تغيير سلوك، وبيوعد ببديل فوري.`,
 when:`محتوى نصيحة، أو محتوى بيغيّر عادة.`,
 steps:[
@@ -1611,7 +1538,6 @@ steps:[
 example:`"بطّل تكتب مقدمة. ابدأ بالنتيجة."`,
 pitfall:`تبدأ بأمر مباشر قوي من غير سياق، فبيبان عدواني.`},
 {id:'hl-guide',cat:'headlines',title:'دليل … في …',
-tags:['عنوان','مرجع'],
 what:`عنوان بيوعد بمرجع كامل ووقت قصير للوصول للمعلومة.`,
 when:`مقال طويل، دليل، أو محتوى مرجعي هيتحفظ.`,
 steps:[
@@ -1623,7 +1549,6 @@ steps:[
 example:`"دليل الخطافات في ٧ دقايق — لكل منصة."`,
 pitfall:`تسمّي أي بوست "دليل". الاسم بيوعد بعمق.`},
 {id:'hl-whatif',cat:'headlines',title:'ماذا لو …',
-tags:['عنوان','احتمال'],
 what:`عنوان بيفتح احتمال، فبيخلي القارئ يتخيل نتيجة.`,
 when:`محتوى أفكار، محتوى استراتيجي، أو محتوى بيقلب افتراض.`,
 steps:[
@@ -1635,7 +1560,6 @@ steps:[
 example:`"ماذا لو المشكلة مش في المحتوى، بل في أول ٣ ثواني؟"`,
 pitfall:`تستخدمه كسؤال فلسفي من غير إجابة، فبيبقى مضيعة وقت.`},
 {id:'hl-worstbest',cat:'headlines',title:'أفضل/أسوأ … لمين',
-tags:['عنوان','ترتيب'],
 what:`عنوان بيرتّب أو يقارن، فبيريح القارئ من الاختيار.`,
 when:`مقارنات، مراجعات، أو توصيات.`,
 steps:[
@@ -1647,7 +1571,6 @@ steps:[
 example:`"أفضل ٣ تطبيقات كتابة مجانية على الموبايل — ومين فيهم مش هيفيدك."`,
 pitfall:`تكتب "أفضل" من غير معيار، فبيبقى رأي شخصي في شكل حقيقة.`},
 {id:'hl-specific',cat:'headlines',title:'العنوان المحدد بالأرقام والزمن',
-tags:['عنوان','دقة'],
 what:`عنوان بيستبدل الكلام العام بتفاصيل: رقم، وقت، أداة، أو مكان. الدقة بتبني الثقة.`,
 when:`أي عنوان حاسس إنه "عام" ومش بيشد.`,
 steps:[
@@ -1662,7 +1585,6 @@ pitfall:`تكدّس أرقام لحد ما العنوان يبقى تقرير.`}
 LIB.push(
 /* ================= النداء للفعل ================= */
 {id:'cta-direct',cat:'cta',title:'الطلب المباشر',
-tags:['CTA','أساسي'],
 what:`فعل واحد واضح: اطلب، اكتب، دوس، ابعت. من غير لف ودوران.`,
 when:`أي نص بيبيع أو بيطلب تفاعل.`,
 steps:[
@@ -1674,7 +1596,6 @@ steps:[
 example:`"اكتب 'قالب' في التعليقات وأنا أبعتهولك."`,
 pitfall:`تحط ٣ طلبات في نفس النص (اشترك، اعمل لايك، شارك، اشتري) فمحدش بيعمل حاجة.`},
 {id:'cta-reason',cat:'cta',title:'الطلب بسبب فوري',
-tags:['CTA','إلحاح'],
 what:`طلب مربوط بسبب حقيقي: كمية، وقت، أو نتيجة بتيجي بسرعة.`,
 when:`عرض محدود، أو لما العميل متردد.`,
 steps:[
@@ -1686,7 +1607,6 @@ steps:[
 example:`"السعر ده لحد الخميس، وبعدها بيرجع ٢٥٠. اطلبه من اللينك دلوقتي."`,
 pitfall:`ندرة مزيفة كل أسبوع، فبتفقد المصداقية بسرعة.`},
 {id:'cta-smallstep',cat:'cta',title:'الخطوة الصغيرة',
-tags:['CTA','تحويل'],
 what:`تطلب أصغر خطوة ممكنة، عشان تكسر مقاومة البداية.`,
 when:`الجمهور بارد، أو المنتج غالي، أو أول تفاعل.`,
 steps:[
@@ -1698,7 +1618,6 @@ steps:[
 example:`"جرّب أول سطر بس. لو عجبك، كمّل."`,
 pitfall:`تطلب الشراء في أول تفاعل مع جمهور جديد.`},
 {id:'cta-exchange',cat:'cta',title:'الطلب بالمقابل',
-tags:['CTA','قيمة'],
 what:`بتقول للعميل هيكسب إيه مقابل الخطوة: قالب، دليل، خصم.`,
 when:`بتجمع إيميلات، متابعين، أو رسايل.`,
 steps:[
@@ -1710,7 +1629,6 @@ steps:[
 example:`"ابعت كلمة 'قوالب' وهتلاقي ٥ قوالب إعلانات جاهزة في رسالة واحدة."`,
 pitfall:`توعد بحاجة وتسيبها للعميل يفتحها لوحده.`},
 {id:'cta-question-close',cat:'cta',title:'إغلاق بسؤال',
-tags:['CTA','حوار'],
 what:`بتقفل النص بسؤال بيخلي القارئ يرد، فالرد بيفتح محادثة.`,
 when:`واتساب، تعليقات، أو رسايل بيع شخصية.`,
 steps:[
@@ -1722,7 +1640,6 @@ steps:[
 example:`"إنت في أنهي مرحلة: لسه بتدوّر على فكرة، ولا بتكتب ومش راضي عن النتيجة؟"`,
 pitfall:`تسأل سؤال فاضي ("إيه رأيك؟") من غير سياق.`},
 {id:'cta-whatsapp',cat:'cta',title:'طلب واتساب',
-tags:['CTA','واتساب','مصر'],
 what:`طلب مصمم لواتساب: العميل يبعت كلمة أو عنوان، وأنت تكمّل.`,
 when:`البيع المباشر في مصر، أو المنتجات اللي بتخلص بالكلام.`,
 steps:[
@@ -1734,7 +1651,6 @@ steps:[
 example:`"ابعت كلمة 'صابونة' على الواتساب، وأنا أبعتهولك الصور والسعر والتوصيل."`,
 pitfall:`تكتب رقمك من غير صيغة دولية، فالعميل من برّه مصر ميعرفش يكلمك.`},
 {id:'cta-choice',cat:'cta',title:'الطلب بالاختيار',
-tags:['CTA','قرار'],
 what:`بتدّي العميل اختيار بين حاجتين بدل قرار "أشتري/مشتريش".`,
 when:`العميل متردد، أو المنتج له نسختين.`,
 steps:[
@@ -1746,7 +1662,6 @@ steps:[
 example:`"عايز الباقة الكاملة ولا الأساسية؟ لو أول مرة، ابدأ بالأساسية."`,
 pitfall:`تخلي الاختيارات ٥، فالعميل بيتجمّد ومبيختارش.`},
 {id:'cta-reciprocity',cat:'cta',title:'طلب بعد خدمة',
-tags:['CTA','ثقة'],
 what:`بتطلب حاجة صغيرة بعد ما تدّي قيمة مجانية، فالناس بتحس إنها بترد جميل.`,
 when:`آخر فيديو تعليمي، بوست مفيد، أو محتوى مجاني.`,
 steps:[
@@ -1757,11 +1672,8 @@ steps:[
 ],
 example:`"لو الفيديو ده وفّرلك وقت، احفظه عندك، وابعتلي الكلمة اللي هتستخدمها في أول سطر."`,
 pitfall:`تطلب متابعة قبل ما تدّي أي حاجة، فالطلب بيبان جشع.`}
-);</script>
-<script>var EN={"three-act":{"title":"Three-act structure","what":"Split the story into setup, escalating conflict, and resolution. The oldest, most reliable shape in storytelling; nearly every film breathes through it even when it hides the seams.","steps":["Act one (about a quarter): show the character in their world, what is missing, then break the normal with an event that starts the conflict.","Act two (half): the character tries, fails, loses more. Every attempt raises the pressure.","The major turn at the middle of act two: something forces a different choice, or takes away what they feared losing.","Act three (a quarter): final confrontation, then resolution that answers the question act one opened.","Test: if you cut a scene and nothing breaks, the scene is extra."],"example":"A young man opens a food cart he inherited from his late father (setup). First week he loses money and gets an eviction notice (break). He takes dirty money to survive and loses his mother’s trust (escalation). He chooses to sell from a small cart beside the restaurant he wanted to be (turn and resolution)."},"hero-journey":{"title":"The hero’s journey","what":"Campbell’s cycle, shaped into twelve stages by Vogler: ordinary world, call, crossing, trials, ordeal, return changed. The spine of most adventure stories.","steps":["Ordinary world: show life before, and what is missing.","Call and refusal: something invites change, and the hero says no. The refusal shows the fear.","Mentor and crossing: a push, then a threshold with no way back.","Tests, allies, enemies: three escalating attempts, each revealing something about the hero.","Ordeal and symbolic death: they face the fear or lose something precious.","Return with the gift: they come home with a new value, and others see the difference."],"example":"A girl afraid of water (ordinary world) faces a drought season (call), her grandmother tells her about an old well (mentor), she goes down and nearly drowns (ordeal), and returns to organise the village around water (return)."},"save-the-cat":{"title":"Save the Cat — the 15 beats","what":"Blake Snyder’s beat sheet: fifteen fixed points that pace escalation from opening image to finale. The working standard in Hollywood.","steps":["Opening image: one shot that shows where and who, before any dialogue.","Theme stated: a glimpse of the world we will live in.","New world: the character enters something different.","Catalyst and debate: one scene that opens the core question, then hesitation.","Break into two and the midpoint: one flips the direction, the other raises the stakes.","All is lost, then the dark night: the last hope goes, and something new is gained.","Finale: the ending proves the character actually changed."],"example":"A 60-second TikTok about quitting late nights: opening image (3 a.m., phone glowing), promise (\"tonight I sleep early\"), break (friends keep him up), all is lost (falls asleep at work), finale (phone in a drawer, awake at dawn)."},"kishotenketsu":{"title":"Kishōtenketsu","what":"A four-step Japanese shape: introduction, development, twist, reconciliation. It needs no conflict and no villain; the change comes from a shift in angle.","steps":["Introduce the situation simply: who, where, what.","Develop it with detail, no conflict.","Turn the angle: a fact or event that changes what came before.","Reconcile: the twist re-reads the opening, and a new meaning appears."],"example":"(Intro) A man waters a small plant every morning. (Development) He measures it, talks to it. (Twist) We learn it grows on his son’s grave. (Reconciliation) The morning is no longer a routine, it is a visit."},"seven-point":{"title":"Seven-point structure","what":"Seven stations that start from the ending: stasis, trigger, three escalating pressures, resolution. It turns \"write and see\" into a plan.","steps":["Write the ending first: where does the character land?","Write the beginning: where do they start?","Name the stasis and the event that breaks it.","Place three pressure points between start and end, each raising what the character pays.","Check direction: every point moves closer to or deliberately further from the ending."],"example":"Ending: a manager quits to open a small business. Beginning: a worn-down employee. Pressure one: a promotion that requires travel. Two: his mother gets sick. Three: the small business lands its first client. Resolution: he turns the promotion down."},"in-medias-res":{"title":"Start in the middle of the action","what":"Open inside a busy moment, then rewind to explain how we got here. The fastest way to win the first three seconds.","steps":["Pick the highest-tension moment in the story.","Open with a sentence that has a verb and movement, not description.","Rewind quickly once attention is yours.","Do not explain everything: leave a question open."],"example":"\"This man paid 50,000 pounds for a cup of tea, and I’m the reason.\" Then rewind."},"snowflake":{"title":"The snowflake method","what":"Expand the idea in layers: one sentence, then a paragraph, then characters, then a one-page summary, until you have a full structure.","steps":["Write the idea in one sentence with no detail.","Expand to a five-sentence paragraph: setup, three complications, ending.","Write a paragraph per main character: what they want, fear, and what blocks them.","Expand each sentence into a scene.","Do not expand one layer before you are happy with the one before it."],"example":"Sentence: \"A girl discovers her father’s whole life was a lie.\" Paragraph: she finds a box, opens it, meets someone, understands, then chooses to stay silent or speak."},"short-arc":{"title":"A story arc in 30–60 seconds","what":"Compress three-act structure into a short script: hook, problem, attempt, turn, landing. Each part gets a second or two.","steps":["0–2s: a hook that breaks expectation, visual or verbal.","2–8s: the problem in plain words, no intro.","8–20s: a failed attempt or fast escalation.","20–45s: the turn, or the information that was hidden.","45–60s: one landing line and one call to action."],"example":"\"First time I tried to sleep before midnight, I failed three times\" (hook) — \"I worked mornings and stayed up until four\" (problem) — \"I tried alarms, coffee, talking to myself\" (attempt) — \"The fix was cutting the internet at nine, not the phone\" (turn) — \"Try it tomorrow and tell me\" (landing)."},"scene-heading":{"title":"Scene heading","what":"The line that opens every scene: interior or exterior, the place, the time. It puts the crew in the same room.","steps":["Write interior or exterior (INT./EXT.).","Name the place precisely: \"SID’S ROOM — NIGHT\".","Give the time: morning, day, night, or continuous.","One line per scene, no description inside it."],"example":"INT. SID’S ROOM — NIGHT\nSid sits on the bed, the phone lighting his face."},"action-lines":{"title":"Action lines","what":"Description of what we can see, in present tense, with clear verbs. We never enter the character’s head.","steps":["Write in present tense: \"he opens the door\", not \"he opened\".","Write what the camera sees, not what the character feels.","Keep it short: two lines is already a lot.","One paragraph equals one shot or one movement."],"example":"He opens the fridge. Nothing inside but a lemon. He closes it quietly and leans on it."},"dialogue-format":{"title":"Dialogue format","what":"The conventions for the speaker’s name, the line beneath it, and a parenthetical when truly needed. Clarity beats decoration.","steps":["Put the speaker’s name on its own line, capitalised or styled.","Put the line beneath, without quotation marks.","Use a small parenthetical only when the line would be misread.","Keep each dialogue block short: two or three sentences."],"example":"SID\n(quietly)\nI’m not leaving the house.\n\nMONA\nYou’re not leaving. You’re running."},"beat-sheet":{"title":"Beat sheet","what":"A table of beats: the beat, its job, and what happens. The map you write before any script.","steps":["Column one: number and name of the beat.","Column two: its function (reveal, escalate, turn).","Column three: one line about what happens.","Review: two beats with the same function? Cut one."],"example":"3 | Escalate | The client rejects the second offer\n4 | Reveal | We learn the partner made the call"},"shot-list":{"title":"Shot list","what":"For each scene: the shot, its size (close, medium, wide), camera movement, and what must be visible. It saves hours on set.","steps":["Break the scene into script lines.","For each line ask: what must be seen? That is a shot.","Set the size: close for emotion, medium for dialogue, wide for place.","Add one detail shot per scene (hands, eyes, an object on the table)."],"example":"Shot 1: wide — the empty street.\nShot 2: medium — Sid at the door.\nShot 3: close — his hand shaking as he knocks."},"tiktok-script":{"title":"30-second TikTok script","what":"A short script built on hook, promise, content, proof, one ask, written in short lines that can be spoken fast.","steps":["Line one: a hook in seven words or fewer.","Line two: a clear promise (\"I’ll show you how...\").","Three to five points, one sentence each, no preamble.","One proof line: a number, a result, an example.","One closing ask: comment, follow, or link."],"example":"\"Three words got my client to accept the price\" (hook) — \"Here is how to use them on any offer\" (promise) — \"One: say the price, then stop talking\" — \"Two: tie it to a result, not a product\" — \"Three: leave one decision\" — \"Tried six times, worked five\" (proof) — \"Comment PRICE and I’ll send the list\" (ask)."},"youtube-structure":{"title":"Long-form YouTube structure","what":"An order that keeps viewers through 8–15 minutes: hook, promise, map, chapters, proof, close.","steps":["0–15s: hook and payoff promise, no welcome.","15–45s: the map: what is coming and why it matters.","Three to five chapters, each with an example or a story.","Every 90 seconds change something: shot, graphic, question.","Close: recap in three lines, one call to action."],"example":"\"If you write ads and nothing sells, the problem is not the product, it is the first seven words\" (hook) — \"Today: three mistakes and how to fix them in five minutes\" (map) — chapters — \"Template link below\" (close)."},"short-drama":{"title":"Short drama — vertical series","what":"A 1–3 minute episode built on a plain situation, a secret, a confrontation, and a cut on tension so the next episode pulls.","steps":["Open on an ordinary moment in five seconds, then something is immediately wrong.","State the conflict in one line: who wants what, who blocks it.","Short dialogue: every line reveals or escalates.","Before the end, a small reveal flips our understanding.","Cut on a question or a decision, never on an answer."],"example":"(Situation) Two sisters at breakfast. (Wrong) One phone rings, the name of a dead man shows. (Conflict) The other wants to know who is calling. (Reveal) The caller says \"I know you heard me\". (Cut) A knock at the door."},"voiceover":{"title":"Voiceover script","what":"A script written for the ear: short sentences, breath marks, words that are easy to say.","steps":["One sentence per idea.","Mark breath points with a slash.","Read aloud while writing, delete any word that trips you.","Set pace: about 2.5 words per second for comfortable explanation.","Listen to the recording and shorten long sentences."],"example":"\"There is one decision he makes every day / without noticing / and it shapes his whole life. / That decision is / the first thing he does in the morning.\""},"script-format-tools":{"title":"Formatting rules and tools","what":"The conventions that make a script readable for a producer: one consistent font, margins, a blank line between scenes, page numbers.","steps":["Use a clear 12pt font and even margins.","One blank line between scenes.","Character names on their own line, dialogue beneath.","Number pages, put the title on page one.","Export to PDF before sending."],"example":"Title: \"Baba\" — short film — draft 2\nPage 1 / 6\nINT. SMALL KITCHEN — MORNING"},"ad-script-30":{"title":"30-second ad script","what":"A short ad in four beats: visual hook, problem, solution, proof plus ask. Every second counted.","steps":["0–3s: a visual hook (something odd happening).","3–8s: the problem in the audience’s own words.","8–18s: the product solving it, shown as action, not description.","18–25s: proof: a result, a number, a customer line.","25–30s: one clear ask and how to buy."],"example":"(Visual) A hand opens a drawer full of creams. (Problem) \"Tried every cream and after two weeks nothing?\" (Solution) \"This one has 10% urea...\" (Proof) \"47 women tried it, 90% saw a difference in five days.\" (Ask) \"Order from the link, pay on delivery.\""},"aida":{"title":"AIDA — attention, interest, desire, action","what":"The classic ad frame: grab attention, build interest, create desire, close with an action. The order mirrors how a purchase decision happens.","steps":["Attention: the first line must stop the scroll. A question, a number, a contrarian line.","Interest: connect to the reader’s life and show you understand the problem.","Desire: show the result after use, backed by proof or a comparison.","Action: one clear, easy ask."],"example":"Attention: \"Writing ads for a year with no sales?\"\nInterest: \"The problem is not your product, it is your first seven words.\"\nDesire: \"This template makes the first line stop the scroll; 8 in 10 reach the end.\"\nAction: \"Download the template free.\""},"pas":{"title":"PAS — problem, agitate, solve","what":"The fastest ad frame: name the problem, intensify the cost of it, then present the solution. Strong in direct response.","steps":["Problem: in one sentence, in the customer’s own words.","Agitate: spell out what it costs to keep going: time, money, embarrassment. No exaggeration.","Solve: present the fix and exactly how it cuts the problem.","Add one ask at the end."],"example":"\"You spend two hours writing a caption and nothing happens\" (problem)\n\"Every day you wait, your content thins out and your competitor grows\" (agitate)\n\"Five ready templates get a caption written in three minutes, with examples\" (solve)\n\"Get them from the link\" (ask)."},"bab":{"title":"BAB — before, after, bridge","what":"Show the current state, the state after the solution, then the bridge that carries the customer between them.","steps":["Before: describe the current state in physical detail.","After: describe the state after, with the same details.","Bridge: the product or step that moves them, in one sentence.","Add proof and one ask."],"example":"Before: \"You start the day with thirty minutes hunting for links.\"\nAfter: \"One file opens with everything in front of you.\"\nBridge: \"That file is organised in six sections you copy from.\""},"four-ps":{"title":"4Ps — promise, picture, proof, push","what":"Four steps: a big promise, a sensory picture of the result, proof that it works, and a push to act.","steps":["Promise: specific, with a time and a result.","Picture: let the reader imagine the moment after the result.","Proof: a number, a test, a testimonial, a comparison.","Push: a direct ask with a reason to act now."],"example":"\"In seven days you’ll be asleep before midnight.\" — \"You’ll wake without an alarm and one coffee will do.\" — \"8 in 10 said they fell asleep faster by day three.\" — \"Start tonight, offer until Thursday.\""},"fab":{"title":"FAB — feature, advantage, benefit","what":"Turn specs into meaning for the customer: the feature, what it does, and what they feel as a result.","steps":["Write the feature: weight, ingredient, size, duration.","Turn it into an advantage: what it does practically.","Turn that into a benefit: what changes in their day.","Lead with the benefit; keep the feature as proof."],"example":"Feature: a 100g soap with coconut oil.\nAdvantage: lathers enough for a month.\nBenefit: you don’t rebuy every two weeks, and you save money."},"before-after-bridge":{"title":"Before–after–bridge, visually","what":"A visual version of BAB: a before shot, an after shot, and the product as the bridge. Works well in a 15-second video.","steps":["Before shot: the mess or the pain, same framing.","After shot: the same frame after the fix.","Bridge shot: the product or step in the middle.","One line over each shot, one ask at the end."],"example":"(Before) a desk buried in paper / \"Before: fifteen minutes to find a contract.\" (Bridge) the file open on screen / \"The file names and sorts every contract.\" (After) an empty desk / \"After: three seconds.\""},"objections":{"title":"Handling objections","what":"Before buying, the customer holds three to five objections (too expensive, won’t work for me, not now, don’t trust it). Answering them inside the copy closes the sale.","steps":["Write the objections in the customer’s real words, from comments and messages.","Order them strongest to weakest.","Answer each with proof or a guarantee, not adjectives.","Place each answer where the objection naturally arises, not at the end."],"example":"\"Expensive? You pay once, while the alternative costs you every two months.\"\n\"Won’t work for me? There is a 14-day refund.\"\n\"Not now? Save it, but the offer ends Thursday.\""},"ugc-script":{"title":"UGC ad — in the customer’s voice","what":"An ad that does not look like an ad: an ordinary person telling their experience in their own words, filmed while doing something.","steps":["Open with an objection: \"I thought this was nonsense.\"","Tell it in order: problem, first attempt, the difference.","Show the product in use, not in the box.","State one specific result, not \"it changed my life\".","Close with a small ask or a question."],"example":"\"I thought hair creams were all the same. I tried this because a friend bought it. First week nothing. Second week my hair combed without pain. Not a miracle, but a difference.\""},"whatsapp-ad":{"title":"WhatsApp direct-order message","what":"A short message for WhatsApp: photo, one benefit line, price, and how to order in two lines.","steps":["Line one: product name and the benefit in seven words.","Line two: price, and size or colour if needed.","Line three: a limited offer or gift, if there is one.","Line four: how to order (\"send your address and I’ll reserve it\").","No paragraphs: four lines is plenty."],"example":"\"Lavender soap — glow and a scent that lasts the day.\n50g for 75 EGP, three for 200.\nDelivery 3 days nationwide, pay on delivery.\nSend your address and I’ll reserve it for you.\""},"offer-stack":{"title":"Building the offer","what":"Instead of selling a product at a price, build an offer: product plus a bonus plus a guarantee plus a reason to act. The value looks larger than the price.","steps":["Write the core product and its value.","Add a small bonus that increases the result (a guide, a template, shipping).","Add a guarantee that lowers the risk.","Set a real reason to act now: quantity, a date, a fixed price.","Compare: the whole offer against the price alone."],"example":"\"The book + five ready templates + a 30-minute review call = 400 EGP. The book alone is 200. Offer until the end of the month.\""},"ad-testing":{"title":"Testing an ad before spending","what":"Before paying, test it: three headlines by two visuals, and measure the first three seconds and cost per result.","steps":["Write three versions of the first line only, and test them.","Test two opening shots for the image or video.","Run a small budget for three days and watch retention.","Kill the version with a weak first three seconds, even if the rest is good.","Scale only what worked."],"example":"A: \"Three words got the client to say yes.\" B: \"Your price is not the problem.\" C: \"If you sell and nothing sells...\" The one that stops the scroll gets the budget."},"hook-question":{"title":"Direct question hook","what":"A question that is personal to the audience, so they answer it in their head and stop.","steps":["Start with \"you\" or \"what do you do when...\", addressing a person, not an audience.","Ask a question that stings or exposes a habit, not one that tests knowledge.","Keep it under seven words.","Answer quickly so it does not feel like a trick."],"example":"\"How long do you spend on your first line?\" / \"When did you last write something you liked?\""},"hook-stat":{"title":"Number hook","what":"A specific number that breaks expectation: large, odd, or counter-intuitive. Numbers are stored faster than prose.","steps":["Pick one number, and make it slightly odd.","Put it in the first five words.","Say what it measures in the same sentence.","Have the explanation ready in the next line."],"example":"\"90% of ads lose in the first three seconds.\" / \"Three words, and it sold 1,200 copies.\""},"hook-contrarian":{"title":"Contrarian hook","what":"Say the opposite of what people believe, or deny common advice. It sparks curiosity and useful disagreement.","steps":["Write the common belief in one line.","Deny it clearly: \"wrong\" / \"not true\".","Give one fast reason.","Show the better alternative in the body."],"example":"\"The advice you hear daily, ‘write like you speak’, is why you are unclear.\""},"hook-midaction":{"title":"Mid-action hook","what":"Open at the highest point of tension, then rewind. The strongest story hook.","steps":["Pick the moment with a loss or a surprise.","Open with a sentence containing a verb and movement.","Withhold one thing: who, why, how.","Rewind quickly and do not linger."],"example":"\"At 3 a.m. I was standing in the street in my work clothes, phone buzzing in my pocket.\""},"hook-objection":{"title":"Objection hook","what":"Start with the objection the audience is already thinking, so they feel read.","steps":["Write the objection in the customer’s words: \"expensive\", \"won’t work\".","Normalise it: \"and I thought so too.\"","Give the first piece of proof that breaks it.","Continue with the rest."],"example":"\"Expensive? Do the maths: you are paying more every month for things that make no difference.\""},"hook-curiosity":{"title":"Curiosity hook (the hidden thing)","what":"Promise a piece of information or a secret without revealing it up front.","steps":["Say something is hidden, and who uses it.","Do not reveal it in the first line.","Give one small clue.","Reveal soon: long curiosity becomes a con."],"example":"\"There is one thing every good ad writer does, and nobody teaches it.\""},"hook-challenge":{"title":"Challenge hook","what":"A challenge with a time or a condition: \"try this for three days\", \"write one line before you continue\".","steps":["Define the challenge precisely: what, how long, what result.","Make it doable today.","Say what usually makes people fail.","Ask them to share the result."],"example":"\"Write the first line of anything today, then put the phone down for ten minutes. Do it three days and tell me.\""},"hook-beforeafter":{"title":"Before/after hook","what":"Open on the striking \"after\", then show the \"before\". The gap is the hook.","steps":["Open on the final result in two seconds.","Cut back to the old state in the same frame.","Show the gap fast, with few words.","Continue with the method."],"example":"(Shot) an empty, tidy desk — \"This is my desk two weeks later.\" (Shot) the same desk buried in paper — \"And this is before.\""},"hook-mistake":{"title":"Common-mistake hook","what":"Open with the mistake most people make, so they feel exposed.","steps":["Name the mistake in one sentence.","Say who makes it (the audience).","Show what it costs in one line.","Give the right alternative."],"example":"\"The biggest caption mistake is explaining the product instead of saying what the customer gains.\""},"hook-callout":{"title":"Specific callout hook","what":"Name one audience precisely, so everyone else scrolls and the right people stop.","steps":["Name the audience in the first three words: \"If you run a small shop...\"","Add one narrowing detail.","State the problem that belongs to them.","Continue with the tailored content."],"example":"\"If you shoot on a phone and post every day, this video saves you an hour.\""},"hook-quote":{"title":"Quote-from-people hook","what":"Open with a line a customer or audience member said, in their own voice.","steps":["Pick a line with emotion or objection in it.","Put it in quotation marks, unedited.","Say who said it (customer, follower, parent).","Answer it with the content."],"example":"\"'I tried everything and nothing worked', I got that message fourteen times this month.\""},"hook-list":{"title":"List hook","what":"Promise a specific number of things, so the audience knows what is coming and stays.","steps":["Put the number in the first sentence.","Name the topic precisely.","Keep each point short and clear.","Deliver exactly the number you promised."],"example":"\"Five things that make your first line stop the scroll.\""},"hook-visual":{"title":"Visual hook","what":"The first shot contains an odd action or movement, before any words. The image stops the thumb before the ear.","steps":["Pick one shot with movement or contradiction.","Open on it with no logo and no intro.","Put the words on screen in the first second.","Never leave the first second still."],"example":"A hand tossing a cup into the bin, text on screen: \"The first right decision I made this month.\""},"hl-howto":{"title":"How + result + without the obstacle","what":"The most used headline pattern: \"how to do X without Y\". It promises a clear result and removes the fear that blocks the reader.","steps":["Write the result the audience wants.","Name the obstacle they fear.","Combine: how + result + without + obstacle.","Test: does the headline promise something specific?"],"example":"\"How to write an ad that sells without feeling like you are begging.\""},"hl-number":{"title":"Number + time + result","what":"A headline with a number and a duration makes the result measurable, so the reader knows what they get and how fast.","steps":["Pick a small, believable number (3, 5, 7).","Set the time (5 minutes, a week, 24 hours).","Tie both to a clear result.","Do not use a big number where it does not fit."],"example":"\"Five edits in ten minutes turn your caption into orders.\""},"hl-mistake":{"title":"The mistake that costs you","what":"A headline focused on a mistake that costs the reader something, so they feel they must read to stop the loss.","steps":["Name the mistake precisely.","Tie it to a clear loss: money, time, opportunity.","Do not use exaggerated threats.","Deliver the fix quickly inside."],"example":"\"The mistake that gets your ad views and zero sales.\""},"hl-reasons":{"title":"X reasons for a result","what":"A headline that promises a clear cause for a result the audience already knows.","steps":["Start with the result the audience asks about.","Set the number of reasons.","Make every reason genuinely different.","Test: is one reason repeated in different words?"],"example":"\"Three reasons your video gets watched but not shared.\""},"hl-beforeafter":{"title":"From ... to ...","what":"A headline showing the distance between two states, so the transformation itself is the promise.","steps":["Write the old state honestly.","Write the new state specifically.","Keep the gap believable.","Do not use it if the transformation is not real."],"example":"\"From 3 views to 40,000 — the difference was the first two seconds.\""},"hl-question":{"title":"The question headline","what":"A question makes the reader answer in their head, then move to check.","steps":["Pick a question that attracts a specific audience.","Keep it closed or half-open: yes/no, or \"when\".","Answer clearly in the first paragraph.","Do not use it repeatedly."],"example":"\"Does writing in dialect reduce sales?\""},"hl-method":{"title":"The method that ...","what":"A headline promising a system or method, not a tip.","steps":["Define the method precisely.","Tie it to a result or an audience.","Say what makes it different.","Name the method inside the content."],"example":"\"The method ad writers use to draft ten headlines in ten minutes.\""},"hl-stopstart":{"title":"Stop ... and start ...","what":"A headline that asks for a behaviour change and promises an immediate replacement.","steps":["Name the behaviour to stop.","Give the replacement in the same headline.","Keep both short.","Give a quick reason in the first line."],"example":"\"Stop writing intros. Start with the result.\""},"hl-guide":{"title":"The guide to ... in ...","what":"A headline promising a complete reference with a short time to get through it.","steps":["Define the topic precisely.","Name the level or audience.","Add a time or a count.","Make the content actually guide-like."],"example":"\"The hook guide in seven minutes — for every platform.\""},"hl-whatif":{"title":"What if ...","what":"A headline that opens a possibility, letting the reader imagine an outcome.","steps":["Pick a strong assumption in the audience’s field.","Flip it in one question.","Keep it short.","Deliver a practical answer inside."],"example":"\"What if the problem is not your content, but your first three seconds?\""},"hl-worstbest":{"title":"Best/worst ... for whom","what":"A headline that ranks or compares, freeing the reader from choosing.","steps":["Name the category.","Set the ranking criterion.","Say who the pick suits.","Give a clear reason for each choice."],"example":"\"The three best free writing apps on mobile — and who should skip each one.\""},"hl-specific":{"title":"The specific headline","what":"A headline that replaces general words with detail: a number, a time, a tool, a place. Specificity builds trust.","steps":["Cut every general adjective (fast, easy, professional).","Replace it with a detail: 3 minutes, 4 steps, one app.","Re-read: could someone ask \"how?\"","If not, add detail."],"example":"Instead of \"how to write faster\": \"how to write a caption in three minutes with one template\"."},"cta-direct":{"title":"The direct ask","what":"One clear verb: order, write, click, send. No circling.","steps":["Choose exactly one verb.","Say what happens after the action.","Make the action easy (one word or one click).","Put it at the end and in a visible place."],"example":"\"Comment TEMPLATE and I’ll send it to you.\""},"cta-reason":{"title":"The ask with a reason now","what":"An ask tied to a real reason: quantity, time, or a result that comes fast.","steps":["State the reason clearly: why now and not tomorrow?","Make the reason real (a date, a quantity, a price).","Repeat the ask after the reason.","Never fake scarcity."],"example":"\"This price holds until Thursday, then it goes back to 250. Order from the link now.\""},"cta-smallstep":{"title":"The small step","what":"Ask for the smallest possible step, breaking the resistance to starting.","steps":["Pick a step that takes under a minute.","Make it obviously simple.","Tie it to an immediate benefit.","Save the big step for later."],"example":"\"Try just the first line. If you like it, keep going.\""},"cta-exchange":{"title":"The ask with something in return","what":"Tell the customer what they gain for the step: a template, a guide, a discount.","steps":["Name exactly what they get.","Say it is free or valuable.","Define the step required.","Deliver it immediately."],"example":"\"Send the word TEMPLATES and you’ll get five ready ad templates in one message.\""},"cta-question-close":{"title":"Closing with a question","what":"End with a question that makes the reader reply, and the reply opens a conversation.","steps":["Ask something easy to answer (a choice between two).","Do not ask an open question that needs thinking.","Be ready to reply fast.","Your reply continues to the next step."],"example":"\"Which stage are you at: still looking for an idea, or writing and unhappy with it?\""},"cta-whatsapp":{"title":"WhatsApp ask","what":"An ask designed for WhatsApp: the customer sends a word or an address, and you continue.","steps":["Say the exact word to send.","Say what they will receive.","Reassure them the reply is fast.","Have a ready reply with price and details."],"example":"\"Send the word SOAP on WhatsApp and I’ll send photos, price and delivery.\""},"cta-choice":{"title":"The ask as a choice","what":"Give the customer a choice between two things instead of a buy/don’t-buy decision.","steps":["Offer two clear versions.","Show the difference in one line.","Say both are available.","Ease the choice with a small recommendation."],"example":"\"Full package or basic? If it is your first time, start basic.\""},"cta-reciprocity":{"title":"The ask after a service","what":"Ask for something small after giving free value, so people feel they are returning a favour.","steps":["Give the value fully first.","Ask for something small (save, follow, share).","Say why the ask matters.","Do not ask for something big first."],"example":"\"If this saved you time, save it, and send me the line you’ll use.\""},"tone-choice":{"title":"Choosing the tone first","what":"Tone is your stance toward the topic and the audience, set by who is speaking to whom and what they need now.","steps":["Define the audience and their mood: rushed, worried, curious, fed up.","Define your relationship: friend, expert, seller, teacher.","Pick one main tone and a second for details (warm + confident).","Write three test sentences and read them aloud."],"example":"Busy mothers + a \"friend who gets it\" = warm, direct, no exaggeration and no lecturing."},"tone-three":{"title":"The three base tones","what":"Formal (institutional), warm (close), and playful (light). Each has its own word and sentence rules.","steps":["Formal: full sentences, \"we\", no slang, clear terms.","Warm: direct \"you\", medium sentences, everyday examples.","Playful: unexpected comparisons, measured exaggeration, self-aware lines.","Pick one, use the second only for details."],"example":"Same idea, three tones:\nFormal: \"We offer a practical solution to improve advertising copy.\"\nWarm: \"If your ad is not selling, the problem is usually the first line.\"\nPlayful: \"Your ad is shouting at people, so nobody answers.\""},"tone-authority":{"title":"Confident without inflation","what":"Confidence comes from detail, numbers, and experience, not from big words.","steps":["Replace big words with detail: instead of \"professional\", say \"40 projects in three years\".","State what you do not do (it builds trust).","Never say \"the best in Egypt\" without evidence.","Use short, decisive sentences."],"example":"\"I write ads for small shops. I do not design, and I do not promise sales overnight.\""},"tone-colloquial":{"title":"Dialect or standard Arabic?","what":"Standard Arabic suits reference and formal content; dialect suits closeness and advertising. What matters is choosing and sticking to it.","steps":["Ads and social content: simple dialect.","Reference articles and official pages: easy standard Arabic.","Mixed content: dialect in examples and dialogue, standard in explanation.","Read aloud: if a sentence cannot be said, change it."],"example":"Standard: \"Choose a headline that states the benefit.\"\nDialect: \"Pick a headline that says the benefit in its face.\""},"tone-consistency":{"title":"Voice consistency","what":"One voice across posts is what makes you recognisable: sentence length, recurring words, how you open, how you close.","steps":["Pick three voice traits (for example: direct, practical, warm).","Write a banned-words list (overblown language, foreign jargon).","Fix your opening pattern (question, number, scene).","Review five old posts: is there one voice?"],"example":"The \"practical coach\" voice: every post opens with a common mistake and closes with one step for today."},"simile":{"title":"Simile","what":"Comparing one thing to another with a tool word (like, as if). It brings a meaning closer without explaining it.","steps":["Pick the feeling you want (heaviness, speed, cold).","Look for a familiar thing that carries the same feeling in daily life.","Put the comparison in a short sentence.","Delete it and reread: does the sentence lose something? If not, keep it deleted."],"example":"\"The queue moved like a broken lift.\" / \"His voice came out heavy, as if he were carrying the sentence.\""},"metaphor":{"title":"Metaphor","what":"Calling something by another name entirely, without a tool word, so the two merge in the reader’s mind.","steps":["Choose the central quality of the thing (fragility, hunger, weight).","Pick an object that carries that quality.","Use the object’s name in place of the thing.","Keep it to one image per paragraph so it does not turn into a puzzle."],"example":"\"This draft is a house with no door.\" / \"Her silence was a closed shop.\""},"metonymy":{"title":"Metonymy","what":"Naming a thing by something attached to it: the place, the part, the tool. It says more with fewer words.","steps":["Name the whole thing and its most famous attachment.","Replace the whole with the attachment.","Check the reader will understand it from context.","Use it in description, rarely in a sales promise."],"example":"\"The street stayed awake until morning\" (meaning the people). / \"He read the whole shelf\" (meaning the books)."},"personification":{"title":"Personification","what":"Giving an object or an idea a human trait. It makes the abstract visible.","steps":["Pick the object or idea.","Give it one human act (waiting, refusing, remembering).","Keep it to one trait so it does not become fantasy.","Read it aloud: does it feel natural or forced?"],"example":"\"The street waited for the morning.\" / \"The empty chair refused to be ignored.\""},"hyperbole":{"title":"Hyperbole (with care)","what":"Deliberate exaggeration for effect. It works when the reader knows it is exaggeration; otherwise it reads as a lie.","steps":["Pick a small, real thing.","Exaggerate it clearly and deliberately.","Add a sign that you know (a smile in the words).","Never exaggerate a number, a price, or a health claim."],"example":"\"I read it forty times and cried twice.\" (clearly playful) / \"The coffee was strong enough to file a complaint.\""},"sound-devices":{"title":"Rhyme and wordplay (sparingly)","what":"Repeating a sound or a pattern (alliteration, rhyme, balanced phrasing) makes a line easier to remember and repeat.","steps":["Write the line normally.","Change one word so two sounds match.","Read aloud: does the repetition help or feel forced?","Keep it to one line; never across a whole paragraph."],"example":"\"Say it simple, sell it strong.\" / \"خطوة صغيرة، فرق كبير\" (a small step, a big difference)."},"sensory":{"title":"Writing with the senses","what":"Replacing abstract description with what can be seen, heard, smelled, touched, tasted. The reader’s body responds before their mind does.","steps":["Delete the abstract word (beautiful, delicious, comfortable).","Ask: what does the camera see? What does the ear hear?","Write one concrete detail instead of three adjectives.","Pick the sense that carries the meaning (smell for memory, texture for quality)."],"example":"Instead of \"delicious food\": \"The bread cracked under the knife and steam came out.\""},"sentence-length":{"title":"Sentence length as a tool","what":"Short sentences speed up and create tension. Long ones slow down and explain. The mix is the rhythm.","steps":["Read the paragraph aloud and note where you breathe.","Break any sentence with three \"and\"s into two.","In tense scenes, keep sentences under eight words.","In explanation, allow one longer sentence, then a short one."],"example":"\"He opened the door. Nothing. He took a step and the floor answered.\" (tension)\n\"The decision needs three things: a clear price, a fixed date, and someone responsible.\" (explanation)"},"scene-cuts":{"title":"Scene cuts","what":"Leaving a scene early and entering the next one late. The reader fills the gaps, and the pace rises.","steps":["End the scene as soon as the important information lands.","Start the next one after the boring part has already happened.","Leave one detail for the reader to infer.","Read the join: is there a reason to keep going?"],"example":"Instead of showing the whole trip: \"He arrived at the office at nine. The door was already open.\""},"compression":{"title":"Compression and deletion","what":"Remove everything that does not carry information, emotion, or movement. What is left becomes stronger.","steps":["Delete adverbs that repeat the verb (very, really, extremely).","Delete the sentence that explains what you just showed.","Delete the intro that says what you are about to say.","Read again: is anything missing?"],"example":"Before: \"I actually went to the shop in order to buy a pen.\"\nAfter: \"I went to the shop for a pen.\""},"mobile-paragraphs":{"title":"Short paragraphs for mobile","what":"On a phone screen, three lines is a paragraph. Long blocks get skipped, however good the content.","steps":["Break every paragraph into two or three lines.","Put the most important sentence first.","Use white space instead of connectors.","Read on your own phone before publishing."],"example":"A five-line paragraph becomes three: the claim, the reason, the ask."},"silence":{"title":"Silence and the pause","what":"The pause is part of the writing: in video it is a shot with no words, in text it is a short line alone, in a script it is a beat.","steps":["Pick the line that needs weight.","Put it alone on its own line, or after a beat in the video.","Do not fill the pause with explanation.","In video, hold the shot for one second more than feels comfortable."],"example":"\"He paid. And left.\" (the short line is the pause)"},"edit-checklist":{"title":"The general edit checklist","what":"A fixed pass order: structure, then sentences, then words, then spelling. Each pass alone, so nothing is missed.","steps":["Pass one, structure: does the opening hold, does the middle move, does the end land?","Pass two, sentences: delete, shorten, reorder.","Pass three, words: replace general words with specific ones.","Pass four, spelling and punctuation, read aloud.","Pass five, on a phone: does it still read well?"],"example":"A 400-word caption usually drops to 280 words after pass two with nothing lost."},"edit-dialogue":{"title":"Editing dialogue","what":"Real speech is messy; written dialogue is tidied speech. Keep the flavour, cut the noise.","steps":["Read the dialogue aloud with two voices.","Delete greetings and filler (\"hello\", \"how are you\", \"well\").","Give each character one distinguishing word or rhythm.","Cut any line that only conveys information the reader already has.","Break long lines into interruption and reply."],"example":"Before: \"Hello, how are you? I wanted to ask you about the price.\"\nAfter: \"How much?\" / \"Three hundred.\" / \"And if I take two?\""},"edit-ad":{"title":"Editing an ad","what":"An ad edit is not about beauty: it is about removing everything that delays the benefit or weakens the ask.","steps":["Read only the first line: would you stop?","Read only the benefit: is it clear what you gain?","Read only the proof: is there a number or a guarantee?","Read only the ask: is there exactly one?","Delete anything that serves none of these four."],"example":"An ad of 120 words becomes 60: hook, benefit, proof, ask."},"read-aloud":{"title":"Read aloud and the three-second test","what":"The ear catches what the eye forgives. And in video, the first three seconds decide whether anyone hears the rest.","steps":["Read the whole text aloud at natural speed.","Mark every place you stumble or breathe wrong; rewrite it.","For video: watch only the first three seconds, then ask \"would I keep going?\"","Cut the intro until the hook is in second one."],"example":"\"We offer integrated solutions for developing institutional performance\" — impossible to say aloud, so it will not be read either."},"mist-explain":{"title":"Explaining instead of showing","what":"Telling the reader \"this is beautiful\" instead of letting them see it. Explanation convinces nobody; the scene does.","steps":["Find every adjective that judges (amazing, terrible, delicious).","Replace it with a detail the camera could capture.","Let the reader reach the judgment themselves.","Keep one judgment word maximum per page."],"example":"Instead of \"the place was amazing\": \"The chairs were worn smooth and the coffee came in a glass with a chip on the rim.\""},"mist-weak-hook":{"title":"A weak or late hook","what":"Starting with an intro, a greeting, or context. The audience leaves before the important part arrives.","steps":["Delete the first sentence and read: is it stronger?","Move the strongest line to the top.","Put the hook in the first seven words.","Do the three-second test on video."],"example":"Before: \"Hello everyone, today I want to talk about a topic that matters to all of us...\"\nAfter: \"Your ad is not weak. Your first line is.\""},"mist-filler":{"title":"Filler and padding","what":"Words that take space and carry nothing: \"in fact\", \"basically\", \"it is worth noting\", \"we can say\".","steps":["Search the text for: actually, basically, really, very, of course.","Delete them and reread.","If the meaning is intact, they were filler.","Replace long phrases with one word."],"example":"Before: \"It is worth noting that we can basically say the price is high.\"\nAfter: \"The price is high.\""},"mist-cliche":{"title":"Clichés","what":"Phrases worn out by overuse: \"in today’s world\", \"a dream come true\", \"unforgettable experience\". The reader’s eye skips them.","steps":["List the clichés in your field and put them on a banned list.","Replace each with a specific detail.","If no detail comes, the sentence had no content: delete it.","Check the opening and closing: that is where they hide."],"example":"Instead of \"an unforgettable experience\": \"I still remember the smell of the corridor.\""},"mist-audience":{"title":"Writing to everyone","what":"A text aimed at everyone reaches nobody. The reader must feel it was written for them.","steps":["Name one person: age, situation, problem.","Write the first line for them only.","Delete any line that would fit any product.","Check: could a competitor publish this text unchanged? If yes, rewrite."],"example":"Instead of \"for everyone who wants to develop\": \"for a shop owner who writes their own posts and gets no replies\"."},"mist-no-proof":{"title":"Promises without proof","what":"\"The best\", \"the fastest\", \"guaranteed results\" with nothing behind it. Proof is a number, a test, a guarantee, or a customer.","steps":["List every promise in the text.","Put a proof beside each: a number, a case, a guarantee.","If there is no proof, shrink the promise until it is true.","Put the proof next to the promise, not at the end."],"example":"Instead of \"results guaranteed\": \"8 of the 10 shops that used the template replied within a week.\""},"mist-exaggeration":{"title":"Exaggeration that costs credibility","what":"When the promise is bigger than the product, the customer stops believing everything else.","steps":["Read the promise: can you prove it today?","If not, reduce it until you can.","Delete intensifiers (hugely, completely, absolutely).","Let the customer’s result be the exaggeration."],"example":"Instead of \"changes your life\": \"saves you an hour a day\"."},"mist-unnatural-dialogue":{"title":"Unnatural dialogue","what":"Characters explaining the plot to each other, or speaking like a written report.","steps":["Read the line aloud: would anyone say it?","Cut the information the other character already knows.","Add interruption, a half sentence, a silence.","Give each character one habit of speech."],"example":"Before: \"As you know, we have been partners for ten years.\"\nAfter: \"Ten years.\" / \"And?\" / \"And I still don’t know your last name.\""},"mist-info-dump":{"title":"Dumping information into an ad","what":"Stuffing features, prices, sizes, and policies into the first message, so the customer never gets to the reason to buy.","steps":["Keep one benefit in the first message.","Put the rest in a second message or on the page.","Order by what the customer needs first, not by what you want to say.","Ask: what is the one thing they must know now?"],"example":"First message: name, benefit, price. Details come after they reply."},"mist-no-cta":{"title":"Ending with no ask","what":"A strong text that ends without telling the reader what to do, so the momentum dies.","steps":["Write the ask before the last paragraph.","Make it one action.","Say what happens after the action.","Test: does the reader know exactly what to do now?"],"example":"\"If this is your problem, send the word TEMPLATE and I’ll send the file.\""},"mist-copying":{"title":"Copying someone’s style outright","what":"Borrowing structure and technique is learning; copying sentences and voice is theft and kills your identity.","steps":["Copy the structure, not the words.","Rewrite the idea in your own voice and with your own examples.","Change the audience: the same technique for a different person.","Check: could someone recognise the original text?"],"example":"Take the \"mistake hook\" technique and apply it to your field, with your own example."},"mist-grammar":{"title":"Spelling and punctuation errors","what":"A comma in the wrong place or a misspelling does not just look bad: it can change the meaning and cost trust.","steps":["Read backwards sentence by sentence: the eye stops auto-correcting.","Check commas before and after connectors.","Check hamza and ta’ marbuta in Arabic.","Use a spellchecker, then read its suggestions yourself."],"example":"\"We ate, grandma.\" vs \"We ate grandma.\" One comma changes everything."},"ex-soap-ad":{"title":"Example: a complete soap ad","what":"A full ad built from PAS plus proof and one ask, at the length of a social post.","steps":["Problem in the customer’s words.","Agitate with a real cost.","Solve with the product and how it works.","Proof.","One ask."],"example":"\"Your skin feels tight after every shower, and you think it is the weather.\nIt is usually the soap: too much perfume, too little oil.\nThis bar is made with coconut oil and no added perfume. It cleans without stripping, so the tightness goes after the first week.\n40 women tried it for two weeks; 34 said the tightness stopped.\nMessage us and we’ll send you the size guide.\""},"ex-tiktok-script":{"title":"Example: a 30-second TikTok script","what":"A short video script with a hook, three beats, and an ask, timed to the second.","steps":["0-2s hook on screen.","3-10s the problem.","11-22s the fix, shown.","23-27s the proof.","28-30s the ask."],"example":"0-2s: \"Your ad gets views and no orders.\"\n3-10s: \"Because you spend the first five seconds introducing yourself.\"\n11-22s: (screen) \"Start with the result: ‘This line got me three clients.’ Then explain.\"\n23-27s: \"I tested it on 20 posts: replies tripled.\"\n28-30s: \"Save it before you write your next ad.\""},"ex-short-scene":{"title":"Example: a short drama scene","what":"A two-character scene in four moves: want, obstacle, turn, silence.","steps":["Set the want in the first line.","Put the obstacle in the second character.","Turn with one piece of information.","End on a line that says nothing and everything."],"example":"\"Did you send it?\" / \"I sent it.\" / \"Then why is the envelope still here?\" / He looked at the envelope, then at her. / \"Because I wrote the wrong address.\" / \"Wrong, or different?\" / He did not answer."},"ex-youtube-pack":{"title":"Example: YouTube title and description","what":"A title built on the result plus a description that opens with the promise and ends with one ask.","steps":["Title: the result or the mistake, under 60 characters.","First description line: the promise.","Then the content in three lines.","Then chapters, then one ask."],"example":"Title: \"The first 3 seconds decide your ad\"\nDescription: \"Your ad is not weak, its opening is. In this video: the hook test, three hooks that work, and the edit that saves a weak ad.\n00:00 the test\n01:20 three hooks\n04:10 the edit\nSave the video and send me your first line.\""},"ex-whatsapp-followup":{"title":"Example: WhatsApp message and follow-up","what":"A first message that opens the conversation, and a follow-up that does not pressure.","steps":["First message: name, benefit, price, one ask.","Wait two days.","Follow-up: one new piece of information, not a repeat.","Second follow-up: offer to close the file, politely."],"example":"First: \"The lavender soap, 75 EGP, delivery in three days. Send your address and I’ll reserve it.\"\nFollow-up (after two days): \"The offer on three bars ends Thursday, so I wanted to tell you before it closes.\"\nLast: \"Should I keep it reserved or close the order?\""},"ex-kishotenketsu-story":{"title":"Example: a 60-second story in four beats","what":"A short story in the kishotenketsu structure: introduction, development, turn, conclusion, without needing a conflict.","steps":["Ki (intro): the ordinary scene, one detail.","Sho (development): the scene develops, still calm.","Ten (turn): an unexpected element changes the meaning.","Ketsu (conclusion): a short line that ties the turn to the opening."],"example":"Ki: \"Every morning she opened the shop at seven and swept the pavement.\"\nSho: \"The neighbours passed, and she knew all their names.\"\nTen: \"One morning a boy put a chair in front of the shop and sat down with a book.\"\nKetsu: \"She swept around him and did not ask why. By the end of the week there were three chairs.\""}};</script>
-<script>const PHOTO="data:image/webp;base64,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";
-</script>
-<script>/* باسل بن — V2
+);</script><script>var EN={"three-act":{"title":"Three-act structure","what":"Split the story into setup, escalating conflict, and resolution. The oldest, most reliable shape in storytelling; nearly every film breathes through it even when it hides the seams.","steps":["Act one (about a quarter): show the character in their world, what is missing, then break the normal with an event that starts the conflict.","Act two (half): the character tries, fails, loses more. Every attempt raises the pressure.","The major turn at the middle of act two: something forces a different choice, or takes away what they feared losing.","Act three (a quarter): final confrontation, then resolution that answers the question act one opened.","Test: if you cut a scene and nothing breaks, the scene is extra."],"example":"A young man opens a food cart he inherited from his late father (setup). First week he loses money and gets an eviction notice (break). He takes dirty money to survive and loses his mother’s trust (escalation). He chooses to sell from a small cart beside the restaurant he wanted to be (turn and resolution)."},"hero-journey":{"title":"The hero’s journey","what":"Campbell’s cycle, shaped into twelve stages by Vogler: ordinary world, call, crossing, trials, ordeal, return changed. The spine of most adventure stories.","steps":["Ordinary world: show life before, and what is missing.","Call and refusal: something invites change, and the hero says no. The refusal shows the fear.","Mentor and crossing: a push, then a threshold with no way back.","Tests, allies, enemies: three escalating attempts, each revealing something about the hero.","Ordeal and symbolic death: they face the fear or lose something precious.","Return with the gift: they come home with a new value, and others see the difference."],"example":"A girl afraid of water (ordinary world) faces a drought season (call), her grandmother tells her about an old well (mentor), she goes down and nearly drowns (ordeal), and returns to organise the village around water (return)."},"save-the-cat":{"title":"Save the Cat — the 15 beats","what":"Blake Snyder’s beat sheet: fifteen fixed points that pace escalation from opening image to finale. The working standard in Hollywood.","steps":["Opening image: one shot that shows where and who, before any dialogue.","Theme stated: a glimpse of the world we will live in.","New world: the character enters something different.","Catalyst and debate: one scene that opens the core question, then hesitation.","Break into two and the midpoint: one flips the direction, the other raises the stakes.","All is lost, then the dark night: the last hope goes, and something new is gained.","Finale: the ending proves the character actually changed."],"example":"A 60-second TikTok about quitting late nights: opening image (3 a.m., phone glowing), promise (\"tonight I sleep early\"), break (friends keep him up), all is lost (falls asleep at work), finale (phone in a drawer, awake at dawn)."},"kishotenketsu":{"title":"Kishōtenketsu","what":"A four-step Japanese shape: introduction, development, twist, reconciliation. It needs no conflict and no villain; the change comes from a shift in angle.","steps":["Introduce the situation simply: who, where, what.","Develop it with detail, no conflict.","Turn the angle: a fact or event that changes what came before.","Reconcile: the twist re-reads the opening, and a new meaning appears."],"example":"(Intro) A man waters a small plant every morning. (Development) He measures it, talks to it. (Twist) We learn it grows on his son’s grave. (Reconciliation) The morning is no longer a routine, it is a visit."},"seven-point":{"title":"Seven-point structure","what":"Seven stations that start from the ending: stasis, trigger, three escalating pressures, resolution. It turns \"write and see\" into a plan.","steps":["Write the ending first: where does the character land?","Write the beginning: where do they start?","Name the stasis and the event that breaks it.","Place three pressure points between start and end, each raising what the character pays.","Check direction: every point moves closer to or deliberately further from the ending."],"example":"Ending: a manager quits to open a small business. Beginning: a worn-down employee. Pressure one: a promotion that requires travel. Two: his mother gets sick. Three: the small business lands its first client. Resolution: he turns the promotion down."},"in-medias-res":{"title":"Start in the middle of the action","what":"Open inside a busy moment, then rewind to explain how we got here. The fastest way to win the first three seconds.","steps":["Pick the highest-tension moment in the story.","Open with a sentence that has a verb and movement, not description.","Rewind quickly once attention is yours.","Do not explain everything: leave a question open."],"example":"\"This man paid 50,000 pounds for a cup of tea, and I’m the reason.\" Then rewind."},"snowflake":{"title":"The snowflake method","what":"Expand the idea in layers: one sentence, then a paragraph, then characters, then a one-page summary, until you have a full structure.","steps":["Write the idea in one sentence with no detail.","Expand to a five-sentence paragraph: setup, three complications, ending.","Write a paragraph per main character: what they want, fear, and what blocks them.","Expand each sentence into a scene.","Do not expand one layer before you are happy with the one before it."],"example":"Sentence: \"A girl discovers her father’s whole life was a lie.\" Paragraph: she finds a box, opens it, meets someone, understands, then chooses to stay silent or speak."},"short-arc":{"title":"A story arc in 30–60 seconds","what":"Compress three-act structure into a short script: hook, problem, attempt, turn, landing. Each part gets a second or two.","steps":["0–2s: a hook that breaks expectation, visual or verbal.","2–8s: the problem in plain words, no intro.","8–20s: a failed attempt or fast escalation.","20–45s: the turn, or the information that was hidden.","45–60s: one landing line and one call to action."],"example":"\"First time I tried to sleep before midnight, I failed three times\" (hook) — \"I worked mornings and stayed up until four\" (problem) — \"I tried alarms, coffee, talking to myself\" (attempt) — \"The fix was cutting the internet at nine, not the phone\" (turn) — \"Try it tomorrow and tell me\" (landing)."},"scene-heading":{"title":"Scene heading","what":"The line that opens every scene: interior or exterior, the place, the time. It puts the crew in the same room.","steps":["Write interior or exterior (INT./EXT.).","Name the place precisely: \"SID’S ROOM — NIGHT\".","Give the time: morning, day, night, or continuous.","One line per scene, no description inside it."],"example":"INT. SID’S ROOM — NIGHT\nSid sits on the bed, the phone lighting his face."},"action-lines":{"title":"Action lines","what":"Description of what we can see, in present tense, with clear verbs. We never enter the character’s head.","steps":["Write in present tense: \"he opens the door\", not \"he opened\".","Write what the camera sees, not what the character feels.","Keep it short: two lines is already a lot.","One paragraph equals one shot or one movement."],"example":"He opens the fridge. Nothing inside but a lemon. He closes it quietly and leans on it."},"dialogue-format":{"title":"Dialogue format","what":"The conventions for the speaker’s name, the line beneath it, and a parenthetical when truly needed. Clarity beats decoration.","steps":["Put the speaker’s name on its own line, capitalised or styled.","Put the line beneath, without quotation marks.","Use a small parenthetical only when the line would be misread.","Keep each dialogue block short: two or three sentences."],"example":"SID\n(quietly)\nI’m not leaving the house.\n\nMONA\nYou’re not leaving. You’re running."},"beat-sheet":{"title":"Beat sheet","what":"A table of beats: the beat, its job, and what happens. The map you write before any script.","steps":["Column one: number and name of the beat.","Column two: its function (reveal, escalate, turn).","Column three: one line about what happens.","Review: two beats with the same function? Cut one."],"example":"3 | Escalate | The client rejects the second offer\n4 | Reveal | We learn the partner made the call"},"shot-list":{"title":"Shot list","what":"For each scene: the shot, its size (close, medium, wide), camera movement, and what must be visible. It saves hours on set.","steps":["Break the scene into script lines.","For each line ask: what must be seen? That is a shot.","Set the size: close for emotion, medium for dialogue, wide for place.","Add one detail shot per scene (hands, eyes, an object on the table)."],"example":"Shot 1: wide — the empty street.\nShot 2: medium — Sid at the door.\nShot 3: close — his hand shaking as he knocks."},"tiktok-script":{"title":"30-second TikTok script","what":"A short script built on hook, promise, content, proof, one ask, written in short lines that can be spoken fast.","steps":["Line one: a hook in seven words or fewer.","Line two: a clear promise (\"I’ll show you how...\").","Three to five points, one sentence each, no preamble.","One proof line: a number, a result, an example.","One closing ask: comment, follow, or link."],"example":"\"Three words got my client to accept the price\" (hook) — \"Here is how to use them on any offer\" (promise) — \"One: say the price, then stop talking\" — \"Two: tie it to a result, not a product\" — \"Three: leave one decision\" — \"Tried six times, worked five\" (proof) — \"Comment PRICE and I’ll send the list\" (ask)."},"youtube-structure":{"title":"Long-form YouTube structure","what":"An order that keeps viewers through 8–15 minutes: hook, promise, map, chapters, proof, close.","steps":["0–15s: hook and payoff promise, no welcome.","15–45s: the map: what is coming and why it matters.","Three to five chapters, each with an example or a story.","Every 90 seconds change something: shot, graphic, question.","Close: recap in three lines, one call to action."],"example":"\"If you write ads and nothing sells, the problem is not the product, it is the first seven words\" (hook) — \"Today: three mistakes and how to fix them in five minutes\" (map) — chapters — \"Template link below\" (close)."},"short-drama":{"title":"Short drama — vertical series","what":"A 1–3 minute episode built on a plain situation, a secret, a confrontation, and a cut on tension so the next episode pulls.","steps":["Open on an ordinary moment in five seconds, then something is immediately wrong.","State the conflict in one line: who wants what, who blocks it.","Short dialogue: every line reveals or escalates.","Before the end, a small reveal flips our understanding.","Cut on a question or a decision, never on an answer."],"example":"(Situation) Two sisters at breakfast. (Wrong) One phone rings, the name of a dead man shows. (Conflict) The other wants to know who is calling. (Reveal) The caller says \"I know you heard me\". (Cut) A knock at the door."},"voiceover":{"title":"Voiceover script","what":"A script written for the ear: short sentences, breath marks, words that are easy to say.","steps":["One sentence per idea.","Mark breath points with a slash.","Read aloud while writing, delete any word that trips you.","Set pace: about 2.5 words per second for comfortable explanation.","Listen to the recording and shorten long sentences."],"example":"\"There is one decision he makes every day / without noticing / and it shapes his whole life. / That decision is / the first thing he does in the morning.\""},"script-format-tools":{"title":"Formatting rules and tools","what":"The conventions that make a script readable for a producer: one consistent font, margins, a blank line between scenes, page numbers.","steps":["Use a clear 12pt font and even margins.","One blank line between scenes.","Character names on their own line, dialogue beneath.","Number pages, put the title on page one.","Export to PDF before sending."],"example":"Title: \"Baba\" — short film — draft 2\nPage 1 / 6\nINT. SMALL KITCHEN — MORNING"},"ad-script-30":{"title":"30-second ad script","what":"A short ad in four beats: visual hook, problem, solution, proof plus ask. Every second counted.","steps":["0–3s: a visual hook (something odd happening).","3–8s: the problem in the audience’s own words.","8–18s: the product solving it, shown as action, not description.","18–25s: proof: a result, a number, a customer line.","25–30s: one clear ask and how to buy."],"example":"(Visual) A hand opens a drawer full of creams. (Problem) \"Tried every cream and after two weeks nothing?\" (Solution) \"This one has 10% urea...\" (Proof) \"47 women tried it, 90% saw a difference in five days.\" (Ask) \"Order from the link, pay on delivery.\""},"aida":{"title":"AIDA — attention, interest, desire, action","what":"The classic ad frame: grab attention, build interest, create desire, close with an action. The order mirrors how a purchase decision happens.","steps":["Attention: the first line must stop the scroll. A question, a number, a contrarian line.","Interest: connect to the reader’s life and show you understand the problem.","Desire: show the result after use, backed by proof or a comparison.","Action: one clear, easy ask."],"example":"Attention: \"Writing ads for a year with no sales?\"\nInterest: \"The problem is not your product, it is your first seven words.\"\nDesire: \"This template makes the first line stop the scroll; 8 in 10 reach the end.\"\nAction: \"Download the template free.\""},"pas":{"title":"PAS — problem, agitate, solve","what":"The fastest ad frame: name the problem, intensify the cost of it, then present the solution. Strong in direct response.","steps":["Problem: in one sentence, in the customer’s own words.","Agitate: spell out what it costs to keep going: time, money, embarrassment. No exaggeration.","Solve: present the fix and exactly how it cuts the problem.","Add one ask at the end."],"example":"\"You spend two hours writing a caption and nothing happens\" (problem)\n\"Every day you wait, your content thins out and your competitor grows\" (agitate)\n\"Five ready templates get a caption written in three minutes, with examples\" (solve)\n\"Get them from the link\" (ask)."},"bab":{"title":"BAB — before, after, bridge","what":"Show the current state, the state after the solution, then the bridge that carries the customer between them.","steps":["Before: describe the current state in physical detail.","After: describe the state after, with the same details.","Bridge: the product or step that moves them, in one sentence.","Add proof and one ask."],"example":"Before: \"You start the day with thirty minutes hunting for links.\"\nAfter: \"One file opens with everything in front of you.\"\nBridge: \"That file is organised in six sections you copy from.\""},"four-ps":{"title":"4Ps — promise, picture, proof, push","what":"Four steps: a big promise, a sensory picture of the result, proof that it works, and a push to act.","steps":["Promise: specific, with a time and a result.","Picture: let the reader imagine the moment after the result.","Proof: a number, a test, a testimonial, a comparison.","Push: a direct ask with a reason to act now."],"example":"\"In seven days you’ll be asleep before midnight.\" — \"You’ll wake without an alarm and one coffee will do.\" — \"8 in 10 said they fell asleep faster by day three.\" — \"Start tonight, offer until Thursday.\""},"fab":{"title":"FAB — feature, advantage, benefit","what":"Turn specs into meaning for the customer: the feature, what it does, and what they feel as a result.","steps":["Write the feature: weight, ingredient, size, duration.","Turn it into an advantage: what it does practically.","Turn that into a benefit: what changes in their day.","Lead with the benefit; keep the feature as proof."],"example":"Feature: a 100g soap with coconut oil.\nAdvantage: lathers enough for a month.\nBenefit: you don’t rebuy every two weeks, and you save money."},"before-after-bridge":{"title":"Before–after–bridge, visually","what":"A visual version of BAB: a before shot, an after shot, and the product as the bridge. Works well in a 15-second video.","steps":["Before shot: the mess or the pain, same framing.","After shot: the same frame after the fix.","Bridge shot: the product or step in the middle.","One line over each shot, one ask at the end."],"example":"(Before) a desk buried in paper / \"Before: fifteen minutes to find a contract.\" (Bridge) the file open on screen / \"The file names and sorts every contract.\" (After) an empty desk / \"After: three seconds.\""},"objections":{"title":"Handling objections","what":"Before buying, the customer holds three to five objections (too expensive, won’t work for me, not now, don’t trust it). Answering them inside the copy closes the sale.","steps":["Write the objections in the customer’s real words, from comments and messages.","Order them strongest to weakest.","Answer each with proof or a guarantee, not adjectives.","Place each answer where the objection naturally arises, not at the end."],"example":"\"Expensive? You pay once, while the alternative costs you every two months.\"\n\"Won’t work for me? There is a 14-day refund.\"\n\"Not now? Save it, but the offer ends Thursday.\""},"ugc-script":{"title":"UGC ad — in the customer’s voice","what":"An ad that does not look like an ad: an ordinary person telling their experience in their own words, filmed while doing something.","steps":["Open with an objection: \"I thought this was nonsense.\"","Tell it in order: problem, first attempt, the difference.","Show the product in use, not in the box.","State one specific result, not \"it changed my life\".","Close with a small ask or a question."],"example":"\"I thought hair creams were all the same. I tried this because a friend bought it. First week nothing. Second week my hair combed without pain. Not a miracle, but a difference.\""},"whatsapp-ad":{"title":"WhatsApp direct-order message","what":"A short message for WhatsApp: photo, one benefit line, price, and how to order in two lines.","steps":["Line one: product name and the benefit in seven words.","Line two: price, and size or colour if needed.","Line three: a limited offer or gift, if there is one.","Line four: how to order (\"send your address and I’ll reserve it\").","No paragraphs: four lines is plenty."],"example":"\"Lavender soap — glow and a scent that lasts the day.\n50g for 75 EGP, three for 200.\nDelivery 3 days nationwide, pay on delivery.\nSend your address and I’ll reserve it for you.\""},"offer-stack":{"title":"Building the offer","what":"Instead of selling a product at a price, build an offer: product plus a bonus plus a guarantee plus a reason to act. The value looks larger than the price.","steps":["Write the core product and its value.","Add a small bonus that increases the result (a guide, a template, shipping).","Add a guarantee that lowers the risk.","Set a real reason to act now: quantity, a date, a fixed price.","Compare: the whole offer against the price alone."],"example":"\"The book + five ready templates + a 30-minute review call = 400 EGP. The book alone is 200. Offer until the end of the month.\""},"ad-testing":{"title":"Testing an ad before spending","what":"Before paying, test it: three headlines by two visuals, and measure the first three seconds and cost per result.","steps":["Write three versions of the first line only, and test them.","Test two opening shots for the image or video.","Run a small budget for three days and watch retention.","Kill the version with a weak first three seconds, even if the rest is good.","Scale only what worked."],"example":"A: \"Three words got the client to say yes.\" B: \"Your price is not the problem.\" C: \"If you sell and nothing sells...\" The one that stops the scroll gets the budget."},"hook-question":{"title":"Direct question hook","what":"A question that is personal to the audience, so they answer it in their head and stop.","steps":["Start with \"you\" or \"what do you do when...\", addressing a person, not an audience.","Ask a question that stings or exposes a habit, not one that tests knowledge.","Keep it under seven words.","Answer quickly so it does not feel like a trick."],"example":"\"How long do you spend on your first line?\" / \"When did you last write something you liked?\""},"hook-stat":{"title":"Number hook","what":"A specific number that breaks expectation: large, odd, or counter-intuitive. Numbers are stored faster than prose.","steps":["Pick one number, and make it slightly odd.","Put it in the first five words.","Say what it measures in the same sentence.","Have the explanation ready in the next line."],"example":"\"90% of ads lose in the first three seconds.\" / \"Three words, and it sold 1,200 copies.\""},"hook-contrarian":{"title":"Contrarian hook","what":"Say the opposite of what people believe, or deny common advice. It sparks curiosity and useful disagreement.","steps":["Write the common belief in one line.","Deny it clearly: \"wrong\" / \"not true\".","Give one fast reason.","Show the better alternative in the body."],"example":"\"The advice you hear daily, ‘write like you speak’, is why you are unclear.\""},"hook-midaction":{"title":"Mid-action hook","what":"Open at the highest point of tension, then rewind. The strongest story hook.","steps":["Pick the moment with a loss or a surprise.","Open with a sentence containing a verb and movement.","Withhold one thing: who, why, how.","Rewind quickly and do not linger."],"example":"\"At 3 a.m. I was standing in the street in my work clothes, phone buzzing in my pocket.\""},"hook-objection":{"title":"Objection hook","what":"Start with the objection the audience is already thinking, so they feel read.","steps":["Write the objection in the customer’s words: \"expensive\", \"won’t work\".","Normalise it: \"and I thought so too.\"","Give the first piece of proof that breaks it.","Continue with the rest."],"example":"\"Expensive? Do the maths: you are paying more every month for things that make no difference.\""},"hook-curiosity":{"title":"Curiosity hook (the hidden thing)","what":"Promise a piece of information or a secret without revealing it up front.","steps":["Say something is hidden, and who uses it.","Do not reveal it in the first line.","Give one small clue.","Reveal soon: long curiosity becomes a con."],"example":"\"There is one thing every good ad writer does, and nobody teaches it.\""},"hook-challenge":{"title":"Challenge hook","what":"A challenge with a time or a condition: \"try this for three days\", \"write one line before you continue\".","steps":["Define the challenge precisely: what, how long, what result.","Make it doable today.","Say what usually makes people fail.","Ask them to share the result."],"example":"\"Write the first line of anything today, then put the phone down for ten minutes. Do it three days and tell me.\""},"hook-beforeafter":{"title":"Before/after hook","what":"Open on the striking \"after\", then show the \"before\". The gap is the hook.","steps":["Open on the final result in two seconds.","Cut back to the old state in the same frame.","Show the gap fast, with few words.","Continue with the method."],"example":"(Shot) an empty, tidy desk — \"This is my desk two weeks later.\" (Shot) the same desk buried in paper — \"And this is before.\""},"hook-mistake":{"title":"Common-mistake hook","what":"Open with the mistake most people make, so they feel exposed.","steps":["Name the mistake in one sentence.","Say who makes it (the audience).","Show what it costs in one line.","Give the right alternative."],"example":"\"The biggest caption mistake is explaining the product instead of saying what the customer gains.\""},"hook-callout":{"title":"Specific callout hook","what":"Name one audience precisely, so everyone else scrolls and the right people stop.","steps":["Name the audience in the first three words: \"If you run a small shop...\"","Add one narrowing detail.","State the problem that belongs to them.","Continue with the tailored content."],"example":"\"If you shoot on a phone and post every day, this video saves you an hour.\""},"hook-quote":{"title":"Quote-from-people hook","what":"Open with a line a customer or audience member said, in their own voice.","steps":["Pick a line with emotion or objection in it.","Put it in quotation marks, unedited.","Say who said it (customer, follower, parent).","Answer it with the content."],"example":"\"'I tried everything and nothing worked', I got that message fourteen times this month.\""},"hook-list":{"title":"List hook","what":"Promise a specific number of things, so the audience knows what is coming and stays.","steps":["Put the number in the first sentence.","Name the topic precisely.","Keep each point short and clear.","Deliver exactly the number you promised."],"example":"\"Five things that make your first line stop the scroll.\""},"hook-visual":{"title":"Visual hook","what":"The first shot contains an odd action or movement, before any words. The image stops the thumb before the ear.","steps":["Pick one shot with movement or contradiction.","Open on it with no logo and no intro.","Put the words on screen in the first second.","Never leave the first second still."],"example":"A hand tossing a cup into the bin, text on screen: \"The first right decision I made this month.\""},"hl-howto":{"title":"How + result + without the obstacle","what":"The most used headline pattern: \"how to do X without Y\". It promises a clear result and removes the fear that blocks the reader.","steps":["Write the result the audience wants.","Name the obstacle they fear.","Combine: how + result + without + obstacle.","Test: does the headline promise something specific?"],"example":"\"How to write an ad that sells without feeling like you are begging.\""},"hl-number":{"title":"Number + time + result","what":"A headline with a number and a duration makes the result measurable, so the reader knows what they get and how fast.","steps":["Pick a small, believable number (3, 5, 7).","Set the time (5 minutes, a week, 24 hours).","Tie both to a clear result.","Do not use a big number where it does not fit."],"example":"\"Five edits in ten minutes turn your caption into orders.\""},"hl-mistake":{"title":"The mistake that costs you","what":"A headline focused on a mistake that costs the reader something, so they feel they must read to stop the loss.","steps":["Name the mistake precisely.","Tie it to a clear loss: money, time, opportunity.","Do not use exaggerated threats.","Deliver the fix quickly inside."],"example":"\"The mistake that gets your ad views and zero sales.\""},"hl-reasons":{"title":"X reasons for a result","what":"A headline that promises a clear cause for a result the audience already knows.","steps":["Start with the result the audience asks about.","Set the number of reasons.","Make every reason genuinely different.","Test: is one reason repeated in different words?"],"example":"\"Three reasons your video gets watched but not shared.\""},"hl-beforeafter":{"title":"From ... to ...","what":"A headline showing the distance between two states, so the transformation itself is the promise.","steps":["Write the old state honestly.","Write the new state specifically.","Keep the gap believable.","Do not use it if the transformation is not real."],"example":"\"From 3 views to 40,000 — the difference was the first two seconds.\""},"hl-question":{"title":"The question headline","what":"A question makes the reader answer in their head, then move to check.","steps":["Pick a question that attracts a specific audience.","Keep it closed or half-open: yes/no, or \"when\".","Answer clearly in the first paragraph.","Do not use it repeatedly."],"example":"\"Does writing in dialect reduce sales?\""},"hl-method":{"title":"The method that ...","what":"A headline promising a system or method, not a tip.","steps":["Define the method precisely.","Tie it to a result or an audience.","Say what makes it different.","Name the method inside the content."],"example":"\"The method ad writers use to draft ten headlines in ten minutes.\""},"hl-stopstart":{"title":"Stop ... and start ...","what":"A headline that asks for a behaviour change and promises an immediate replacement.","steps":["Name the behaviour to stop.","Give the replacement in the same headline.","Keep both short.","Give a quick reason in the first line."],"example":"\"Stop writing intros. Start with the result.\""},"hl-guide":{"title":"The guide to ... in ...","what":"A headline promising a complete reference with a short time to get through it.","steps":["Define the topic precisely.","Name the level or audience.","Add a time or a count.","Make the content actually guide-like."],"example":"\"The hook guide in seven minutes — for every platform.\""},"hl-whatif":{"title":"What if ...","what":"A headline that opens a possibility, letting the reader imagine an outcome.","steps":["Pick a strong assumption in the audience’s field.","Flip it in one question.","Keep it short.","Deliver a practical answer inside."],"example":"\"What if the problem is not your content, but your first three seconds?\""},"hl-worstbest":{"title":"Best/worst ... for whom","what":"A headline that ranks or compares, freeing the reader from choosing.","steps":["Name the category.","Set the ranking criterion.","Say who the pick suits.","Give a clear reason for each choice."],"example":"\"The three best free writing apps on mobile — and who should skip each one.\""},"hl-specific":{"title":"The specific headline","what":"A headline that replaces general words with detail: a number, a time, a tool, a place. Specificity builds trust.","steps":["Cut every general adjective (fast, easy, professional).","Replace it with a detail: 3 minutes, 4 steps, one app.","Re-read: could someone ask \"how?\"","If not, add detail."],"example":"Instead of \"how to write faster\": \"how to write a caption in three minutes with one template\"."},"cta-direct":{"title":"The direct ask","what":"One clear verb: order, write, click, send. No circling.","steps":["Choose exactly one verb.","Say what happens after the action.","Make the action easy (one word or one click).","Put it at the end and in a visible place."],"example":"\"Comment TEMPLATE and I’ll send it to you.\""},"cta-reason":{"title":"The ask with a reason now","what":"An ask tied to a real reason: quantity, time, or a result that comes fast.","steps":["State the reason clearly: why now and not tomorrow?","Make the reason real (a date, a quantity, a price).","Repeat the ask after the reason.","Never fake scarcity."],"example":"\"This price holds until Thursday, then it goes back to 250. Order from the link now.\""},"cta-smallstep":{"title":"The small step","what":"Ask for the smallest possible step, breaking the resistance to starting.","steps":["Pick a step that takes under a minute.","Make it obviously simple.","Tie it to an immediate benefit.","Save the big step for later."],"example":"\"Try just the first line. If you like it, keep going.\""},"cta-exchange":{"title":"The ask with something in return","what":"Tell the customer what they gain for the step: a template, a guide, a discount.","steps":["Name exactly what they get.","Say it is free or valuable.","Define the step required.","Deliver it immediately."],"example":"\"Send the word TEMPLATES and you’ll get five ready ad templates in one message.\""},"cta-question-close":{"title":"Closing with a question","what":"End with a question that makes the reader reply, and the reply opens a conversation.","steps":["Ask something easy to answer (a choice between two).","Do not ask an open question that needs thinking.","Be ready to reply fast.","Your reply continues to the next step."],"example":"\"Which stage are you at: still looking for an idea, or writing and unhappy with it?\""},"cta-whatsapp":{"title":"WhatsApp ask","what":"An ask designed for WhatsApp: the customer sends a word or an address, and you continue.","steps":["Say the exact word to send.","Say what they will receive.","Reassure them the reply is fast.","Have a ready reply with price and details."],"example":"\"Send the word SOAP on WhatsApp and I’ll send photos, price and delivery.\""},"cta-choice":{"title":"The ask as a choice","what":"Give the customer a choice between two things instead of a buy/don’t-buy decision.","steps":["Offer two clear versions.","Show the difference in one line.","Say both are available.","Ease the choice with a small recommendation."],"example":"\"Full package or basic? If it is your first time, start basic.\""},"cta-reciprocity":{"title":"The ask after a service","what":"Ask for something small after giving free value, so people feel they are returning a favour.","steps":["Give the value fully first.","Ask for something small (save, follow, share).","Say why the ask matters.","Do not ask for something big first."],"example":"\"If this saved you time, save it, and send me the line you’ll use.\""},"tone-choice":{"title":"Choosing the tone first","what":"Tone is your stance toward the topic and the audience, set by who is speaking to whom and what they need now.","steps":["Define the audience and their mood: rushed, worried, curious, fed up.","Define your relationship: friend, expert, seller, teacher.","Pick one main tone and a second for details (warm + confident).","Write three test sentences and read them aloud."],"example":"Busy mothers + a \"friend who gets it\" = warm, direct, no exaggeration and no lecturing."},"tone-three":{"title":"The three base tones","what":"Formal (institutional), warm (close), and playful (light). Each has its own word and sentence rules.","steps":["Formal: full sentences, \"we\", no slang, clear terms.","Warm: direct \"you\", medium sentences, everyday examples.","Playful: unexpected comparisons, measured exaggeration, self-aware lines.","Pick one, use the second only for details."],"example":"Same idea, three tones:\nFormal: \"We offer a practical solution to improve advertising copy.\"\nWarm: \"If your ad is not selling, the problem is usually the first line.\"\nPlayful: \"Your ad is shouting at people, so nobody answers.\""},"tone-authority":{"title":"Confident without inflation","what":"Confidence comes from detail, numbers, and experience, not from big words.","steps":["Replace big words with detail: instead of \"professional\", say \"40 projects in three years\".","State what you do not do (it builds trust).","Never say \"the best in Egypt\" without evidence.","Use short, decisive sentences."],"example":"\"I write ads for small shops. I do not design, and I do not promise sales overnight.\""},"tone-colloquial":{"title":"Dialect or standard Arabic?","what":"Standard Arabic suits reference and formal content; dialect suits closeness and advertising. What matters is choosing and sticking to it.","steps":["Ads and social content: simple dialect.","Reference articles and official pages: easy standard Arabic.","Mixed content: dialect in examples and dialogue, standard in explanation.","Read aloud: if a sentence cannot be said, change it."],"example":"Standard: \"Choose a headline that states the benefit.\"\nDialect: \"Pick a headline that says the benefit in its face.\""},"tone-consistency":{"title":"Voice consistency","what":"One voice across posts is what makes you recognisable: sentence length, recurring words, how you open, how you close.","steps":["Pick three voice traits (for example: direct, practical, warm).","Write a banned-words list (overblown language, foreign jargon).","Fix your opening pattern (question, number, scene).","Review five old posts: is there one voice?"],"example":"The \"practical coach\" voice: every post opens with a common mistake and closes with one step for today."},"simile":{"title":"Simile","what":"Comparing one thing to another with a tool word (like, as if). It brings a meaning closer without explaining it.","steps":["Pick the feeling you want (heaviness, speed, cold).","Look for a familiar thing that carries the same feeling in daily life.","Put the comparison in a short sentence.","Delete it and reread: does the sentence lose something? If not, keep it deleted."],"example":"\"The queue moved like a broken lift.\" / \"His voice came out heavy, as if he were carrying the sentence.\""},"metaphor":{"title":"Metaphor","what":"Calling something by another name entirely, without a tool word, so the two merge in the reader’s mind.","steps":["Choose the central quality of the thing (fragility, hunger, weight).","Pick an object that carries that quality.","Use the object’s name in place of the thing.","Keep it to one image per paragraph so it does not turn into a puzzle."],"example":"\"This draft is a house with no door.\" / \"Her silence was a closed shop.\""},"metonymy":{"title":"Metonymy","what":"Naming a thing by something attached to it: the place, the part, the tool. It says more with fewer words.","steps":["Name the whole thing and its most famous attachment.","Replace the whole with the attachment.","Check the reader will understand it from context.","Use it in description, rarely in a sales promise."],"example":"\"The street stayed awake until morning\" (meaning the people). / \"He read the whole shelf\" (meaning the books)."},"personification":{"title":"Personification","what":"Giving an object or an idea a human trait. It makes the abstract visible.","steps":["Pick the object or idea.","Give it one human act (waiting, refusing, remembering).","Keep it to one trait so it does not become fantasy.","Read it aloud: does it feel natural or forced?"],"example":"\"The street waited for the morning.\" / \"The empty chair refused to be ignored.\""},"hyperbole":{"title":"Hyperbole (with care)","what":"Deliberate exaggeration for effect. It works when the reader knows it is exaggeration; otherwise it reads as a lie.","steps":["Pick a small, real thing.","Exaggerate it clearly and deliberately.","Add a sign that you know (a smile in the words).","Never exaggerate a number, a price, or a health claim."],"example":"\"I read it forty times and cried twice.\" (clearly playful) / \"The coffee was strong enough to file a complaint.\""},"sound-devices":{"title":"Rhyme and wordplay (sparingly)","what":"Repeating a sound or a pattern (alliteration, rhyme, balanced phrasing) makes a line easier to remember and repeat.","steps":["Write the line normally.","Change one word so two sounds match.","Read aloud: does the repetition help or feel forced?","Keep it to one line; never across a whole paragraph."],"example":"\"Say it simple, sell it strong.\" / \"خطوة صغيرة، فرق كبير\" (a small step, a big difference)."},"sensory":{"title":"Writing with the senses","what":"Replacing abstract description with what can be seen, heard, smelled, touched, tasted. The reader’s body responds before their mind does.","steps":["Delete the abstract word (beautiful, delicious, comfortable).","Ask: what does the camera see? What does the ear hear?","Write one concrete detail instead of three adjectives.","Pick the sense that carries the meaning (smell for memory, texture for quality)."],"example":"Instead of \"delicious food\": \"The bread cracked under the knife and steam came out.\""},"sentence-length":{"title":"Sentence length as a tool","what":"Short sentences speed up and create tension. Long ones slow down and explain. The mix is the rhythm.","steps":["Read the paragraph aloud and note where you breathe.","Break any sentence with three \"and\"s into two.","In tense scenes, keep sentences under eight words.","In explanation, allow one longer sentence, then a short one."],"example":"\"He opened the door. Nothing. He took a step and the floor answered.\" (tension)\n\"The decision needs three things: a clear price, a fixed date, and someone responsible.\" (explanation)"},"scene-cuts":{"title":"Scene cuts","what":"Leaving a scene early and entering the next one late. The reader fills the gaps, and the pace rises.","steps":["End the scene as soon as the important information lands.","Start the next one after the boring part has already happened.","Leave one detail for the reader to infer.","Read the join: is there a reason to keep going?"],"example":"Instead of showing the whole trip: \"He arrived at the office at nine. The door was already open.\""},"compression":{"title":"Compression and deletion","what":"Remove everything that does not carry information, emotion, or movement. What is left becomes stronger.","steps":["Delete adverbs that repeat the verb (very, really, extremely).","Delete the sentence that explains what you just showed.","Delete the intro that says what you are about to say.","Read again: is anything missing?"],"example":"Before: \"I actually went to the shop in order to buy a pen.\"\nAfter: \"I went to the shop for a pen.\""},"mobile-paragraphs":{"title":"Short paragraphs for mobile","what":"On a phone screen, three lines is a paragraph. Long blocks get skipped, however good the content.","steps":["Break every paragraph into two or three lines.","Put the most important sentence first.","Use white space instead of connectors.","Read on your own phone before publishing."],"example":"A five-line paragraph becomes three: the claim, the reason, the ask."},"silence":{"title":"Silence and the pause","what":"The pause is part of the writing: in video it is a shot with no words, in text it is a short line alone, in a script it is a beat.","steps":["Pick the line that needs weight.","Put it alone on its own line, or after a beat in the video.","Do not fill the pause with explanation.","In video, hold the shot for one second more than feels comfortable."],"example":"\"He paid. And left.\" (the short line is the pause)"},"edit-checklist":{"title":"The general edit checklist","what":"A fixed pass order: structure, then sentences, then words, then spelling. Each pass alone, so nothing is missed.","steps":["Pass one, structure: does the opening hold, does the middle move, does the end land?","Pass two, sentences: delete, shorten, reorder.","Pass three, words: replace general words with specific ones.","Pass four, spelling and punctuation, read aloud.","Pass five, on a phone: does it still read well?"],"example":"A 400-word caption usually drops to 280 words after pass two with nothing lost."},"edit-dialogue":{"title":"Editing dialogue","what":"Real speech is messy; written dialogue is tidied speech. Keep the flavour, cut the noise.","steps":["Read the dialogue aloud with two voices.","Delete greetings and filler (\"hello\", \"how are you\", \"well\").","Give each character one distinguishing word or rhythm.","Cut any line that only conveys information the reader already has.","Break long lines into interruption and reply."],"example":"Before: \"Hello, how are you? I wanted to ask you about the price.\"\nAfter: \"How much?\" / \"Three hundred.\" / \"And if I take two?\""},"edit-ad":{"title":"Editing an ad","what":"An ad edit is not about beauty: it is about removing everything that delays the benefit or weakens the ask.","steps":["Read only the first line: would you stop?","Read only the benefit: is it clear what you gain?","Read only the proof: is there a number or a guarantee?","Read only the ask: is there exactly one?","Delete anything that serves none of these four."],"example":"An ad of 120 words becomes 60: hook, benefit, proof, ask."},"read-aloud":{"title":"Read aloud and the three-second test","what":"The ear catches what the eye forgives. And in video, the first three seconds decide whether anyone hears the rest.","steps":["Read the whole text aloud at natural speed.","Mark every place you stumble or breathe wrong; rewrite it.","For video: watch only the first three seconds, then ask \"would I keep going?\"","Cut the intro until the hook is in second one."],"example":"\"We offer integrated solutions for developing institutional performance\" — impossible to say aloud, so it will not be read either."},"mist-explain":{"title":"Explaining instead of showing","what":"Telling the reader \"this is beautiful\" instead of letting them see it. Explanation convinces nobody; the scene does.","steps":["Find every adjective that judges (amazing, terrible, delicious).","Replace it with a detail the camera could capture.","Let the reader reach the judgment themselves.","Keep one judgment word maximum per page."],"example":"Instead of \"the place was amazing\": \"The chairs were worn smooth and the coffee came in a glass with a chip on the rim.\""},"mist-weak-hook":{"title":"A weak or late hook","what":"Starting with an intro, a greeting, or context. The audience leaves before the important part arrives.","steps":["Delete the first sentence and read: is it stronger?","Move the strongest line to the top.","Put the hook in the first seven words.","Do the three-second test on video."],"example":"Before: \"Hello everyone, today I want to talk about a topic that matters to all of us...\"\nAfter: \"Your ad is not weak. Your first line is.\""},"mist-filler":{"title":"Filler and padding","what":"Words that take space and carry nothing: \"in fact\", \"basically\", \"it is worth noting\", \"we can say\".","steps":["Search the text for: actually, basically, really, very, of course.","Delete them and reread.","If the meaning is intact, they were filler.","Replace long phrases with one word."],"example":"Before: \"It is worth noting that we can basically say the price is high.\"\nAfter: \"The price is high.\""},"mist-cliche":{"title":"Clichés","what":"Phrases worn out by overuse: \"in today’s world\", \"a dream come true\", \"unforgettable experience\". The reader’s eye skips them.","steps":["List the clichés in your field and put them on a banned list.","Replace each with a specific detail.","If no detail comes, the sentence had no content: delete it.","Check the opening and closing: that is where they hide."],"example":"Instead of \"an unforgettable experience\": \"I still remember the smell of the corridor.\""},"mist-audience":{"title":"Writing to everyone","what":"A text aimed at everyone reaches nobody. The reader must feel it was written for them.","steps":["Name one person: age, situation, problem.","Write the first line for them only.","Delete any line that would fit any product.","Check: could a competitor publish this text unchanged? If yes, rewrite."],"example":"Instead of \"for everyone who wants to develop\": \"for a shop owner who writes their own posts and gets no replies\"."},"mist-no-proof":{"title":"Promises without proof","what":"\"The best\", \"the fastest\", \"guaranteed results\" with nothing behind it. Proof is a number, a test, a guarantee, or a customer.","steps":["List every promise in the text.","Put a proof beside each: a number, a case, a guarantee.","If there is no proof, shrink the promise until it is true.","Put the proof next to the promise, not at the end."],"example":"Instead of \"results guaranteed\": \"8 of the 10 shops that used the template replied within a week.\""},"mist-exaggeration":{"title":"Exaggeration that costs credibility","what":"When the promise is bigger than the product, the customer stops believing everything else.","steps":["Read the promise: can you prove it today?","If not, reduce it until you can.","Delete intensifiers (hugely, completely, absolutely).","Let the customer’s result be the exaggeration."],"example":"Instead of \"changes your life\": \"saves you an hour a day\"."},"mist-unnatural-dialogue":{"title":"Unnatural dialogue","what":"Characters explaining the plot to each other, or speaking like a written report.","steps":["Read the line aloud: would anyone say it?","Cut the information the other character already knows.","Add interruption, a half sentence, a silence.","Give each character one habit of speech."],"example":"Before: \"As you know, we have been partners for ten years.\"\nAfter: \"Ten years.\" / \"And?\" / \"And I still don’t know your last name.\""},"mist-info-dump":{"title":"Dumping information into an ad","what":"Stuffing features, prices, sizes, and policies into the first message, so the customer never gets to the reason to buy.","steps":["Keep one benefit in the first message.","Put the rest in a second message or on the page.","Order by what the customer needs first, not by what you want to say.","Ask: what is the one thing they must know now?"],"example":"First message: name, benefit, price. Details come after they reply."},"mist-no-cta":{"title":"Ending with no ask","what":"A strong text that ends without telling the reader what to do, so the momentum dies.","steps":["Write the ask before the last paragraph.","Make it one action.","Say what happens after the action.","Test: does the reader know exactly what to do now?"],"example":"\"If this is your problem, send the word TEMPLATE and I’ll send the file.\""},"mist-copying":{"title":"Copying someone’s style outright","what":"Borrowing structure and technique is learning; copying sentences and voice is theft and kills your identity.","steps":["Copy the structure, not the words.","Rewrite the idea in your own voice and with your own examples.","Change the audience: the same technique for a different person.","Check: could someone recognise the original text?"],"example":"Take the \"mistake hook\" technique and apply it to your field, with your own example."},"mist-grammar":{"title":"Spelling and punctuation errors","what":"A comma in the wrong place or a misspelling does not just look bad: it can change the meaning and cost trust.","steps":["Read backwards sentence by sentence: the eye stops auto-correcting.","Check commas before and after connectors.","Check hamza and ta’ marbuta in Arabic.","Use a spellchecker, then read its suggestions yourself."],"example":"\"We ate, grandma.\" vs \"We ate grandma.\" One comma changes everything."},"ex-soap-ad":{"title":"Example: a complete soap ad","what":"A full ad built from PAS plus proof and one ask, at the length of a social post.","steps":["Problem in the customer’s words.","Agitate with a real cost.","Solve with the product and how it works.","Proof.","One ask."],"example":"\"Your skin feels tight after every shower, and you think it is the weather.\nIt is usually the soap: too much perfume, too little oil.\nThis bar is made with coconut oil and no added perfume. It cleans without stripping, so the tightness goes after the first week.\n40 women tried it for two weeks; 34 said the tightness stopped.\nMessage us and we’ll send you the size guide.\""},"ex-tiktok-script":{"title":"Example: a 30-second TikTok script","what":"A short video script with a hook, three beats, and an ask, timed to the second.","steps":["0-2s hook on screen.","3-10s the problem.","11-22s the fix, shown.","23-27s the proof.","28-30s the ask."],"example":"0-2s: \"Your ad gets views and no orders.\"\n3-10s: \"Because you spend the first five seconds introducing yourself.\"\n11-22s: (screen) \"Start with the result: ‘This line got me three clients.’ Then explain.\"\n23-27s: \"I tested it on 20 posts: replies tripled.\"\n28-30s: \"Save it before you write your next ad.\""},"ex-short-scene":{"title":"Example: a short drama scene","what":"A two-character scene in four moves: want, obstacle, turn, silence.","steps":["Set the want in the first line.","Put the obstacle in the second character.","Turn with one piece of information.","End on a line that says nothing and everything."],"example":"\"Did you send it?\" / \"I sent it.\" / \"Then why is the envelope still here?\" / He looked at the envelope, then at her. / \"Because I wrote the wrong address.\" / \"Wrong, or different?\" / He did not answer."},"ex-youtube-pack":{"title":"Example: YouTube title and description","what":"A title built on the result plus a description that opens with the promise and ends with one ask.","steps":["Title: the result or the mistake, under 60 characters.","First description line: the promise.","Then the content in three lines.","Then chapters, then one ask."],"example":"Title: \"The first 3 seconds decide your ad\"\nDescription: \"Your ad is not weak, its opening is. In this video: the hook test, three hooks that work, and the edit that saves a weak ad.\n00:00 the test\n01:20 three hooks\n04:10 the edit\nSave the video and send me your first line.\""},"ex-whatsapp-followup":{"title":"Example: WhatsApp message and follow-up","what":"A first message that opens the conversation, and a follow-up that does not pressure.","steps":["First message: name, benefit, price, one ask.","Wait two days.","Follow-up: one new piece of information, not a repeat.","Second follow-up: offer to close the file, politely."],"example":"First: \"The lavender soap, 75 EGP, delivery in three days. Send your address and I’ll reserve it.\"\nFollow-up (after two days): \"The offer on three bars ends Thursday, so I wanted to tell you before it closes.\"\nLast: \"Should I keep it reserved or close the order?\""},"ex-kishotenketsu-story":{"title":"Example: a 60-second story in four beats","what":"A short story in the kishotenketsu structure: introduction, development, turn, conclusion, without needing a conflict.","steps":["Ki (intro): the ordinary scene, one detail.","Sho (development): the scene develops, still calm.","Ten (turn): an unexpected element changes the meaning.","Ketsu (conclusion): a short line that ties the turn to the opening."],"example":"Ki: \"Every morning she opened the shop at seven and swept the pavement.\"\nSho: \"The neighbours passed, and she knew all their names.\"\nTen: \"One morning a boy put a chair in front of the shop and sat down with a book.\"\nKetsu: \"She swept around him and did not ask why. By the end of the week there were three chairs.\""}};</script><script>const PHOTO="data:image/webp;base64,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";
+</script><script>/* باسل بن — V2
 كل حاجة هنا قواعد محلية (rule-based) بتشتغل في المتصفح.
 مفيش أي موديل ذكاء اصطناعي ولا خدمة خارجية. */
 var $=function(s,r){return (r||document).querySelector(s)};
@@ -2348,12 +2260,12 @@ c.textContent=w+' '+T('words')+' · '+txt.length+' '+T('chars');
 }
 /* ---------------- مصمم الأغلفة ---------------- */
 var PALETTES=[
-{bg:'#f5efe3',fg:'#14181c',ac:'#bf5238',line:'#14181c'},
-{bg:'#0e1114',fg:'#f2ece0',ac:'#c8a45c',line:'#c8a45c'},
-{bg:'#1f5f52',fg:'#f7f1e3',ac:'#e8c07a',line:'#f7f1e3'},
-{bg:'#7a2e2e',fg:'#f8ece2',ac:'#e0b07a',line:'#f8ece2'},
-{bg:'#20263a',fg:'#eef1f7',ac:'#8fb7e8',line:'#8fb7e8'},
-{bg:'#f2e2c4',fg:'#2b2118',ac:'#8a4b2a',line:'#8a4b2a'}
+{bg:'#fdfaf1',fg:'#221b13',ac:'#a8342a',line:'#221b13'},
+{bg:'#f4e9d4',fg:'#2b2118',ac:'#26506b',line:'#26506b'},
+{bg:'#241c16',fg:'#f2e7d3',ac:'#d9755a',line:'#d9755a'},
+{bg:'#fbf6e8',fg:'#1d2b2a',ac:'#2f6b45',line:'#2f6b45'},
+{bg:'#e8dcc2',fg:'#3a2c1e',ac:'#8a4b2a',line:'#8a4b2a'},
+{bg:'#1c2b3a',fg:'#eef1f7',ac:'#8fb0c4',line:'#8fb0c4'}
 ];
 var coverState={title:'',sub:'',author:'',layout:0,pal:0,titleSize:64};
 function renderCover(){
@@ -2492,6 +2404,4 @@ var tb=$('#themeBtn');if(tb)tb.addEventListener('click',function(){setTheme(THEM
 window.addEventListener('hashchange',route);
 route();
 }
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();</script>
-</body>
-</html>
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();</script></body></html> 
