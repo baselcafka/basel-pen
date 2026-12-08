@@ -389,7 +389,22 @@ footer{border-top:1px solid var(--line);background:var(--surface-2)}
 .drawer .sheet{background:var(--surface);border-inline-start:1px solid var(--line)}
 .sug{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}
 .sug .row:hover{background:var(--accent-soft)}
-.toast{background:var(--ink);color:var(--surface)}</style></head><body><header class="top"><div class="wrap"><a class="brand" href="#/"><span class="dot"></span><span data-i18n="brand">باسل بن</span></a><nav class="nav"><a href="#/" data-i18n="navHome">الرئيسية</a><a href="#/library" data-i18n="navLib">المكتبة</a><a href="#/tools" data-i18n="navTools">الأدوات</a><a href="#/room" data-i18n="navRoom" class="hide-s">مساحة الكتابة</a><button class="iconbtn langbtn" id="langBtn" aria-label="Language">EN</button><button class="iconbtn themebtn" id="themeBtn" aria-label="Theme">☾</button></nav></div></header><main id="app"><section id="view-home"><div class="wrap"><div class="hero"><div class="hero-top"><img class="photo" id="photo" alt="Basel"><div class="hero-copy"><div class="eyebrow" data-i18n="eyebrow">مكتبة ومساحة كتابة</div><h1 data-i18n="h1">اكتب من أول فكرة لحد <span>ملف جاهز</span></h1><p class="lead" data-i18n="lead">كل تقنيات الكتابة في مكان واحد، ومحرر بيكتب فيه ويطلّع PDF، ومصمم أغلفة، وأدوات بتفكّ القفل لما تقف.</p></div></div><div class="searchwrap"><div class="searchbar"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="smart" type="search" data-i18n-ph="searchPh" placeholder="عايز تكتب إيه؟" autocomplete="off" aria-label="Search"><button class="go" id="smartGo" data-i18n="searchGo">روّحني</button></div><div class="sug" id="sug"></div></div></div><section id="home-squares"><div class="sec-head"><h2 data-i18n="pickSec">اختار نوع الكتابة</h2><p data-i18n="pickSecSub">كل مربع بيفتح قسمه: التقنيات، الأمثلة، والأدوات اللي تخصه.</p></div><div class="squares" id="squares"></div></section></div></section><section id="view-section" hidden><div class="wrap" id="sectionBody"></div></section><section id="view-library" hidden><div class="wrap" id="libraryBody"></div></section><section id="view-tools" hidden><div class="wrap" id="toolsBody"></div></section><section id="view-room" hidden><div class="wrap" id="roomBody"></div></section><section id="view-cover" hidden><div class="wrap" id="coverBody"></div></section><section id="view-unblock" hidden><div class="wrap" id="unblockBody"></div></section></main><footer><div class="wrap"><div><strong data-i18n="brand">باسل بن</strong> · <span data-i18n="footNote">كل حاجة بتشتغل في المتصفح من غير تسجيل.</span></div><div data-i18n="footRight">اكتب، عدّل، صدّر.</div></div></footer><div class="drawer" id="drawer" aria-hidden="true"><div class="scrim" data-close="1"></div><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div><div class="toast" id="toast"></div><script>const CATS = [
+.toast{background:var(--ink);color:var(--surface)}
+.top .wrap{flex-wrap:nowrap}
+.brand{white-space:nowrap;flex:0 0 auto}
+.sq .cnt{display:inline-block;align-self:flex-start}
+.out .outhead{gap:10px;flex-wrap:wrap}
+@media(max-width:640px){
+.top .nav a[href="#/"]{display:none}
+.top .nav a{font-size:13px;padding:6px 8px}
+.top .wrap{gap:6px;min-height:56px;padding-top:6px;padding-bottom:6px}
+.brand{font-size:17px}
+.iconbtn{width:32px;height:32px;min-width:32px}
+.hero{padding:20px 16px 18px}
+.hero:after{display:none}
+.hero:before{inset-inline-end:30px}
+.sec-head h2{font-size:1.35rem}
+}</style></head><body><header class="top"><div class="wrap"><a class="brand" href="#/"><span class="dot"></span><span data-i18n="brand">باسل بن</span></a><nav class="nav"><a href="#/" data-i18n="navHome">الرئيسية</a><a href="#/library" data-i18n="navLib">المكتبة</a><a href="#/tools" data-i18n="navTools">الأدوات</a><a href="#/room" data-i18n="navRoom" class="hide-s">مساحة الكتابة</a><button class="iconbtn langbtn" id="langBtn" aria-label="Language">EN</button><button class="iconbtn themebtn" id="themeBtn" aria-label="Theme">☾</button></nav></div></header><main id="app"><section id="view-home"><div class="wrap"><div class="hero"><div class="hero-top"><img class="photo" id="photo" alt="Basel"><div class="hero-copy"><div class="eyebrow" data-i18n="eyebrow">مكتبة ومساحة كتابة</div><h1 data-i18n="h1">اكتب من أول فكرة لحد <span>ملف جاهز</span></h1><p class="lead" data-i18n="lead">كل تقنيات الكتابة في مكان واحد، ومحرر بيكتب فيه ويطلّع PDF، ومصمم أغلفة، وأدوات بتفكّ القفل لما تقف.</p></div></div><div class="searchwrap"><div class="searchbar"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="smart" type="search" data-i18n-ph="searchPh" placeholder="عايز تكتب إيه؟" autocomplete="off" aria-label="Search"><button class="go" id="smartGo" data-i18n="searchGo">روّحني</button></div><div class="sug" id="sug"></div></div></div><section id="home-squares"><div class="sec-head"><h2 data-i18n="pickSec">اختار نوع الكتابة</h2><p data-i18n="pickSecSub">كل مربع بيفتح قسمه: التقنيات، الأمثلة، والأدوات اللي تخصه.</p></div><div class="squares" id="squares"></div></section></div></section><section id="view-section" hidden><div class="wrap" id="sectionBody"></div></section><section id="view-library" hidden><div class="wrap" id="libraryBody"></div></section><section id="view-tools" hidden><div class="wrap" id="toolsBody"></div></section><section id="view-room" hidden><div class="wrap" id="roomBody"></div></section><section id="view-cover" hidden><div class="wrap" id="coverBody"></div></section><section id="view-unblock" hidden><div class="wrap" id="unblockBody"></div></section></main><footer><div class="wrap"><div><strong data-i18n="brand">باسل بن</strong> · <span data-i18n="footNote">كل حاجة بتشتغل في المتصفح من غير تسجيل.</span></div><div data-i18n="footRight">اكتب، عدّل، صدّر.</div></div></footer><div class="drawer" id="drawer" aria-hidden="true"><div class="scrim" data-close="1"></div><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div><div class="toast" id="toast"></div><script>const CATS = [
 {id:'all',   name:'الكل'},
 {id:'story', name:'بنية القصة', desc:'الهيكل اللي بيخلي الحكاية تمشي وتقف'},
 {id:'script',name:'السكريبت', desc:'صيغ الكتابة للفيديو والمسلسل والمشهد'},
@@ -2267,7 +2282,7 @@ var PALETTES=[
 {bg:'#e8dcc2',fg:'#3a2c1e',ac:'#8a4b2a',line:'#8a4b2a'},
 {bg:'#1c2b3a',fg:'#eef1f7',ac:'#8fb0c4',line:'#8fb0c4'}
 ];
-var coverState={title:'',sub:'',author:'',layout:0,pal:0,titleSize:64};
+var coverState={title:'',sub:'',author:'',layout:0,pal:0,titleSize:86};
 function renderCover(){
 var body=$('#coverBody');if(!body)return;
 if(!body.getAttribute('data-built')){
@@ -2281,7 +2296,7 @@ html+='<div class="field"><label for="cvTitle">'+T('title')+'</label><input id="
 html+='<div class="field"><label for="cvSub">'+T('subtitle')+'</label><input id="cvSub" type="text"></div>';
 html+='<div class="field"><label for="cvAuthor">'+T('author')+'</label><input id="cvAuthor" type="text"></div>';
 html+='<div class="field"><label for="cvLayout">'+T('layout')+'</label><select id="cvLayout"><option value="0">'+(L==='en'?'Centred':'وسط')+'</option><option value="1">'+(L==='en'?'Top and bottom':'فوق وتحت')+'</option><option value="2">'+(L==='en'?'Accent band':'شريط لون')+'</option><option value="3">'+(L==='en'?'Minimal frame':'إطار بسيط')+'</option></select></div>';
-html+='<div class="field"><label for="cvSize">'+(L==='en'?'Title size':'حجم العنوان')+'</label><input id="cvSize" type="number" min="32" max="120" step="4" value="64"></div>';
+html+='<div class="field"><label for="cvSize">'+(L==='en'?'Title size':'حجم العنوان')+'</label><input id="cvSize" type="number" min="32" max="120" step="4" value="86"></div>';
 html+='<div class="field-row"><button class="btn ghost" id="cvShuffle">'+T('shuffle')+'</button><button class="btn primary" id="cvSave">'+T('downloadPng')+'</button></div>';
 html+='<p class="hint">'+T('coverNote')+'</p><p class="hint">'+'</p>';
 html+='</div></div>';
