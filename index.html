@@ -472,8 +472,8 @@ function need(v,msg){if(!v||!String(v).trim()){toast(msg||I18N[L].needInput);ret
 var L=(store('bp_lang')==='en')?'en':'ar';
 var THEME=store('bp_theme')||'light';
 var I18N={
-ar:{brand:'باسل بن',navHome:'الرئيسية',navLib:'المكتبة',navTools:'الأدوات',navRoom:'مساحة الكتابة',eyebrow:'مكتبة ومساحة كتابة',h1:'اكتب من أول فكرة لحد <span>ملف جاهز</span>',lead:'كل تقنيات الكتابة في مكان واحد، ومحرر بيكتب فيه ويطلّع PDF، ومصمم أغلفة، وأدوات بتفكّ القفل لما تقف.',searchPh:'عايز تكتب إيه؟',searchGo:'روّحني',pickSec:'اختار نوع الكتابة',pickSecSub:'كل مربع بيفتح قسمه: التقنيات، الأمثلة، والأدوات اللي تخصه.',footNote:'كل حاجة بتشتغل في المتصفح من غير تسجيل.',footRight:'اكتب، عدّل، صدّر.',copied:'اتنسخ',needInput:'اكتب الحاجة الأولى',noRes:'مفيش نتيجة قريبة، جرّب كلمة تانية',secTech:'التقنيات',secTools:'أدوات القسم',secEx:'أمثلة جاهزة',secAll:'كل تقنيات القسم',openTool:'افتح الأداة',readMore:'اقرا',back:'رجوع',filterAll:'الكل',tech:'تقنية',searchRes:'أقرب حاجة لسؤالك',goSection:'افتح القسم',goTool:'افتح الأداة',toolsTitle:'الأدوات',toolsSub:'سبع أدوات بقواعد محلية في المتصفح: بتديك مسودة كاملة تبدأ منها وتعدّل عليها.',toolNeed:'اكتب المدخل الأول وبعدها اضغط',generate:'اعمل المسودة',again:'جرّب تاني',copy:'انسخ',copyAll:'انسخ الكل',result:'النتيجة',roomTitle:'مساحة الكتابة',roomSub:'محرر كامل: خط، حجم، عناوين، محاذاة، تباعد. والتصدير PDF من نفس الصفحة.',exportPdf:'تصدير PDF',exportTxt:'تنزيل نص',saved:'محفوظ',words:'كلمة',chars:'حرف',placeholderEd:'ابدأ من هنا... أو دوس «فك القفل» لو واقف.',coverTitle:'مصمم الأغلفة',coverSub:'غلاف لرواية أو قصة قصيرة: عنوان، مؤلف، لوحة ألوان، وترتيب — وتنزيل صورة.',title:'العنوان',subtitle:'سطر تحت العنوان',author:'اسم المؤلف',layout:'الترتيب',palette:'لوحة الألوان',downloadPng:'تنزيل صورة PNG',shuffle:'لوحة تانية',coverNote:'الغلاف بيتولّد من كلماتك بقواعد محلية على كانفس: مفيش موديل ذكاء اصطناعي ولا خدمة خارجية، وكل شكل بيتحسب من الوصف نفسه.',unblockTitle:'فك القفل',unblockSub:'مش هنسيبك قصاد صفحة بيضا: اختار نوع الكتابة واللي واقفك، وهات ٣ زوايا وتمرين ٥ دقايق.',what:'بتكتب إيه؟',stuck:'واقف فين؟',giveMe:'هات زوايا',timer:'ابدأ ٥ دقايق',timerStop:'وقّف',angles:'زوايا تبدأ منها',exercise:'تمرين ٥ دقايق',prompt:'جملة افتتاحية جاهزة',langNote:'الإنجليزية للواجهة والمكتبة',themeNote:'الوضع',aiNote:'كل الأدوات هنا بتشتغل بقواعد محلية جوه المتصفح: مفيش أي موديل ذكاء اصطناعي ولا اتصال بخدمة خارجية.',railTitle:'الأقسام والأدوات',writeT:'اكتب',writeS:'صفحة بيضا، المؤشر جاهز',rAll:'كل تقنيات القسم',rTools:'أدوات القسم',rIdeas:'أفكار وفك القفل',projTitle:'المشاريع',projSub:'مشروع واحد فيه الفكرة والشخصيات والملاحظات والمسودات والأغلفة، وبيتصدّر ملف واحد ترجّعه في أي وقت.',projNew:'مشروع جديد',projImport:'استورد مشروع',projEmpty:'مفيش مشاريع لسه. اعمل مشروع وابدأ.',projNoIdea:'لسه مفيش فكرة',projChars:'شخصية',projDrafts:'مسودة',projCovers:'غلاف',projAuto:'كل حاجة بتتحفظ لوحدها على جهازك.',projExport:'صدّر المشروع',projDelete:'امسح المشروع',projName:'اسم المشروع',projIdea:'الفكرة',projNotes:'ملاحظات',projAddChar:'شخصية',projAddDraft:'المسودة اللي في مساحة الكتابة',projOpenDraft:'افتح في مساحة الكتابة',projSaveCover:'احفظ الغلاف في المشروع',projExported:'ملف المشروع جاهز',projImported:'اتضاف المشروع',projBadFile:'الملف ده مش ملف مشروع',projNoDraft:'مساحة الكتابة فاضية',projNoDrafts:'مفيش مسودات محفوظة',projNoCovers:'مفيش أغلفة محفوظة',projPickFirst:'اعمل مشروع الأول',projCoverSaved:'الغلاف اتسجل في المشروع',charName:'الاسم',charWant:'عايز إيه',charFear:'خايف من إيه',charContra:'التناقض',charVoice:'كلامه إزاي',del:'امسح',confirmDel:'متأكد؟ مفيش رجوع.',cvDesc:'وصف الغلاف',cvDescPh:'اكتب شكل الغلاف اللي في دماغك: قمر ورا البحر، ألوان غامقة، إحساس هادي، فخم...',cvMake:'صمّم من الوصف',cvAgain:'٣ أشكال تانية',cvManual:'تحكم يدوي',cvNoSig:'الوصف مفيهوش كلمات معروفة، فاللوحة اتبنت من حروف الوصف نفسه. جرّب كلمات زي: قمر، بحر، دم، مدينة، صحرا، حب، رعب، فضا، صمت، هادي، غامق، دافي، فخم.',pngReady:'صورة الغلاف جاهزة',sheetTitle:'ورقة التنفيذ',sheetSub:'اكتب هنا على طول: خطوات الأداة متكتبة في الورقة، امسح السطر وابدأ. الورقة بتتحفظ لوحدها، والتصدير PDF من نفس المكان.',sheetClear:'امسح الورقة',roomCover:'صمّم غلاف من اللي كتبته',pdfReady:'ملف PDF جاهز',pdfSave:'احفظ الملف',pdfShare:'شارك الملف',pdfHint:'لو التنزيل مفتحش، دوس «احفظ الملف» واختار «حفظ في الملفات». الملف بيترسم جوه الصفحة نفسها، مفيش خدمة خارجية.',pdfEmpty:'اكتب الأول وبعدها صدّر',txtReady:'ملف نص جاهز',close:'اقفل',noEn:'النسخة الإنجليزية من النص ده لسه مش كاملة، فبنعرض العربي.'},
-en:{brand:'Basel Pen',navHome:'Home',navLib:'Library',navTools:'Tools',navRoom:'Writing room',eyebrow:'A library and a writing room',h1:'From a first idea to a <span>finished file</span>',lead:'Every writing technique in one place, an editor that exports PDF, a cover designer, and tools that unblock you when you stall.',searchPh:'What do you want to write?',searchGo:'Take me',pickSec:'Pick what you are writing',pickSecSub:'Each square opens its section: techniques, examples and the tools that fit.',footNote:'Everything runs in the browser, no sign-up.',footRight:'Write, edit, export.',copied:'Copied',needInput:'Fill the first field',noRes:'Nothing close. Try another word.',secTech:'Techniques',secTools:'Tools for this section',secEx:'Ready examples',secAll:'All techniques in this section',openTool:'Open tool',readMore:'Read',back:'Back',filterAll:'All',tech:'Technique',searchRes:'Closest to what you asked',goSection:'Open section',goTool:'Open tool',toolsTitle:'Tools',toolsSub:'Seven tools on local rules in your browser: each one gives you a full draft to start from and edit.',toolNeed:'Fill the first input, then run it',generate:'Build the draft',again:'Try again',copy:'Copy',copyAll:'Copy all',result:'Result',roomTitle:'Writing room',roomSub:'A full editor: font, size, headings, alignment, spacing. PDF export from this page.',exportPdf:'Export PDF',exportTxt:'Download text',saved:'Saved',words:'words',chars:'characters',placeholderEd:'Start here... or hit Unblock if you are stuck.',coverTitle:'Cover designer',coverSub:'A cover for a novel or short story: title, author, palette, layout, then download the image.',title:'Title',subtitle:'Subtitle line',author:'Author',layout:'Layout',palette:'Palette',downloadPng:'Download PNG',shuffle:'Another palette',coverNote:'The cover is built from your words by local rules on a canvas: no AI model, no outside service. Each shape is computed from the description itself.',unblockTitle:'Unblock',unblockSub:'No blank page: pick what you are writing and where you are stuck, and get three angles plus a five-minute exercise.',what:'What are you writing?',stuck:'Where are you stuck?',giveMe:'Give me angles',timer:'Start 5 minutes',timerStop:'Stop',angles:'Angles to start from',exercise:'Five-minute exercise',prompt:'An opening line to steal',langNote:'English for the interface and the library',themeNote:'Theme',aiNote:'Every tool here runs on local rules inside the browser. No AI model, no outside service.',railTitle:'Sections and tools',writeT:'Write',writeS:'A blank sheet, cursor ready',rAll:'All techniques in this section',rTools:'Tools in this section',rIdeas:'Ideas and unblock',projTitle:'Projects',projSub:'One project holds the idea, the characters, the notes, the drafts and the covers, and exports as one file you can bring back any time.',projNew:'New project',projImport:'Import a project',projEmpty:'No projects yet. Make one and start.',projNoIdea:'No idea yet',projChars:'characters',projDrafts:'drafts',projCovers:'covers',projAuto:'Everything saves itself on your device.',projExport:'Export the project',projDelete:'Delete the project',projName:'Project name',projIdea:'The idea',projNotes:'Notes',projAddChar:'Character',projAddDraft:'the draft in the writing room',projOpenDraft:'Open in the writing room',projSaveCover:'Save this cover in the project',projExported:'Project file ready',projImported:'Project added',projBadFile:'That file is not a project file',projNoDraft:'The writing room is empty',projNoDrafts:'No saved drafts',projNoCovers:'No saved covers',projPickFirst:'Make a project first',projCoverSaved:'Cover saved in the project',charName:'Name',charWant:'Wants',charFear:'Fears',charContra:'The contradiction',charVoice:'How they talk',del:'Delete',confirmDel:'Sure? This cannot be undone.',cvDesc:'Cover description',cvDescPh:'Describe the cover in your own words: a moon behind the sea, dark colours, calm and luxe...',cvMake:'Design from the description',cvAgain:'Three more',cvManual:'Manual controls',cvNoSig:'No known words in that description, so the design was built from the letters themselves. Try words like: moon, sea, blood, city, desert, love, horror, space, silence, calm, dark, warm, luxe.',pngReady:'Cover image ready',sheetTitle:'The work sheet',sheetSub:'Write straight in here: the tool steps are already written in the sheet, clear a line and start. It saves itself, and the PDF export is right here.',sheetClear:'Clear the sheet',roomCover:'Design a cover from what you wrote',pdfReady:'PDF ready',pdfSave:'Save the file',pdfShare:'Share the file',pdfHint:'If the download does not open, tap Save the file and choose Save to Files. The file is built inside the page itself, no outside service.',pdfEmpty:'Write something first, then export',txtReady:'Text file ready',close:'Close',noEn:'The English text for this entry is not complete yet, so the Arabic is shown.'}
+ar:{brand:'باسل بن',navHome:'الرئيسية',navLib:'المكتبة',navTools:'الأدوات',navRoom:'مساحة الكتابة',eyebrow:'مكتبة ومساحة كتابة',h1:'اكتب من أول فكرة لحد <span>ملف جاهز</span>',lead:'كل تقنيات الكتابة في مكان واحد، ومحرر بيكتب فيه ويطلّع PDF، ومصمم أغلفة، وأدوات بتفكّ القفل لما تقف.',searchPh:'عايز تكتب إيه؟',searchGo:'روّحني',pickSec:'اختار نوع الكتابة',pickSecSub:'كل مربع بيفتح قسمه: التقنيات، الأمثلة، والأدوات اللي تخصه.',footNote:'كل حاجة بتشتغل في المتصفح من غير تسجيل.',footRight:'اكتب، عدّل، صدّر.',copied:'اتنسخ',needInput:'اكتب الحاجة الأولى',noRes:'مفيش نتيجة قريبة، جرّب كلمة تانية',secTech:'التقنيات',secTools:'أدوات القسم',secEx:'أمثلة جاهزة',secAll:'كل تقنيات القسم',openTool:'افتح الأداة',readMore:'اقرا',back:'رجوع',filterAll:'الكل',tech:'تقنية',searchRes:'أقرب حاجة لسؤالك',goSection:'افتح القسم',goTool:'افتح الأداة',toolsTitle:'الأدوات',toolsSub:'سبع أدوات بقواعد محلية في المتصفح: بتديك مسودة كاملة تبدأ منها وتعدّل عليها.',toolNeed:'اكتب المدخل الأول وبعدها اضغط',generate:'اعمل المسودة',again:'جرّب تاني',copy:'انسخ',copyAll:'انسخ الكل',result:'النتيجة',roomTitle:'مساحة الكتابة',roomSub:'محرر كامل: خط، حجم، عناوين، محاذاة، تباعد. والتصدير PDF من نفس الصفحة.',exportPdf:'تصدير PDF',exportTxt:'تنزيل نص',saved:'محفوظ',words:'كلمة',chars:'حرف',placeholderEd:'ابدأ من هنا... أو دوس «فك القفل» لو واقف.',coverTitle:'مصمم الأغلفة',coverSub:'غلاف لرواية أو قصة قصيرة: عنوان، مؤلف، لوحة ألوان، وترتيب — وتنزيل صورة.',title:'العنوان',subtitle:'سطر تحت العنوان',author:'اسم المؤلف',layout:'الترتيب',palette:'لوحة الألوان',downloadPng:'تنزيل صورة PNG',shuffle:'لوحة تانية',coverNote:'الغلاف بيتولّد من كلماتك بقواعد محلية على كانفس: مفيش موديل ذكاء اصطناعي ولا خدمة خارجية، وكل شكل بيتحسب من الوصف نفسه.',unblockTitle:'فك القفل',unblockSub:'مش هنسيبك قصاد صفحة بيضا: اختار نوع الكتابة واللي واقفك، وهات ٣ زوايا وتمرين ٥ دقايق.',what:'بتكتب إيه؟',stuck:'واقف فين؟',giveMe:'هات زوايا',timer:'ابدأ ٥ دقايق',timerStop:'وقّف',angles:'زوايا تبدأ منها',exercise:'تمرين ٥ دقايق',prompt:'جملة افتتاحية جاهزة',langNote:'الإنجليزية للواجهة والمكتبة',themeNote:'الوضع',aiNote:'كل الأدوات هنا بتشتغل بقواعد محلية جوه المتصفح: مفيش أي موديل ذكاء اصطناعي ولا اتصال بخدمة خارجية.',railTitle:'الأقسام والأدوات',writeT:'اكتب',writeS:'صفحة بيضا، المؤشر جاهز',rAll:'كل تقنيات القسم',rTools:'أدوات القسم',rIdeas:'أفكار وفك القفل',charAssist:'مساعد الشخصيات',charAssistSub:'اكتب سطرين عن الشخصية، وتطلعلك ورقة كاملة: عايز إيه، خايف من إيه، التناقض، وكلامه إزاي — وتتحفظ في المشروع.',charDesc:'سطرين عن الشخصية',charDescPh:'مثال: ياسين، ٣٠ سنة، بطل، خايف، وبيحب البحر.',charMake:'اعمل الورقة',charLines:'جمل من كلامه',charSave:'احفظ في المشروع',charSaved:'الشخصية اتسجلت في المشروع',charNone:'مفيش شخصيات في المشروع ده لسه',charSide:'الشخصيات',projCharsTitle:'الشخصيات',projDraftsTitle:'المسودات',projCoversTitle:'الأغلفة',projTitle:'المشاريع',projSub:'مشروع واحد فيه الفكرة والشخصيات والملاحظات والمسودات والأغلفة، وبيتصدّر ملف واحد ترجّعه في أي وقت.',projNew:'مشروع جديد',projImport:'استورد مشروع',projEmpty:'مفيش مشاريع لسه. اعمل مشروع وابدأ.',projNoIdea:'لسه مفيش فكرة',projChars:'شخصية',projDrafts:'مسودة',projCovers:'غلاف',projAuto:'كل حاجة بتتحفظ لوحدها على جهازك.',projExport:'صدّر المشروع',projDelete:'امسح المشروع',projName:'اسم المشروع',projIdea:'الفكرة',projNotes:'ملاحظات',projAddChar:'شخصية',projAddDraft:'المسودة اللي في مساحة الكتابة',projOpenDraft:'افتح في مساحة الكتابة',projSaveCover:'احفظ الغلاف في المشروع',projExported:'ملف المشروع جاهز',projImported:'اتضاف المشروع',projBadFile:'الملف ده مش ملف مشروع',projNoDraft:'مساحة الكتابة فاضية',projNoDrafts:'مفيش مسودات محفوظة',projNoCovers:'مفيش أغلفة محفوظة',projPickFirst:'اعمل مشروع الأول',projCoverSaved:'الغلاف اتسجل في المشروع',charName:'الاسم',charWant:'عايز إيه',charFear:'خايف من إيه',charContra:'التناقض',charVoice:'كلامه إزاي',del:'امسح',confirmDel:'متأكد؟ مفيش رجوع.',cvDesc:'وصف الغلاف',cvDescPh:'اكتب شكل الغلاف اللي في دماغك: قمر ورا البحر، ألوان غامقة، إحساس هادي، فخم...',cvMake:'صمّم من الوصف',cvAgain:'٣ أشكال تانية',cvManual:'تحكم يدوي',cvNoSig:'الوصف مفيهوش كلمات معروفة، فاللوحة اتبنت من حروف الوصف نفسه. جرّب كلمات زي: قمر، بحر، دم، مدينة، صحرا، حب، رعب، فضا، صمت، هادي، غامق، دافي، فخم.',pngReady:'صورة الغلاف جاهزة',sheetTitle:'ورقة التنفيذ',sheetSub:'اكتب هنا على طول: خطوات الأداة متكتبة في الورقة، امسح السطر وابدأ. الورقة بتتحفظ لوحدها، والتصدير PDF من نفس المكان.',sheetClear:'امسح الورقة',roomCover:'صمّم غلاف من اللي كتبته',pdfReady:'ملف PDF جاهز',pdfSave:'احفظ الملف',pdfShare:'شارك الملف',pdfHint:'لو التنزيل مفتحش، دوس «احفظ الملف» واختار «حفظ في الملفات». الملف بيترسم جوه الصفحة نفسها، مفيش خدمة خارجية.',pdfEmpty:'اكتب الأول وبعدها صدّر',txtReady:'ملف نص جاهز',close:'اقفل',noEn:'النسخة الإنجليزية من النص ده لسه مش كاملة، فبنعرض العربي.'},
+en:{brand:'Basel Pen',navHome:'Home',navLib:'Library',navTools:'Tools',navRoom:'Writing room',eyebrow:'A library and a writing room',h1:'From a first idea to a <span>finished file</span>',lead:'Every writing technique in one place, an editor that exports PDF, a cover designer, and tools that unblock you when you stall.',searchPh:'What do you want to write?',searchGo:'Take me',pickSec:'Pick what you are writing',pickSecSub:'Each square opens its section: techniques, examples and the tools that fit.',footNote:'Everything runs in the browser, no sign-up.',footRight:'Write, edit, export.',copied:'Copied',needInput:'Fill the first field',noRes:'Nothing close. Try another word.',secTech:'Techniques',secTools:'Tools for this section',secEx:'Ready examples',secAll:'All techniques in this section',openTool:'Open tool',readMore:'Read',back:'Back',filterAll:'All',tech:'Technique',searchRes:'Closest to what you asked',goSection:'Open section',goTool:'Open tool',toolsTitle:'Tools',toolsSub:'Seven tools on local rules in your browser: each one gives you a full draft to start from and edit.',toolNeed:'Fill the first input, then run it',generate:'Build the draft',again:'Try again',copy:'Copy',copyAll:'Copy all',result:'Result',roomTitle:'Writing room',roomSub:'A full editor: font, size, headings, alignment, spacing. PDF export from this page.',exportPdf:'Export PDF',exportTxt:'Download text',saved:'Saved',words:'words',chars:'characters',placeholderEd:'Start here... or hit Unblock if you are stuck.',coverTitle:'Cover designer',coverSub:'A cover for a novel or short story: title, author, palette, layout, then download the image.',title:'Title',subtitle:'Subtitle line',author:'Author',layout:'Layout',palette:'Palette',downloadPng:'Download PNG',shuffle:'Another palette',coverNote:'The cover is built from your words by local rules on a canvas: no AI model, no outside service. Each shape is computed from the description itself.',unblockTitle:'Unblock',unblockSub:'No blank page: pick what you are writing and where you are stuck, and get three angles plus a five-minute exercise.',what:'What are you writing?',stuck:'Where are you stuck?',giveMe:'Give me angles',timer:'Start 5 minutes',timerStop:'Stop',angles:'Angles to start from',exercise:'Five-minute exercise',prompt:'An opening line to steal',langNote:'English for the interface and the library',themeNote:'Theme',aiNote:'Every tool here runs on local rules inside the browser. No AI model, no outside service.',railTitle:'Sections and tools',writeT:'Write',writeS:'A blank sheet, cursor ready',rAll:'All techniques in this section',rTools:'Tools in this section',rIdeas:'Ideas and unblock',charAssist:'Character assistant',charAssistSub:'Two lines about a character and you get a full sheet: what they want, what they fear, the contradiction, how they talk. It saves into the project.',charDesc:'Two lines about the character',charDescPh:'e.g. Yassin, 30, the lead, afraid, and he loves the sea.',charMake:'Build the sheet',charLines:'Lines in their voice',charSave:'Save to the project',charSaved:'Character saved in the project',charNone:'No characters in this project yet',charSide:'Characters',projCharsTitle:'Characters',projDraftsTitle:'Drafts',projCoversTitle:'Covers',projTitle:'Projects',projSub:'One project holds the idea, the characters, the notes, the drafts and the covers, and exports as one file you can bring back any time.',projNew:'New project',projImport:'Import a project',projEmpty:'No projects yet. Make one and start.',projNoIdea:'No idea yet',projChars:'characters',projDrafts:'drafts',projCovers:'covers',projAuto:'Everything saves itself on your device.',projExport:'Export the project',projDelete:'Delete the project',projName:'Project name',projIdea:'The idea',projNotes:'Notes',projAddChar:'Character',projAddDraft:'the draft in the writing room',projOpenDraft:'Open in the writing room',projSaveCover:'Save this cover in the project',projExported:'Project file ready',projImported:'Project added',projBadFile:'That file is not a project file',projNoDraft:'The writing room is empty',projNoDrafts:'No saved drafts',projNoCovers:'No saved covers',projPickFirst:'Make a project first',projCoverSaved:'Cover saved in the project',charName:'Name',charWant:'Wants',charFear:'Fears',charContra:'The contradiction',charVoice:'How they talk',del:'Delete',confirmDel:'Sure? This cannot be undone.',cvDesc:'Cover description',cvDescPh:'Describe the cover in your own words: a moon behind the sea, dark colours, calm and luxe...',cvMake:'Design from the description',cvAgain:'Three more',cvManual:'Manual controls',cvNoSig:'No known words in that description, so the design was built from the letters themselves. Try words like: moon, sea, blood, city, desert, love, horror, space, silence, calm, dark, warm, luxe.',pngReady:'Cover image ready',sheetTitle:'The work sheet',sheetSub:'Write straight in here: the tool steps are already written in the sheet, clear a line and start. It saves itself, and the PDF export is right here.',sheetClear:'Clear the sheet',roomCover:'Design a cover from what you wrote',pdfReady:'PDF ready',pdfSave:'Save the file',pdfShare:'Share the file',pdfHint:'If the download does not open, tap Save the file and choose Save to Files. The file is built inside the page itself, no outside service.',pdfEmpty:'Write something first, then export',txtReady:'Text file ready',close:'Close',noEn:'The English text for this entry is not complete yet, so the Arabic is shown.'}
 };
 function T(k){var d=I18N[L];return d[k]!=null?d[k]:I18N.ar[k]}
 function applyLang(){
@@ -1012,7 +1012,7 @@ html+='<span class="sep"></span>';
 html+='<button class="tb" data-cmd="undo">↺</button><button class="tb" data-cmd="redo">↻</button><button class="tb" id="edClear">🗑</button>';
 html+='</div>';
 html+='<div class="editorbox"><div id="editorPage" contenteditable="true" spellcheck="true" data-ph="'+esc(T('placeholderEd'))+'"></div></div>';
-html+='<div class="edfoot"><span id="edCount">0 '+T('words')+' · 0 '+T('chars')+'</span><span id="edSaved">'+T('saved')+'</span><span style="flex:1"></span><button class="btn ghost sm" id="edCover">'+T('roomCover')+'</button><button class="btn ghost sm" id="edTxt">'+T('exportTxt')+'</button><button class="btn primary sm" id="edPdf">'+T('exportPdf')+'</button></div>';
+html+='<div class="edfoot"><span id="edCount">0 '+T('words')+' · 0 '+T('chars')+'</span><span id="edSaved">'+T('saved')+'</span><span style="flex:1"></span><button class="btn ghost sm" id="edChars">'+T('charSide')+'</button><button class="btn ghost sm" id="edCover">'+T('roomCover')+'</button><button class="btn ghost sm" id="edTxt">'+T('exportTxt')+'</button><button class="btn primary sm" id="edPdf">'+T('exportPdf')+'</button></div>';
 html+='<div id="edOut" hidden></div>';
 body.innerHTML=html;
 body.setAttribute('data-built','1');
@@ -1043,6 +1043,7 @@ $('#edLine').addEventListener('change',function(){ed.style.lineHeight=this.value
 $('#edClear').addEventListener('click',function(){if(confirm(L==='en'?'Clear the page?':'تمسح الصفحة؟')){ed.innerHTML='';store('bp_doc','');updateCounts()}});
 $('#edPdf').addEventListener('click',pdfExport);
 $('#edTxt').addEventListener('click',txtExport);
+$('#edChars').addEventListener('click',charsDrawer);
 $('#edCover').addEventListener('click',function(){
 var txt=((ed.innerText!=null?ed.innerText:ed.textContent)||'').trim();
 var lines=txt.split(/\n+/).filter(function(x){return x.trim()});
@@ -1714,20 +1715,21 @@ rd.readAsText(f);
 function charCard(c,i){
 var f=function(k,label){return '<div class="field"><label>'+label+'</label><input data-ck="'+k+'" data-ci="'+i+'" value="'+esc(c[k]||'')+'"></div>'};
 return '<div class="pchar" data-ci="'+i+'"><div class="pcharhead"><strong>'+esc(c.name||T('charName'))+'</strong><button class="copybtn" data-cdel="'+i+'">'+T('del')+'</button></div>'+
-f('name',T('charName'))+f('want',T('charWant'))+f('fear',T('charFear'))+f('contra',T('charContra'))+f('voice',T('charVoice'))+'</div>';
+f('name',T('charName'))+f('want',T('charWant'))+f('fear',T('charFear'))+f('contra',T('charContra'))+f('voice',T('charVoice'))+((c.lines||[]).length?'<div class="small">'+c.lines.map(function(x){return esc(x)}).join('<br>')+'</div>':'')+'</div>';
 }
 function renderProject(id){
 var body=$('#projectBody');if(!body)return;
 var p=pById(id);if(!p){location.hash='#/projects';return}
 store('bp_pactive',p.id);
-var h='<div class="sec-head"><a class="btn ghost sm" href="#/projects">← '+T('back')+'</a><h2>'+esc(p.name)+'</h2><p class="hint">'+T('projAuto')+'</p></div>';
+var h='<div class="field-row"><a class="btn ghost sm" href="#/projects">← '+T('back')+'</a></div>';
+h+='<div class="sec-head"><h2>'+esc(p.name)+'</h2><p class="hint">'+T('projAuto')+'</p></div>';
 h+='<div class="field-row"><button class="btn ghost sm" id="pExport">'+T('projExport')+'</button><button class="btn ghost sm" id="pDel">'+T('projDelete')+'</button></div>';
 h+='<div class="psect"><h3>'+T('projName')+'</h3><input class="pname" id="pName" value="'+esc(p.name)+'"></div>';
 h+='<div class="psect"><h3>'+T('projIdea')+'</h3><textarea id="pIdea" rows="4">'+esc(p.idea||'')+'</textarea></div>';
-h+='<div class="psect"><h3>'+T('projChars')+'</h3><div id="pChars">'+(p.chars||[]).map(charCard).join('')+'</div><button class="btn ghost sm" id="pAddChar">+ '+T('projAddChar')+'</button></div>';
+h+='<div class="psect"><h3>'+T('projCharsTitle')+'</h3><div id="pChars">'+(p.chars||[]).map(charCard).join('')+'</div><button class="btn ghost sm" id="pAddChar">+ '+T('projAddChar')+'</button></div>';
 h+='<div class="psect"><h3>'+T('projNotes')+'</h3><textarea id="pNotes" rows="5">'+esc(p.notes||'')+'</textarea></div>';
-h+='<div class="psect"><h3>'+T('projDrafts')+'</h3><div id="pDrafts"></div><button class="btn ghost sm" id="pAddDraft">+ '+T('projAddDraft')+'</button></div>';
-h+='<div class="psect"><h3>'+T('projCovers')+'</h3><div class="pcovers" id="pCovers"></div></div>';
+h+='<div class="psect"><h3>'+T('projDraftsTitle')+'</h3><div id="pDrafts"></div><button class="btn ghost sm" id="pAddDraft">+ '+T('projAddDraft')+'</button></div>';
+h+='<div class="psect"><h3>'+T('projCoversTitle')+'</h3><div class="pcovers" id="pCovers"></div></div>';
 h+='<div id="pOut"></div>';
 body.innerHTML=h;
 var save=function(){pPut(p)};
@@ -1742,9 +1744,7 @@ if(p.chars[i]){p.chars[i][k]=inp.value;save();if(k==='name'){var hd=inp.closest(
 $$('#pChars [data-cdel]').forEach(function(b){
 b.addEventListener('click',function(){p.chars.splice(parseInt(b.getAttribute('data-cdel'),10),1);save();renderProject(p.id)});
 });
-$('#pAddChar').addEventListener('click',function(){
-p.chars=p.chars||[];p.chars.push({name:'',want:'',fear:'',contra:'',voice:''});save();renderProject(p.id);
-});
+$('#pAddChar').addEventListener('click',charPanel);
 $('#pAddDraft').addEventListener('click',function(){
 var doc=store('bp_doc')||'';
 var tmp=document.createElement('div');tmp.innerHTML=doc;
@@ -1792,4 +1792,121 @@ p.covers=p.covers||[];
 p.covers.unshift({id:'c'+Date.now().toString(36),title:coverState.title||'',data:t.toDataURL('image/jpeg',0.72),at:Date.now()});
 pPut(p);
 alert(T('projCoverSaved'));
+}
+var CROLE={
+'بطل':{ar:{want:'يرجّع حاجة خسرها، أو يثبت إنه مش نسخة من اللي سبقه',fear:'إنه يتحوّل للشخص اللي بيكرهه',voice:'جمل قصيرة، بيسأل أكتر ما بيجاوب، ويسكت في نص الكلام'},en:{want:'to get back something they lost, or prove they are not a copy of whoever came before',fear:'turning into the person they hate',voice:'short sentences, asks more than answers, goes quiet mid-thought'}},
+'شرير':{ar:{want:'يسيطر، أو يثبت إنه أذكى من الكل',fear:'إنه يبان ضعيف قدام الناس',voice:'كلام واثق، جمل فيها تبرير، وبيقول «أنا» كتير'},en:{want:'control, or proof that they are the smartest in the room',fear:'looking weak in front of people',voice:'confident, justifies itself, says "I" a lot'}},
+'ام':{ar:{want:'تحمي اللي فاضل من عيلتها',fear:'إنها تخسرهم زي ما خسرت غيرهم',voice:'بترد بسؤال، وبتحكي بالتفاصيل الصغيرة'},en:{want:'to protect whoever is left in the family',fear:'losing them the way they lost someone before',voice:'answers with a question, talks in small details'}},
+'اب':{ar:{want:'يسيب اسم يفتخر بيه',fear:'إنه يبان فاشل في نظر ابنه',voice:'كلام قليل، أوامر بصيغة نصيحة، وسكوت أطول من الكلام'},en:{want:'to leave a name worth being proud of',fear:'looking like a failure in their child’s eyes',voice:'few words, orders dressed as advice, silence longer than speech'}},
+'صاحب':{ar:{want:'يفضل جنب البطل مهما حصل',fear:'إنه يبقى الخيار التاني',voice:'بيرمي نكتة وسط الجد، وبيتكلم بسرعة'},en:{want:'to stay next to the lead whatever happens',fear:'being the second choice',voice:'drops a joke into a serious moment, talks fast'}},
+'طفل':{ar:{want:'حد ياخده على جد',fear:'الصوت العالي',voice:'أسئلة مباشرة بلا مقدمات، وبيعيد السؤال لو محدش رد'},en:{want:'to be taken seriously by one adult',fear:'loud voices',voice:'direct questions with no lead-in, repeats the question if nobody answers'}},
+'غريب':{ar:{want:'يوصل لحاجة من غير ما حد يعرف بيه',fear:'إنه ينكشف',voice:'كلام ناقص، بيبدأ من نص الحكاية، ومحدش عارف هو مين'},en:{want:'to get something without anyone knowing',fear:'being found out',voice:'half sentences, starts mid-story, nobody knows who they are'}}
+};
+var CROLEW=[['بطل','بطل'],['بطله','بطل'],['شرير','شرير'],['خصم','شرير'],['عدو','شرير'],['ام','ام'],['امه','ام'],['اب','اب'],['ابوه','اب'],['صاحب','صاحب'],['صديق','صاحب'],['طفل','طفل'],['طفله','طفل'],['ولد','طفل'],['بنت صغيره','طفل'],['غريب','غريب'],['hero','بطل'],['villain','شرير'],['mother','ام'],['father','اب'],['friend','صاحب'],['child','طفل'],['stranger','غريب']];
+var CTRAIT={
+'خايف':{ar:{contra:'بيخاف، وبيعمل نفسه اللي مش خايف قدام الناس',voice:'بيقطع جمله ويصحّحها'},en:{contra:'is afraid, and performs fearlessness in front of people',voice:'cuts their own sentences and restarts them'}},
+'قاسي':{ar:{contra:'قاسي في الكلام، طري في اللي بيعمله لما محدش شايف',voice:'جمل أمرية قصيرة'},en:{contra:'hard in speech, soft in what they do when nobody watches',voice:'short orders'}},
+'طيب':{ar:{contra:'طيب زيادة، وبيعرف يستغل طيبته',voice:'بيعتذر كتير وبيبدأ بـ«معلش»'},en:{contra:'kind to a fault, and knows how to use it',voice:'apologises a lot, opens with "sorry"'}},
+'ذكي':{ar:{contra:'ذكي، وبيستعمل ذكاه في إخفاء الحقيقة',voice:'بيجاوب بسؤال أدق'},en:{contra:'smart, and uses it to hide the truth',voice:'answers with a sharper question'}},
+'عصبي':{ar:{contra:'عصبي، وبيهدى بسرعة بعد ما يوطّي صوته',voice:'جمل مقطوعة، وبيرفع صوته على آخر كلمة'},en:{contra:'quick to anger, and calms the moment their voice drops',voice:'clipped lines, voice rises on the last word'}},
+'هادي':{ar:{contra:'هادي لدرجة إن سكوته بيخوّف',voice:'كلام بطيء، وفترات سكوت طويلة'},en:{contra:'so calm their silence is frightening',voice:'slow speech, long pauses'}},
+'كذاب':{ar:{contra:'بيكدب في التفاصيل عشان يخفي حقيقة واحدة',voice:'تفاصيل كتير مش محتاجة، وأرقام دقيقة'},en:{contra:'lies about details to hide one truth',voice:'unnecessary detail, suspiciously exact numbers'}},
+'حزين':{ar:{contra:'حزين، وبيحكي عنه كإنه بيهزر',voice:'بيكمل الجملة اللي وقفت، وبينسي اسمها'},en:{contra:'grieving, and talks about it like a joke',voice:'picks up dropped sentences, forgets names'}},
+'طموح':{ar:{contra:'طموح، وبيمشي على ناس تانية من غير ما يبص',voice:'كلام عن المستقبل أكتر من الحاضر'},en:{contra:'ambitious, and walks over people without looking',voice:'talks about the future more than now'}},
+'ساخر':{ar:{contra:'ساخر عشان ميقولش إنه متضايق',voice:'تعليق ساخر بعد كل جملة جد'},en:{contra:'mocks things so they never have to say they are hurt',voice:'a joke after every serious line'}},
+'اناني':{ar:{contra:'أناني، وبيبرر بأنه بيعمل كده عشان حد تاني',voice:'بيحوّل أي موضوع لنفسه في نص الجملة'},en:{contra:'selfish, and justifies it as doing it for someone else',voice:'turns any subject back to themselves mid-line'}},
+'غامض':{ar:{contra:'غامض، وبيقول الحقيقة لما حد يزنقه',voice:'إجابات ناقصة، وبيسيب آخر الجملة'},en:{contra:'opaque, and tells the truth only when cornered',voice:'incomplete answers, drops the end of sentences'}}
+};
+var CTRAITW=[['خايف','خايف'],['خوف','خايف'],['قاسي','قاسي'],['طيب','طيب'],['ذكي','ذكي'],['عصبي','عصبي'],['هادي','هادي'],['كذاب','كذاب'],['حزين','حزين'],['طموح','طموح'],['ساخر','ساخر'],['اناني','اناني'],['غامض','غامض'],['afraid','خايف'],['scared','خايف'],['hard','قاسي'],['kind','طيب'],['smart','ذكي'],['angry','عصبي'],['calm','هادي'],['liar','كذاب'],['sad','حزين'],['ambitious','طموح'],['sarcastic','ساخر'],['selfish','اناني'],['secretive','غامض']];
+function charSheet(txt){
+var t=norm(txt),en=(L==='en');
+var name='';
+var m=t.match(/(?:اسمه|اسمها|اسم الشخصيه|name is|called)\s+([^\s،,.]+)/);
+if(m)name=m[1];
+if(!name){
+var parts=String(txt||'').split(/[\s،,.!?]+/).filter(function(x){return x.length>1});
+name=parts[0]||(en?'Unnamed':'بلا اسم');
+}
+var role='';
+for(var i=0;i<CROLEW.length;i++){if(t.indexOf(CROLEW[i][0])>=0){role=CROLEW[i][1];break}}
+if(!role)role='بطل';
+var traits=[];
+for(var j=0;j<CTRAITW.length;j++){if(t.indexOf(CTRAITW[j][0])>=0&&traits.indexOf(CTRAITW[j][1])<0)traits.push(CTRAITW[j][1])}
+var R=CROLE[role]||CROLE['بطل'],L1=R[en?'en':'ar'];
+var contra='',voice=L1.voice;
+if(traits.length){
+var T1=CTRAIT[traits[0]][en?'en':'ar'];
+contra=T1.contra;voice+=' · '+T1.voice;
+if(traits[1]){var T2=CTRAIT[traits[1]][en?'en':'ar'];contra+=' · '+T2.contra}
+}else{
+contra=en?'Wants one thing and does another, and never says why.':'عايز حاجة وبيعمل عكسها، وعمره ما بيقول ليه.';
+}
+var lines=charLines(name,role,traits[0]||'',en);
+return {name:name,want:L1.want,fear:L1.fear,contra:contra,voice:voice,lines:lines,role:role};
+}
+function charLines(name,role,tr,en){
+var N=name;
+if(en){
+return ['"I am not asking you to believe me. I am asking you to wait."',
+'"You keep saying my name like it is a warning."',
+'"I did the thing I said I would never do. Write that down."'];
+}
+var base=[
+['«أنا مش بطلب منك تصدّقني، بطلب منك تستنى.»','«بتقول اسمي كإنه تحذير.»','«عملت الحاجة اللي قلت مش هعملها. اكتبها.»'],
+['«مش خايف منك، خايف من اللي هعمله بعد ما تمشي.»','«انت بتشرحلي حاجة أنا عارفها من زمان.»','«سيبني أقولها مرة واحدة وخلاص.»'],
+['«البيت ده مش بيتي، بس أنا اللي بدفع فيه.»','«مفيش حد سألني، فمش هقول.»','«لو كنت مكاني كنت عملت نفس الحاجة، وده اللي بيخوّفني.»']
+];
+var k=role==='شرير'?2:(role==='ام'||role==='اب'?1:0);
+if(tr==='ساخر')return ['«طبعاً، كل حاجة تمام، ومفيش حاجة محتاجة تتقال.»','«أنا مبسوط جداً، شوف وشي.»','«متقلقش، أنا اتعودت.»'];
+if(tr==='خايف')return ['«مش عايز أتكلم في الموضوع ده دلوقتي.»','«انت متأكد إن محدش سمعنا؟»','«أنا بخير، بس مش دلوقتي.»'];
+return base[k];
+}
+function charPanel(){
+var p=pActive();
+if(!p){alert(T('projPickFirst'));location.hash='#/projects';return}
+var en=(L==='en');
+drawerEl=drawerEl||$('#drawer');
+$('#sheet').innerHTML='<button class="close" data-close="1" aria-label="'+T('close')+'">✕</button><h2>'+T('charAssist')+'</h2><p class="hint">'+T('charAssistSub')+'</p>'+
+'<div class="field"><label for="chDesc">'+T('charDesc')+'</label><textarea id="chDesc" rows="4" placeholder="'+esc(T('charDescPh'))+'"></textarea></div>'+
+'<div class="field-row"><button class="btn primary" id="chMake">'+T('charMake')+'</button></div><div id="chOut"></div>';
+drawerEl.classList.add('on');drawerEl.setAttribute('aria-hidden','false');
+document.body.style.overflow='hidden';
+$('#chMake').addEventListener('click',function(){
+var v=$('#chDesc').value.trim();
+if(!v){alert(T('needInput'));return}
+var s=charSheet(v);
+var box=$('#chOut');
+box.innerHTML='<div class="pchar"><strong>'+esc(s.name)+'</strong>'+
+'<div class="block"><h4>'+T('charWant')+'</h4><p>'+esc(s.want)+'</p></div>'+
+'<div class="block"><h4>'+T('charFear')+'</h4><p>'+esc(s.fear)+'</p></div>'+
+'<div class="block"><h4>'+T('charContra')+'</h4><p>'+esc(s.contra)+'</p></div>'+
+'<div class="block"><h4>'+T('charVoice')+'</h4><p>'+esc(s.voice)+'</p></div>'+
+'<div class="block"><h4>'+T('charLines')+'</h4>'+s.lines.map(function(x){return '<p>'+esc(x)+'</p>'}).join('')+'</div>'+
+'<div class="field-row"><button class="btn primary sm" id="chSave">'+T('charSave')+'</button><button class="btn ghost sm" id="chAgain">'+T('again')+'</button></div></div>';
+$('#chAgain').addEventListener('click',function(){$('#chMake').click()});
+$('#chSave').addEventListener('click',function(){
+p.chars=p.chars||[];
+p.chars.push({name:s.name,want:s.want,fear:s.fear,contra:s.contra,voice:s.voice,lines:s.lines});
+pPut(p);closeDrawer();
+if(/^#\/p\//.test(location.hash))renderProject(p.id);
+alert(T('charSaved'));
+});
+});
+}
+function charsDrawer(){
+var p=pActive();
+if(!p||!(p.chars||[]).length){alert(T('charNone'));return}
+drawerEl=drawerEl||$('#drawer');
+var h='<button class="close" data-close="1" aria-label="'+T('close')+'">✕</button><h2>'+T('charSide')+'</h2><p class="hint">'+esc(p.name)+'</p>';
+p.chars.forEach(function(c){
+h+='<div class="pchar"><strong>'+esc(c.name||'')+'</strong>'+
+(c.want?'<p><b>'+T('charWant')+':</b> '+esc(c.want)+'</p>':'')+
+(c.fear?'<p><b>'+T('charFear')+':</b> '+esc(c.fear)+'</p>':'')+
+(c.contra?'<p><b>'+T('charContra')+':</b> '+esc(c.contra)+'</p>':'')+
+(c.voice?'<p><b>'+T('charVoice')+':</b> '+esc(c.voice)+'</p>':'')+
+((c.lines||[]).length?'<div class="small">'+c.lines.map(function(x){return esc(x)}).join('<br>')+'</div>':'')+'</div>';
+});
+$('#sheet').innerHTML=h;
+drawerEl.classList.add('on');drawerEl.setAttribute('aria-hidden','false');
+document.body.style.overflow='hidden';
 }</script></body></html> 
