@@ -1778,7 +1778,8 @@ if(!sq.getAttribute('data-built')){
 var html='';
 SECTIONS.forEach(function(s){
 var n=LIB.filter(function(x){return s.cats.indexOf(x.cat)>-1}).length;
-html+='<a class="sq" href="#/s/'+s.id+'"><span class="ico">'+s.ico+'</span><span class="cnt">'+n+' '+T('tech')+'</span><h3>'+esc(secName(s))+'</h3><span class="sub">'+esc(secSub(s))+'</span></a>';
+var cntTxt=(L==='en')?(n+(n===1?' technique':' techniques')):(n+' تقنية');
+html+='<a class="sq" href="#/s/'+s.id+'"><span class="ico">'+s.ico+'</span><span class="cnt">'+cntTxt+'</span><h3>'+esc(secName(s))+'</h3><span class="sub">'+esc(secSub(s))+'</span></a>';
 });
 EXTRA.forEach(function(x){
 html+='<a class="sq accent" href="'+x.route+'"><span class="ico">'+x.ico+'</span><span class="cnt">'+(L==='en'?'tool':'أداة')+'</span><h3>'+esc(L==='en'?x.en:x.ar)+'</h3><span class="sub">'+esc(L==='en'?x.sub_en:x.sub_ar)+'</span></a>';
