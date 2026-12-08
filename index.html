@@ -431,7 +431,18 @@ html{overflow-x:hidden}
 .cvvar.on{border-color:var(--accent)}
 .pdfbox{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:14px}
 .pdfbox strong{display:block;margin-bottom:10px;font-size:15px}
-.pdfbox .hint{margin:10px 0 0}</style></head><body><header class="top"><div class="wrap"><a class="brand" href="#/"><img class="avatar" id="avatar" alt="Basel" width="34" height="34"><span data-i18n="brand">باسل بن</span></a><nav class="nav"><a href="#/" data-i18n="navHome">الرئيسية</a><a href="#/library" data-i18n="navLib">المكتبة</a><a href="#/tools" data-i18n="navTools">الأدوات</a><a href="#/room" data-i18n="navRoom">مساحة الكتابة</a><button class="iconbtn menubtn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button><button class="iconbtn langbtn" id="langBtn" aria-label="Language">EN</button><button class="iconbtn themebtn" id="themeBtn" aria-label="Theme">☾</button></nav></div></header><div class="railscrim" id="railScrim" hidden></div><aside class="rail" id="rail" aria-hidden="true"><div class="rail-head"><strong data-i18n="railTitle">الأقسام والأدوات</strong><button class="iconbtn" id="railClose" aria-label="Close">✕</button></div><div class="rail-body" id="railBody"></div></aside><main id="app"><section id="view-home"><div class="wrap"><div class="hero"><div class="hero-top"><div class="hero-copy"><div class="eyebrow" data-i18n="eyebrow">مكتبة ومساحة كتابة</div><h1 data-i18n="h1">اكتب من أول فكرة لحد <span>ملف جاهز</span></h1><p class="lead" data-i18n="lead">كل تقنيات الكتابة في مكان واحد، ومحرر بيكتب فيه ويطلّع PDF، ومصمم أغلفة، وأدوات بتفكّ القفل لما تقف.</p></div></div><div class="searchwrap"><div class="searchbar"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="smart" type="search" data-i18n-ph="searchPh" placeholder="عايز تكتب إيه؟" autocomplete="off" aria-label="Search"><button class="go" id="smartGo" data-i18n="searchGo">روّحني</button></div><div class="sug" id="sug"></div></div></div><a class="writecard" id="writeCard" href="#/room"><span class="wc-ico">✍️</span><span class="wc-txt"><strong data-i18n="writeT">اكتب</strong><span data-i18n="writeS">صفحة بيضا، المؤشر جاهز</span></span><span class="wc-go">→</span></a><section id="home-squares"><div class="sec-head"><h2 data-i18n="pickSec">اختار نوع الكتابة</h2><p data-i18n="pickSecSub">كل مربع بيفتح قسمه: التقنيات، الأمثلة، والأدوات اللي تخصه.</p></div><div class="squares" id="squares"></div></section></div></section><section id="view-section" hidden><div class="wrap" id="sectionBody"></div></section><section id="view-library" hidden><div class="wrap" id="libraryBody"></div></section><section id="view-tools" hidden><div class="wrap" id="toolsBody"></div></section><section id="view-room" hidden><div class="wrap" id="roomBody"></div></section><section id="view-cover" hidden><div class="wrap" id="coverBody"></div></section><section id="view-unblock" hidden><div class="wrap" id="unblockBody"></div></section></main><footer><div class="wrap"><div><strong data-i18n="brand">باسل بن</strong> · <span data-i18n="footNote">كل حاجة بتشتغل في المتصفح من غير تسجيل.</span></div><div data-i18n="footRight">اكتب، عدّل، صدّر.</div></div></footer><div class="drawer" id="drawer" aria-hidden="true"><div class="scrim" data-close="1"></div><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div><div class="toast" id="toast"></div><script>function lzDec(b64){
+.pdfbox .hint{margin:10px 0 0}
+.plist{display:grid;gap:12px;margin-top:14px}
+.psect{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin-top:14px}
+.psect h3{font-size:16px;margin:0 0 10px}
+.psect textarea,.psect input.pname{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2);color:var(--ink);font:inherit;line-height:1.7}
+.pchar{border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:10px;background:var(--surface-2)}
+.pcharhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px}
+.pdraft{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+.pcovers{display:flex;gap:10px;flex-wrap:wrap}
+.pcover{position:relative}
+.pcover img{width:92px;height:138px;object-fit:cover;border-radius:8px;display:block;box-shadow:0 6px 16px -10px rgba(0,0,0,.6)}
+.pcover button{position:absolute;top:4px;left:4px;font-size:11px;padding:2px 6px}</style></head><body><header class="top"><div class="wrap"><a class="brand" href="#/"><img class="avatar" id="avatar" alt="Basel" width="34" height="34"><span data-i18n="brand">باسل بن</span></a><nav class="nav"><a href="#/" data-i18n="navHome">الرئيسية</a><a href="#/library" data-i18n="navLib">المكتبة</a><a href="#/tools" data-i18n="navTools">الأدوات</a><a href="#/room" data-i18n="navRoom">مساحة الكتابة</a><button class="iconbtn menubtn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button><button class="iconbtn langbtn" id="langBtn" aria-label="Language">EN</button><button class="iconbtn themebtn" id="themeBtn" aria-label="Theme">☾</button></nav></div></header><div class="railscrim" id="railScrim" hidden></div><aside class="rail" id="rail" aria-hidden="true"><div class="rail-head"><strong data-i18n="railTitle">الأقسام والأدوات</strong><button class="iconbtn" id="railClose" aria-label="Close">✕</button></div><div class="rail-body" id="railBody"></div></aside><main id="app"><section id="view-home"><div class="wrap"><div class="hero"><div class="hero-top"><div class="hero-copy"><div class="eyebrow" data-i18n="eyebrow">مكتبة ومساحة كتابة</div><h1 data-i18n="h1">اكتب من أول فكرة لحد <span>ملف جاهز</span></h1><p class="lead" data-i18n="lead">كل تقنيات الكتابة في مكان واحد، ومحرر بيكتب فيه ويطلّع PDF، ومصمم أغلفة، وأدوات بتفكّ القفل لما تقف.</p></div></div><div class="searchwrap"><div class="searchbar"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="smart" type="search" data-i18n-ph="searchPh" placeholder="عايز تكتب إيه؟" autocomplete="off" aria-label="Search"><button class="go" id="smartGo" data-i18n="searchGo">روّحني</button></div><div class="sug" id="sug"></div></div></div><a class="writecard" id="writeCard" href="#/room"><span class="wc-ico">✍️</span><span class="wc-txt"><strong data-i18n="writeT">اكتب</strong><span data-i18n="writeS">صفحة بيضا، المؤشر جاهز</span></span><span class="wc-go">→</span></a><section id="home-squares"><div class="sec-head"><h2 data-i18n="pickSec">اختار نوع الكتابة</h2><p data-i18n="pickSecSub">كل مربع بيفتح قسمه: التقنيات، الأمثلة، والأدوات اللي تخصه.</p></div><div class="squares" id="squares"></div></section></div></section><section id="view-section" hidden><div class="wrap" id="sectionBody"></div></section><section id="view-library" hidden><div class="wrap" id="libraryBody"></div></section><section id="view-tools" hidden><div class="wrap" id="toolsBody"></div></section><section id="view-room" hidden><div class="wrap" id="roomBody"></div></section><section id="view-cover" hidden><div class="wrap" id="coverBody"></div></section><section id="view-projects" hidden><div class="wrap" id="projectsBody"></div></section><section id="view-project" hidden><div class="wrap" id="projectBody"></div></section><section id="view-unblock" hidden><div class="wrap" id="unblockBody"></div></section></main><footer><div class="wrap"><div><strong data-i18n="brand">باسل بن</strong> · <span data-i18n="footNote">كل حاجة بتشتغل في المتصفح من غير تسجيل.</span></div><div data-i18n="footRight">اكتب، عدّل، صدّر.</div></div></footer><div class="drawer" id="drawer" aria-hidden="true"><div class="scrim" data-close="1"></div><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div><div class="toast" id="toast"></div><script>function lzDec(b64){
 var s=atob(b64),n=s.length,i=0,out=[],f,b,b0,b1,len,off,st,k;
 while(i<n){
 f=s.charCodeAt(i++);
@@ -461,8 +472,8 @@ function need(v,msg){if(!v||!String(v).trim()){toast(msg||I18N[L].needInput);ret
 var L=(store('bp_lang')==='en')?'en':'ar';
 var THEME=store('bp_theme')||'light';
 var I18N={
-ar:{brand:'باسل بن',navHome:'الرئيسية',navLib:'المكتبة',navTools:'الأدوات',navRoom:'مساحة الكتابة',eyebrow:'مكتبة ومساحة كتابة',h1:'اكتب من أول فكرة لحد <span>ملف جاهز</span>',lead:'كل تقنيات الكتابة في مكان واحد، ومحرر بيكتب فيه ويطلّع PDF، ومصمم أغلفة، وأدوات بتفكّ القفل لما تقف.',searchPh:'عايز تكتب إيه؟',searchGo:'روّحني',pickSec:'اختار نوع الكتابة',pickSecSub:'كل مربع بيفتح قسمه: التقنيات، الأمثلة، والأدوات اللي تخصه.',footNote:'كل حاجة بتشتغل في المتصفح من غير تسجيل.',footRight:'اكتب، عدّل، صدّر.',copied:'اتنسخ',needInput:'اكتب الحاجة الأولى',noRes:'مفيش نتيجة قريبة، جرّب كلمة تانية',secTech:'التقنيات',secTools:'أدوات القسم',secEx:'أمثلة جاهزة',secAll:'كل تقنيات القسم',openTool:'افتح الأداة',readMore:'اقرا',back:'رجوع',filterAll:'الكل',tech:'تقنية',searchRes:'أقرب حاجة لسؤالك',goSection:'افتح القسم',goTool:'افتح الأداة',toolsTitle:'الأدوات',toolsSub:'سبع أدوات بقواعد محلية في المتصفح: بتديك مسودة كاملة تبدأ منها وتعدّل عليها.',toolNeed:'اكتب المدخل الأول وبعدها اضغط',generate:'اعمل المسودة',again:'جرّب تاني',copy:'انسخ',copyAll:'انسخ الكل',result:'النتيجة',roomTitle:'مساحة الكتابة',roomSub:'محرر كامل: خط، حجم، عناوين، محاذاة، تباعد. والتصدير PDF من نفس الصفحة.',exportPdf:'تصدير PDF',exportTxt:'تنزيل نص',saved:'محفوظ',words:'كلمة',chars:'حرف',placeholderEd:'ابدأ من هنا... أو دوس «فك القفل» لو واقف.',coverTitle:'مصمم الأغلفة',coverSub:'غلاف لرواية أو قصة قصيرة: عنوان، مؤلف، لوحة ألوان، وترتيب — وتنزيل صورة.',title:'العنوان',subtitle:'سطر تحت العنوان',author:'اسم المؤلف',layout:'الترتيب',palette:'لوحة الألوان',downloadPng:'تنزيل صورة PNG',shuffle:'لوحة تانية',coverNote:'الغلاف بيتولّد من كلماتك بقواعد محلية على كانفس: مفيش موديل ذكاء اصطناعي ولا خدمة خارجية، وكل شكل بيتحسب من الوصف نفسه.',unblockTitle:'فك القفل',unblockSub:'مش هنسيبك قصاد صفحة بيضا: اختار نوع الكتابة واللي واقفك، وهات ٣ زوايا وتمرين ٥ دقايق.',what:'بتكتب إيه؟',stuck:'واقف فين؟',giveMe:'هات زوايا',timer:'ابدأ ٥ دقايق',timerStop:'وقّف',angles:'زوايا تبدأ منها',exercise:'تمرين ٥ دقايق',prompt:'جملة افتتاحية جاهزة',langNote:'الإنجليزية للواجهة والمكتبة',themeNote:'الوضع',aiNote:'كل الأدوات هنا بتشتغل بقواعد محلية جوه المتصفح: مفيش أي موديل ذكاء اصطناعي ولا اتصال بخدمة خارجية.',railTitle:'الأقسام والأدوات',writeT:'اكتب',writeS:'صفحة بيضا، المؤشر جاهز',rAll:'كل تقنيات القسم',rTools:'أدوات القسم',rIdeas:'أفكار وفك القفل',cvDesc:'وصف الغلاف',cvDescPh:'اكتب شكل الغلاف اللي في دماغك: قمر ورا البحر، ألوان غامقة، إحساس هادي، فخم...',cvMake:'صمّم من الوصف',cvAgain:'٣ أشكال تانية',cvManual:'تحكم يدوي',cvNoSig:'الوصف مفيهوش كلمات معروفة، فاللوحة اتبنت من حروف الوصف نفسه. جرّب كلمات زي: قمر، بحر، دم، مدينة، صحرا، حب، رعب، فضا، صمت، هادي، غامق، دافي، فخم.',pngReady:'صورة الغلاف جاهزة',sheetTitle:'ورقة التنفيذ',sheetSub:'اكتب هنا على طول: خطوات الأداة متكتبة في الورقة، امسح السطر وابدأ. الورقة بتتحفظ لوحدها، والتصدير PDF من نفس المكان.',sheetClear:'امسح الورقة',roomCover:'صمّم غلاف من اللي كتبته',pdfReady:'ملف PDF جاهز',pdfSave:'احفظ الملف',pdfShare:'شارك الملف',pdfHint:'لو التنزيل مفتحش، دوس «احفظ الملف» واختار «حفظ في الملفات». الملف بيترسم جوه الصفحة نفسها، مفيش خدمة خارجية.',pdfEmpty:'اكتب الأول وبعدها صدّر',txtReady:'ملف نص جاهز',close:'اقفل',noEn:'النسخة الإنجليزية من النص ده لسه مش كاملة، فبنعرض العربي.'},
-en:{brand:'Basel Pen',navHome:'Home',navLib:'Library',navTools:'Tools',navRoom:'Writing room',eyebrow:'A library and a writing room',h1:'From a first idea to a <span>finished file</span>',lead:'Every writing technique in one place, an editor that exports PDF, a cover designer, and tools that unblock you when you stall.',searchPh:'What do you want to write?',searchGo:'Take me',pickSec:'Pick what you are writing',pickSecSub:'Each square opens its section: techniques, examples and the tools that fit.',footNote:'Everything runs in the browser, no sign-up.',footRight:'Write, edit, export.',copied:'Copied',needInput:'Fill the first field',noRes:'Nothing close. Try another word.',secTech:'Techniques',secTools:'Tools for this section',secEx:'Ready examples',secAll:'All techniques in this section',openTool:'Open tool',readMore:'Read',back:'Back',filterAll:'All',tech:'Technique',searchRes:'Closest to what you asked',goSection:'Open section',goTool:'Open tool',toolsTitle:'Tools',toolsSub:'Seven tools on local rules in your browser: each one gives you a full draft to start from and edit.',toolNeed:'Fill the first input, then run it',generate:'Build the draft',again:'Try again',copy:'Copy',copyAll:'Copy all',result:'Result',roomTitle:'Writing room',roomSub:'A full editor: font, size, headings, alignment, spacing. PDF export from this page.',exportPdf:'Export PDF',exportTxt:'Download text',saved:'Saved',words:'words',chars:'characters',placeholderEd:'Start here... or hit Unblock if you are stuck.',coverTitle:'Cover designer',coverSub:'A cover for a novel or short story: title, author, palette, layout, then download the image.',title:'Title',subtitle:'Subtitle line',author:'Author',layout:'Layout',palette:'Palette',downloadPng:'Download PNG',shuffle:'Another palette',coverNote:'The cover is built from your words by local rules on a canvas: no AI model, no outside service. Each shape is computed from the description itself.',unblockTitle:'Unblock',unblockSub:'No blank page: pick what you are writing and where you are stuck, and get three angles plus a five-minute exercise.',what:'What are you writing?',stuck:'Where are you stuck?',giveMe:'Give me angles',timer:'Start 5 minutes',timerStop:'Stop',angles:'Angles to start from',exercise:'Five-minute exercise',prompt:'An opening line to steal',langNote:'English for the interface and the library',themeNote:'Theme',aiNote:'Every tool here runs on local rules inside the browser. No AI model, no outside service.',railTitle:'Sections and tools',writeT:'Write',writeS:'A blank sheet, cursor ready',rAll:'All techniques in this section',rTools:'Tools in this section',rIdeas:'Ideas and unblock',cvDesc:'Cover description',cvDescPh:'Describe the cover in your own words: a moon behind the sea, dark colours, calm and luxe...',cvMake:'Design from the description',cvAgain:'Three more',cvManual:'Manual controls',cvNoSig:'No known words in that description, so the design was built from the letters themselves. Try words like: moon, sea, blood, city, desert, love, horror, space, silence, calm, dark, warm, luxe.',pngReady:'Cover image ready',sheetTitle:'The work sheet',sheetSub:'Write straight in here: the tool steps are already written in the sheet, clear a line and start. It saves itself, and the PDF export is right here.',sheetClear:'Clear the sheet',roomCover:'Design a cover from what you wrote',pdfReady:'PDF ready',pdfSave:'Save the file',pdfShare:'Share the file',pdfHint:'If the download does not open, tap Save the file and choose Save to Files. The file is built inside the page itself, no outside service.',pdfEmpty:'Write something first, then export',txtReady:'Text file ready',close:'Close',noEn:'The English text for this entry is not complete yet, so the Arabic is shown.'}
+ar:{brand:'باسل بن',navHome:'الرئيسية',navLib:'المكتبة',navTools:'الأدوات',navRoom:'مساحة الكتابة',eyebrow:'مكتبة ومساحة كتابة',h1:'اكتب من أول فكرة لحد <span>ملف جاهز</span>',lead:'كل تقنيات الكتابة في مكان واحد، ومحرر بيكتب فيه ويطلّع PDF، ومصمم أغلفة، وأدوات بتفكّ القفل لما تقف.',searchPh:'عايز تكتب إيه؟',searchGo:'روّحني',pickSec:'اختار نوع الكتابة',pickSecSub:'كل مربع بيفتح قسمه: التقنيات، الأمثلة، والأدوات اللي تخصه.',footNote:'كل حاجة بتشتغل في المتصفح من غير تسجيل.',footRight:'اكتب، عدّل، صدّر.',copied:'اتنسخ',needInput:'اكتب الحاجة الأولى',noRes:'مفيش نتيجة قريبة، جرّب كلمة تانية',secTech:'التقنيات',secTools:'أدوات القسم',secEx:'أمثلة جاهزة',secAll:'كل تقنيات القسم',openTool:'افتح الأداة',readMore:'اقرا',back:'رجوع',filterAll:'الكل',tech:'تقنية',searchRes:'أقرب حاجة لسؤالك',goSection:'افتح القسم',goTool:'افتح الأداة',toolsTitle:'الأدوات',toolsSub:'سبع أدوات بقواعد محلية في المتصفح: بتديك مسودة كاملة تبدأ منها وتعدّل عليها.',toolNeed:'اكتب المدخل الأول وبعدها اضغط',generate:'اعمل المسودة',again:'جرّب تاني',copy:'انسخ',copyAll:'انسخ الكل',result:'النتيجة',roomTitle:'مساحة الكتابة',roomSub:'محرر كامل: خط، حجم، عناوين، محاذاة، تباعد. والتصدير PDF من نفس الصفحة.',exportPdf:'تصدير PDF',exportTxt:'تنزيل نص',saved:'محفوظ',words:'كلمة',chars:'حرف',placeholderEd:'ابدأ من هنا... أو دوس «فك القفل» لو واقف.',coverTitle:'مصمم الأغلفة',coverSub:'غلاف لرواية أو قصة قصيرة: عنوان، مؤلف، لوحة ألوان، وترتيب — وتنزيل صورة.',title:'العنوان',subtitle:'سطر تحت العنوان',author:'اسم المؤلف',layout:'الترتيب',palette:'لوحة الألوان',downloadPng:'تنزيل صورة PNG',shuffle:'لوحة تانية',coverNote:'الغلاف بيتولّد من كلماتك بقواعد محلية على كانفس: مفيش موديل ذكاء اصطناعي ولا خدمة خارجية، وكل شكل بيتحسب من الوصف نفسه.',unblockTitle:'فك القفل',unblockSub:'مش هنسيبك قصاد صفحة بيضا: اختار نوع الكتابة واللي واقفك، وهات ٣ زوايا وتمرين ٥ دقايق.',what:'بتكتب إيه؟',stuck:'واقف فين؟',giveMe:'هات زوايا',timer:'ابدأ ٥ دقايق',timerStop:'وقّف',angles:'زوايا تبدأ منها',exercise:'تمرين ٥ دقايق',prompt:'جملة افتتاحية جاهزة',langNote:'الإنجليزية للواجهة والمكتبة',themeNote:'الوضع',aiNote:'كل الأدوات هنا بتشتغل بقواعد محلية جوه المتصفح: مفيش أي موديل ذكاء اصطناعي ولا اتصال بخدمة خارجية.',railTitle:'الأقسام والأدوات',writeT:'اكتب',writeS:'صفحة بيضا، المؤشر جاهز',rAll:'كل تقنيات القسم',rTools:'أدوات القسم',rIdeas:'أفكار وفك القفل',projTitle:'المشاريع',projSub:'مشروع واحد فيه الفكرة والشخصيات والملاحظات والمسودات والأغلفة، وبيتصدّر ملف واحد ترجّعه في أي وقت.',projNew:'مشروع جديد',projImport:'استورد مشروع',projEmpty:'مفيش مشاريع لسه. اعمل مشروع وابدأ.',projNoIdea:'لسه مفيش فكرة',projChars:'شخصية',projDrafts:'مسودة',projCovers:'غلاف',projAuto:'كل حاجة بتتحفظ لوحدها على جهازك.',projExport:'صدّر المشروع',projDelete:'امسح المشروع',projName:'اسم المشروع',projIdea:'الفكرة',projNotes:'ملاحظات',projAddChar:'شخصية',projAddDraft:'المسودة اللي في مساحة الكتابة',projOpenDraft:'افتح في مساحة الكتابة',projSaveCover:'احفظ الغلاف في المشروع',projExported:'ملف المشروع جاهز',projImported:'اتضاف المشروع',projBadFile:'الملف ده مش ملف مشروع',projNoDraft:'مساحة الكتابة فاضية',projNoDrafts:'مفيش مسودات محفوظة',projNoCovers:'مفيش أغلفة محفوظة',projPickFirst:'اعمل مشروع الأول',projCoverSaved:'الغلاف اتسجل في المشروع',charName:'الاسم',charWant:'عايز إيه',charFear:'خايف من إيه',charContra:'التناقض',charVoice:'كلامه إزاي',del:'امسح',confirmDel:'متأكد؟ مفيش رجوع.',cvDesc:'وصف الغلاف',cvDescPh:'اكتب شكل الغلاف اللي في دماغك: قمر ورا البحر، ألوان غامقة، إحساس هادي، فخم...',cvMake:'صمّم من الوصف',cvAgain:'٣ أشكال تانية',cvManual:'تحكم يدوي',cvNoSig:'الوصف مفيهوش كلمات معروفة، فاللوحة اتبنت من حروف الوصف نفسه. جرّب كلمات زي: قمر، بحر، دم، مدينة، صحرا، حب، رعب، فضا، صمت، هادي، غامق، دافي، فخم.',pngReady:'صورة الغلاف جاهزة',sheetTitle:'ورقة التنفيذ',sheetSub:'اكتب هنا على طول: خطوات الأداة متكتبة في الورقة، امسح السطر وابدأ. الورقة بتتحفظ لوحدها، والتصدير PDF من نفس المكان.',sheetClear:'امسح الورقة',roomCover:'صمّم غلاف من اللي كتبته',pdfReady:'ملف PDF جاهز',pdfSave:'احفظ الملف',pdfShare:'شارك الملف',pdfHint:'لو التنزيل مفتحش، دوس «احفظ الملف» واختار «حفظ في الملفات». الملف بيترسم جوه الصفحة نفسها، مفيش خدمة خارجية.',pdfEmpty:'اكتب الأول وبعدها صدّر',txtReady:'ملف نص جاهز',close:'اقفل',noEn:'النسخة الإنجليزية من النص ده لسه مش كاملة، فبنعرض العربي.'},
+en:{brand:'Basel Pen',navHome:'Home',navLib:'Library',navTools:'Tools',navRoom:'Writing room',eyebrow:'A library and a writing room',h1:'From a first idea to a <span>finished file</span>',lead:'Every writing technique in one place, an editor that exports PDF, a cover designer, and tools that unblock you when you stall.',searchPh:'What do you want to write?',searchGo:'Take me',pickSec:'Pick what you are writing',pickSecSub:'Each square opens its section: techniques, examples and the tools that fit.',footNote:'Everything runs in the browser, no sign-up.',footRight:'Write, edit, export.',copied:'Copied',needInput:'Fill the first field',noRes:'Nothing close. Try another word.',secTech:'Techniques',secTools:'Tools for this section',secEx:'Ready examples',secAll:'All techniques in this section',openTool:'Open tool',readMore:'Read',back:'Back',filterAll:'All',tech:'Technique',searchRes:'Closest to what you asked',goSection:'Open section',goTool:'Open tool',toolsTitle:'Tools',toolsSub:'Seven tools on local rules in your browser: each one gives you a full draft to start from and edit.',toolNeed:'Fill the first input, then run it',generate:'Build the draft',again:'Try again',copy:'Copy',copyAll:'Copy all',result:'Result',roomTitle:'Writing room',roomSub:'A full editor: font, size, headings, alignment, spacing. PDF export from this page.',exportPdf:'Export PDF',exportTxt:'Download text',saved:'Saved',words:'words',chars:'characters',placeholderEd:'Start here... or hit Unblock if you are stuck.',coverTitle:'Cover designer',coverSub:'A cover for a novel or short story: title, author, palette, layout, then download the image.',title:'Title',subtitle:'Subtitle line',author:'Author',layout:'Layout',palette:'Palette',downloadPng:'Download PNG',shuffle:'Another palette',coverNote:'The cover is built from your words by local rules on a canvas: no AI model, no outside service. Each shape is computed from the description itself.',unblockTitle:'Unblock',unblockSub:'No blank page: pick what you are writing and where you are stuck, and get three angles plus a five-minute exercise.',what:'What are you writing?',stuck:'Where are you stuck?',giveMe:'Give me angles',timer:'Start 5 minutes',timerStop:'Stop',angles:'Angles to start from',exercise:'Five-minute exercise',prompt:'An opening line to steal',langNote:'English for the interface and the library',themeNote:'Theme',aiNote:'Every tool here runs on local rules inside the browser. No AI model, no outside service.',railTitle:'Sections and tools',writeT:'Write',writeS:'A blank sheet, cursor ready',rAll:'All techniques in this section',rTools:'Tools in this section',rIdeas:'Ideas and unblock',projTitle:'Projects',projSub:'One project holds the idea, the characters, the notes, the drafts and the covers, and exports as one file you can bring back any time.',projNew:'New project',projImport:'Import a project',projEmpty:'No projects yet. Make one and start.',projNoIdea:'No idea yet',projChars:'characters',projDrafts:'drafts',projCovers:'covers',projAuto:'Everything saves itself on your device.',projExport:'Export the project',projDelete:'Delete the project',projName:'Project name',projIdea:'The idea',projNotes:'Notes',projAddChar:'Character',projAddDraft:'the draft in the writing room',projOpenDraft:'Open in the writing room',projSaveCover:'Save this cover in the project',projExported:'Project file ready',projImported:'Project added',projBadFile:'That file is not a project file',projNoDraft:'The writing room is empty',projNoDrafts:'No saved drafts',projNoCovers:'No saved covers',projPickFirst:'Make a project first',projCoverSaved:'Cover saved in the project',charName:'Name',charWant:'Wants',charFear:'Fears',charContra:'The contradiction',charVoice:'How they talk',del:'Delete',confirmDel:'Sure? This cannot be undone.',cvDesc:'Cover description',cvDescPh:'Describe the cover in your own words: a moon behind the sea, dark colours, calm and luxe...',cvMake:'Design from the description',cvAgain:'Three more',cvManual:'Manual controls',cvNoSig:'No known words in that description, so the design was built from the letters themselves. Try words like: moon, sea, blood, city, desert, love, horror, space, silence, calm, dark, warm, luxe.',pngReady:'Cover image ready',sheetTitle:'The work sheet',sheetSub:'Write straight in here: the tool steps are already written in the sheet, clear a line and start. It saves itself, and the PDF export is right here.',sheetClear:'Clear the sheet',roomCover:'Design a cover from what you wrote',pdfReady:'PDF ready',pdfSave:'Save the file',pdfShare:'Share the file',pdfHint:'If the download does not open, tap Save the file and choose Save to Files. The file is built inside the page itself, no outside service.',pdfEmpty:'Write something first, then export',txtReady:'Text file ready',close:'Close',noEn:'The English text for this entry is not complete yet, so the Arabic is shown.'}
 };
 function T(k){var d=I18N[L];return d[k]!=null?d[k]:I18N.ar[k]}
 function applyLang(){
@@ -505,7 +516,7 @@ function go(h){if(location.hash===h){route()}else{location.hash=h}}
 function route(){
 var h=location.hash.replace(/^#/,'')||'/';
 var parts=h.split('/').filter(Boolean);
-['home','section','library','tools','room','cover','unblock'].forEach(function(v){var el=$('#view-'+v);if(el)el.hidden=(v!=='home')});
+['home','section','library','tools','room','cover','unblock','projects','project'].forEach(function(v){var el=$('#view-'+v);if(el)el.hidden=(v!=='home')});
 $$('.top .nav a').forEach(function(a){a.classList.remove('on')});
 window.scrollTo(0,0);
 if(parts.length===0){$('#view-home').hidden=false;var nh=$('.top .nav a[href="#/"]');if(nh)nh.classList.add('on');renderHome();return}
@@ -514,11 +525,13 @@ if(parts[0]==='library'){showView('library');renderLibrary(parts[1]||'all');retu
 if(parts[0]==='tools'){showView('tools');if(parts[1])renderTool(parts[1]);else renderToolList();return}
 if(parts[0]==='room'){showView('room');renderRoom();return}
 if(parts[0]==='cover'){showView('cover');renderCover();return}
+if(parts[0]==='projects'){showView('projects');renderProjects();return}
+if(parts[0]==='p'&&parts[1]){showView('project');renderProject(parts[1]);return}
 if(parts[0]==='unblock'){showView('unblock');renderUnblock();return}
 if(parts[0]==='t'&&parts[1]){renderHome();openTech(parts[1]);return}
 showView('home');renderHome();
 }
-function showView(v){['home','section','library','tools','room','cover','unblock'].forEach(function(x){var el=$('#view-'+x);if(el)el.hidden=(x!==v)});
+function showView(v){['home','section','library','tools','room','cover','unblock','projects','project'].forEach(function(x){var el=$('#view-'+x);if(el)el.hidden=(x!==v)});
 var map={section:'#/library',library:'#/library',tools:'#/tools',room:'#/room'};
 if(map[v]){var a=$('.top .nav a[href="'+map[v]+'"]');if(a)a.classList.add('on')}
 }
@@ -1070,6 +1083,7 @@ html+='<div class="field"><label for="cvAuthor">'+T('author')+'</label><input id
 html+='<div class="field"><label for="cvLayout">'+T('layout')+'</label><select id="cvLayout"><option value="0">'+(L==='en'?'Centred':'وسط')+'</option><option value="1">'+(L==='en'?'Top and bottom':'فوق وتحت')+'</option><option value="2">'+(L==='en'?'Accent band':'شريط لون')+'</option><option value="3">'+(L==='en'?'Minimal frame':'إطار بسيط')+'</option></select></div>';
 html+='<div class="field"><label for="cvSize">'+(L==='en'?'Title size':'حجم العنوان')+'</label><input id="cvSize" type="number" min="32" max="120" step="4" value="86"></div>';
 html+='<div class="field-row"><button class="btn ghost" id="cvShuffle">'+T('shuffle')+'</button><button class="btn primary" id="cvSave">'+T('downloadPng')+'</button></div>';
+html+='<div class="field-row" style="margin-top:8px"><button class="btn ghost" id="cvToProj">'+T('projSaveCover')+'</button></div>';
 html+='<p class="hint">'+T('coverNote')+'</p><div id="cvOut"></div>';
 html+='</div></div>';
 body.innerHTML=html;body.setAttribute('data-built','1');
@@ -1085,6 +1099,7 @@ $('#cvShuffle').addEventListener('click',function(){coverState.mode='manual';cov
 $('#cvMake').addEventListener('click',function(){cvFromDesc(false)});
 $('#cvAgain').addEventListener('click',function(){cvFromDesc(true)});
 $('#cvManual').addEventListener('click',function(){coverState.mode='manual';var v=$('#cvVars');if(v)v.innerHTML='';var r=$('#cvRead');if(r)r.textContent='';drawCover()});
+$('#cvToProj').addEventListener('click',coverToProject);
 $('#cvSave').addEventListener('click',function(){
 var c=$('#coverCanvas');
 var name='cover-'+((coverState.title||'basel').replace(/\s+/g,'-').slice(0,30)||'basel')+'.png';
@@ -1193,7 +1208,7 @@ if(ts.length){h+='<div class="rlabel">'+esc(T('rTools'))+'</div>';ts.forEach(fun
 h+='</div></div>';
 });
 h+='<div class="rgroup"><button class="rsec" data-sec="_extra"><span>✍️</span><span>'+esc(T('rIdeas'))+'</span><span class="chev">›</span></button><div class="rsub" id="rs__extra">';
-h+='<a href="#/room">'+esc(T('roomTitle'))+'</a><a href="#/cover">'+esc(T('coverTitle'))+'</a><a href="#/unblock">'+esc(T('unblockTitle'))+'</a><a href="#/tools">'+esc(T('toolsTitle'))+'</a>';
+h+='<a href="#/projects">'+esc(T('projTitle'))+'</a><a href="#/room">'+esc(T('roomTitle'))+'</a><a href="#/cover">'+esc(T('coverTitle'))+'</a><a href="#/unblock">'+esc(T('unblockTitle'))+'</a><a href="#/tools">'+esc(T('toolsTitle'))+'</a>';
 h+='</div></div>';
 box.innerHTML=h;box.setAttribute('data-built','1');
 box.addEventListener('click',function(e){
@@ -1651,4 +1666,130 @@ if(author){
 x.font=font(Math.round(size*0.42),'500');x.fillStyle=P.fg;
 x.fillText(author,W/2,H-(coverState.layout===1?H*0.16:H*0.10));
 }
+}
+function pAll(){try{var a=JSON.parse(store('bp_projects')||'[]');return a&&a.length?a:[]}catch(e){return[]}}
+function pSave(l){store('bp_projects',JSON.stringify(l))}
+function pById(id){var l=pAll();for(var i=0;i<l.length;i++)if(l[i].id===id)return l[i];return null}
+function pPut(p){var l=pAll(),f=0;for(var i=0;i<l.length;i++)if(l[i].id===p.id){l[i]=p;f=1}if(!f)l.unshift(p);pSave(l)}
+function pActive(){var id=store('bp_pactive');return id?pById(id):null}
+function pNew(){
+var p={id:'p'+Date.now().toString(36),name:(L==='en'?'Untitled project':'مشروع جديد'),idea:'',notes:'',chars:[],drafts:[],covers:[],at:Date.now()};
+pPut(p);return p;
+}
+function renderProjects(){
+var body=$('#projectsBody');if(!body)return;
+var l=pAll();
+var h='<div class="sec-head"><h2>'+T('projTitle')+'</h2><p>'+T('projSub')+'</p></div>';
+h+='<div class="field-row"><button class="btn primary" id="pNew">'+T('projNew')+'</button><label class="btn ghost" for="pImp">'+T('projImport')+'</label><input id="pImp" type="file" accept=".json,application/json" hidden></div>';
+h+='<div class="plist">';
+if(!l.length)h+='<p class="hint">'+T('projEmpty')+'</p>';
+l.forEach(function(p){
+h+='<a class="pcard" href="#/p/'+p.id+'"><h3>'+esc(p.name)+'</h3><p>'+esc((p.idea||'').slice(0,100)||T('projNoIdea'))+'</p><span class="k">'+(p.chars||[]).length+' '+T('projChars')+' · '+(p.drafts||[]).length+' '+T('projDrafts')+' · '+(p.covers||[]).length+' '+T('projCovers')+'</span></a>';
+});
+h+='</div><div id="pOut"></div>';
+body.innerHTML=h;
+$('#pNew').addEventListener('click',function(){var p=pNew();store('bp_pactive',p.id);location.hash='#/p/'+p.id});
+var inp=$('#pImp');
+if(inp)inp.addEventListener('change',function(){
+var f=inp.files&&inp.files[0];if(!f)return;
+var rd=new FileReader();
+rd.onload=function(){
+try{
+var o=JSON.parse(String(rd.result));
+var arr=o.projects?(o.projects||[]):[o];
+var ok=0;
+arr.forEach(function(p){
+if(!p||!p.id||p.name==null)return;
+p.id='p'+Date.now().toString(36)+Math.floor(Math.random()*900);
+p.chars=p.chars||[];p.drafts=p.drafts||[];p.covers=p.covers||[];
+pPut(p);ok++;
+});
+if(!ok){alert(T('projBadFile'));return}
+route();alert(T('projImported'));
+}catch(e){alert(T('projBadFile'))}
+};
+rd.readAsText(f);
+});
+}
+function charCard(c,i){
+var f=function(k,label){return '<div class="field"><label>'+label+'</label><input data-ck="'+k+'" data-ci="'+i+'" value="'+esc(c[k]||'')+'"></div>'};
+return '<div class="pchar" data-ci="'+i+'"><div class="pcharhead"><strong>'+esc(c.name||T('charName'))+'</strong><button class="copybtn" data-cdel="'+i+'">'+T('del')+'</button></div>'+
+f('name',T('charName'))+f('want',T('charWant'))+f('fear',T('charFear'))+f('contra',T('charContra'))+f('voice',T('charVoice'))+'</div>';
+}
+function renderProject(id){
+var body=$('#projectBody');if(!body)return;
+var p=pById(id);if(!p){location.hash='#/projects';return}
+store('bp_pactive',p.id);
+var h='<div class="sec-head"><a class="btn ghost sm" href="#/projects">← '+T('back')+'</a><h2>'+esc(p.name)+'</h2><p class="hint">'+T('projAuto')+'</p></div>';
+h+='<div class="field-row"><button class="btn ghost sm" id="pExport">'+T('projExport')+'</button><button class="btn ghost sm" id="pDel">'+T('projDelete')+'</button></div>';
+h+='<div class="psect"><h3>'+T('projName')+'</h3><input class="pname" id="pName" value="'+esc(p.name)+'"></div>';
+h+='<div class="psect"><h3>'+T('projIdea')+'</h3><textarea id="pIdea" rows="4">'+esc(p.idea||'')+'</textarea></div>';
+h+='<div class="psect"><h3>'+T('projChars')+'</h3><div id="pChars">'+(p.chars||[]).map(charCard).join('')+'</div><button class="btn ghost sm" id="pAddChar">+ '+T('projAddChar')+'</button></div>';
+h+='<div class="psect"><h3>'+T('projNotes')+'</h3><textarea id="pNotes" rows="5">'+esc(p.notes||'')+'</textarea></div>';
+h+='<div class="psect"><h3>'+T('projDrafts')+'</h3><div id="pDrafts"></div><button class="btn ghost sm" id="pAddDraft">+ '+T('projAddDraft')+'</button></div>';
+h+='<div class="psect"><h3>'+T('projCovers')+'</h3><div class="pcovers" id="pCovers"></div></div>';
+h+='<div id="pOut"></div>';
+body.innerHTML=h;
+var save=function(){pPut(p)};
+var bind=function(el,key){if(!el)return;el.addEventListener('input',function(){p[key]=el.value;if(key==='name')p.name=el.value;save()})};
+bind($('#pName'),'name');bind($('#pIdea'),'idea');bind($('#pNotes'),'notes');
+$$('#pChars input[data-ck]').forEach(function(inp){
+inp.addEventListener('input',function(){
+var i=parseInt(inp.getAttribute('data-ci'),10),k=inp.getAttribute('data-ck');
+if(p.chars[i]){p.chars[i][k]=inp.value;save();if(k==='name'){var hd=inp.closest('.pchar').querySelector('strong');if(hd)hd.textContent=inp.value||T('charName')}}
+});
+});
+$$('#pChars [data-cdel]').forEach(function(b){
+b.addEventListener('click',function(){p.chars.splice(parseInt(b.getAttribute('data-cdel'),10),1);save();renderProject(p.id)});
+});
+$('#pAddChar').addEventListener('click',function(){
+p.chars=p.chars||[];p.chars.push({name:'',want:'',fear:'',contra:'',voice:''});save();renderProject(p.id);
+});
+$('#pAddDraft').addEventListener('click',function(){
+var doc=store('bp_doc')||'';
+var tmp=document.createElement('div');tmp.innerHTML=doc;
+var txt=(tmp.innerText||tmp.textContent||'').trim();
+if(!txt){alert(T('projNoDraft'));return}
+var first=txt.split(/\n+/)[0].slice(0,60)||(L==='en'?'Draft':'مسودة');
+p.drafts=p.drafts||[];p.drafts.unshift({id:'d'+Date.now().toString(36),title:first,text:doc,at:Date.now()});save();renderProject(p.id);
+});
+var dr=$('#pDrafts');
+if(dr){
+if(!(p.drafts||[]).length)dr.innerHTML='<p class="hint">'+T('projNoDrafts')+'</p>';
+else dr.innerHTML=p.drafts.map(function(d,i){
+return '<div class="pdraft"><strong>'+esc(d.title)+'</strong><div class="field-row"><button class="btn ghost sm" data-dopen="'+i+'">'+T('projOpenDraft')+'</button><button class="copybtn" data-ddel="'+i+'">'+T('del')+'</button></div></div>';
+}).join('');
+$$('[data-dopen]').forEach(function(b){b.addEventListener('click',function(){
+var d=p.drafts[parseInt(b.getAttribute('data-dopen'),10)];if(!d)return;
+store('bp_doc',d.text);var ed=$('#editorPage');if(ed)ed.innerHTML=d.text;
+location.hash='#/room';route();
+})});
+$$('[data-ddel]').forEach(function(b){b.addEventListener('click',function(){p.drafts.splice(parseInt(b.getAttribute('data-ddel'),10),1);save();renderProject(p.id)})});
+}
+var cv=$('#pCovers');
+if(cv){
+if(!(p.covers||[]).length)cv.innerHTML='<p class="hint">'+T('projNoCovers')+'</p>';
+else cv.innerHTML=p.covers.map(function(c,i){return '<div class="pcover"><img alt="" src="'+c.data+'"><button class="copybtn" data-cvdel="'+i+'">'+T('del')+'</button></div>'}).join('');
+$$('[data-cvdel]').forEach(function(b){b.addEventListener('click',function(){p.covers.splice(parseInt(b.getAttribute('data-cvdel'),10),1);save();renderProject(p.id)})});
+}
+$('#pExport').addEventListener('click',function(){
+var blob=new Blob([JSON.stringify({app:'basel-pen',version:1,at:new Date().toISOString(),projects:[p]},null,1)],{type:'application/json'});
+var nm=(p.name||'project').replace(/[\\/:*?"<>|\s]+/g,'-').slice(0,40)+'.json';
+deliverFile(blob,nm,T('projExported'),'pOut');
+});
+$('#pDel').addEventListener('click',function(){
+if(!confirm(T('confirmDel')))return;
+var l=pAll().filter(function(x){return x.id!==p.id});pSave(l);store('bp_pactive','');location.hash='#/projects';route();
+});
+}
+function coverToProject(){
+var p=pActive();
+if(!p){alert(T('projPickFirst'));location.hash='#/projects';return}
+var c=$('#coverCanvas');if(!c)return;
+var t=document.createElement('canvas');t.width=300;t.height=450;
+t.getContext('2d').drawImage(c,0,0,300,450);
+p.covers=p.covers||[];
+p.covers.unshift({id:'c'+Date.now().toString(36),title:coverState.title||'',data:t.toDataURL('image/jpeg',0.72),at:Date.now()});
+pPut(p);
+alert(T('projCoverSaved'));
 }</script></body></html> 
