@@ -1,5 +1,5 @@
 /* باسل بن — service worker: بيفتح من غير نت */
-var C='basel-pen-v3';
+var C='basel-pen-v4';
 var SHELL=['./','./index.html','./manifest.webmanifest','./icon.svg'];
 self.addEventListener('install',function(e){
   e.waitUntil(caches.open(C).then(function(c){return c.addAll(SHELL).catch(function(){})}).then(function(){return self.skipWaiting()}));
@@ -13,7 +13,7 @@ self.addEventListener('fetch',function(e){
   var r=e.request;
   if(r.method!=='GET')return;
   if(r.mode==='navigate'){
-    e.respondWith(fetch(r).then(function(res){
+    e.respondWith(fetch(r,{cache:'no-store'}).then(function(res){
       var cp=res.clone();
       caches.open(C).then(function(c){c.put('./index.html',cp)});
       return res;
